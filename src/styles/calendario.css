@@ -1,0 +1,127 @@
+/* Imagen principal */
+
+.imagen-calendario{
+    display: flex;
+    background-image: url(/src/img/inicio/main3.jpg);
+    width: 100%;
+    height: 100vh;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    text-align: center;
+    filter: grayscale(100%);
+    transition: all 1s;
+}
+
+.imagen-calendario h1{
+    color: white;
+    font-family: --letrastitulo;
+    font-size: 5em;
+    padding: 13rem;
+    text-shadow: 8px 8px 10px black;
+    animation: fadeIn;
+    animation-duration: 3s;
+}
+
+.imagen-calendario:hover{
+    filter: none;
+}
+
+
+@media (max-width: 900px) {
+    .imagen-calendario h1{
+        font-size: 4em;
+        padding: 10rem 3rem 2rem 3rem;
+    }    
+}
+@media (max-width: 769px) {
+    .imagen-calendario h1{
+        font-size: 5em;
+        padding: 10rem 3rem 2rem 3rem;
+    }    
+}
+@media (max-width: 490px) { 
+    .imagen-calendario h1{
+        font-size: 3em;
+        padding: 10rem 3rem 2rem 3rem;
+    }
+}
+
+/* Menu depegable */
+
+@import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@300;400;500;600&display=swap');
+ 
+
+.faq-container {    
+  max-width: 800px;
+  margin: 50px auto 50px auto;
+  padding: 2rem;
+}
+.faq-container h2 {
+  margin-bottom: 5rem;
+  font-size: 2.5rem;
+  font-weight: 600;
+  text-align: center;
+  color: #ffffff;
+}
+details { 
+  background-color: #f6f8fa;
+  width: 100%;
+  margin-bottom: 1rem;   
+  border-radius: 8px;  
+  border: 1px solid #d8e0e9;
+  color: #000000;
+  position: relative;  
+}
+details summary {  
+  font-weight: 400;
+  font-size: 1.25rem;
+  padding: 1rem;
+  cursor: pointer;
+  list-style: none;
+}
+details p {
+  padding: 1rem;
+  margin: 0 1rem 1rem 1rem;
+  background: #dedede;
+  border-left: 2px solid #364f6b;
+}
+
+details:hover,
+details[open] {
+  box-shadow: 0px 0px 10px var(--azul);
+}
+
+details[open] {
+  background: #ffffff;
+}
+
+details[open] summary {
+  font-weight: 600;
+}
+
+details summary::before {
+  position: absolute;
+    font-family: "Font Awesome 6 Free";
+    font-weight: 700;
+    content: "\f0d7";    
+    font-size: 1.75rem;
+    top: 10px;
+    right: 16px;  
+}
+
+details[open] summary::before {
+  -webkit-animation: rotate 0.6s ease-in-out both;
+          animation: rotate-emoji 0.6s ease-in-out both;
+}
+
+@-webkit-keyframes rotate-emoji {
+  0% {
+    -webkit-transform: rotate(0);
+            transform: rotate(0);
+  }
+  100% {
+    -webkit-transform: rotate(180deg);
+            transform: rotate(180deg);
+  }
+}
