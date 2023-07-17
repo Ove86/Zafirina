@@ -7,7 +7,7 @@ export default function Footer() {
       <div className="direccion-footer">
         <h3 >La Zafirina</h3>
         <Link to="tel:+34655809853" className='enlaces'>655 809 853 </Link><br/>
-        <Link to="mailto:hola@lazafirina.com" className='enlaces'>hola@lazafirina.com </Link>
+        <Link to="mailto:lazafirinateatre@gmail.com" className='enlaces'>lazafirinateatre@gmail.com</Link>
       </div>
       <div className="Rsociales-footer">
         <Link to="https://www.youtube.com/channel/UCdixLz1D6JukLIVo-_gV2kg" target="blank"> 

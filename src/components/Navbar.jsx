@@ -56,7 +56,7 @@ export default function Navbar() {
           
           <div className="contacto">
             <Link to="tel:+34655809853"><i className="fa-solid fa-phone fa-xs"></i> 655 809 853 </Link><br/>
-            <Link to="mailto:hola@lazafirina.com"><i className="fa-solid fa-envelope fa-xs"></i> hola@lazafirina.com </Link>
+            <Link to="mailto:lazafirinateatre@gmail.com"><i className="fa-solid fa-envelope fa-xs"></i> lazafirinateatre@gmail.com </Link>
           </div>
         
       </div>

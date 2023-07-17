@@ -1,9 +1,10 @@
+import "../styles/404.css"
 import { Link } from "react-router-dom"
 
 export default function NotFound() {
     return (
       <>
-      <div className="text-center">
+      <div className="Fondo-404">
           <h2>Error 404</h2>
           <h3>Lo sentimos, no hemos encontrado esta página :( </h3>
       </div>

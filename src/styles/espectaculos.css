@@ -13,7 +13,7 @@ body{
     box-shadow: rgb(24, 24, 24) 0px 0px 10px 2px;
 }
 
-.foto:hover{
+.card:hover{
     -webkit-filter: grayscale(100%); /* Safari 6.0 - 9.0 */
     filter: grayscale(100%);
     transition: ease-in .5s;

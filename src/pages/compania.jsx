@@ -15,16 +15,15 @@ export default function Compania() {
       <Navbar />
 
       <div className='imagen'>
-        <h1>Nos ejercitamos cada día con el teatro que nos gusta.</h1>
+        <h1>La Compañía</h1>
       </div>
 
       <section className="cuadroGrande-compania">
         <div className="cuadroAzul-compania">
           <div className="descripcion-compania">
-            <p className='recuadro'>Nuestra fórmula</p>
-            <h2>“Si el mundo fuese claro, el arte no existiría” <span>Albert Camus</span></h2>
-            <p>Trabajamos desde el compromiso y el respeto por los autores, directores e intérpretes con los que colaboramos y a los que admiramos. Nos gusta afrontar nuevos retos y sentir un poco de vértigo ante cada nuevo desafío. Siempre buscamos nuevas obras y libretos que nos inquieten o conmuevan.</p>
-            <p>Ir al teatro es un ejercicio de riesgo, pero un riesgo maravilloso que te hace crecer ante cada nueva experiencia y que supone siempre un nuevo descubrimiento. En Buxman Producciones nos dedicamos a ello.</p>
+            <p className='recuadro'>Nosotros</p>
+            <p style={{padding:'3rem', textAlign:'justify'}}>La Zafirina es el refugio teatral que cobija a los autores Mafalda Bellido y Sergio Serrano desde 2015 y que nace con el deseo de estrenar textos de autoría propia. Nuestro trabajo parte de una minuciosa construcción de las historias y los relatos. Historias bellas y vulgares. Relatos cotidianos y poéticos. Textos trágicos y cómicos que suben al escenario buscando la belleza y el juego.</p>
+            <p style={{padding:'0rem 3rem', textAlign:'justify'}}>Al fin y al cabo, el teatro no es más que eso, jugar, jugar con la palabra, jugar a vivir. Vivir y jugar.</p>
           </div>  
         </div>
         <div className="cuadroImagen-compania"></div>
@@ -32,16 +31,16 @@ export default function Compania() {
 
       <section className="lista3-compania">
         <div className="card-compania">
+          <h1>Escribimos</h1>
+          <p>Especializados en la dramaturgia contemporánea hemos recibido numerosos reconocimientos como Finalista Premios Max, Premio de Teatro Internacional Ricardo López Aranda, Torneo de Dramaturgia Valenciana, Teatro Autor Exprés SGAE o Crítica Literaria Valenciana, entre muchos otros. Hemos participado en laboratorios de dramaturgia como el Laboratorio teatral de la Fundación Sgae, el laboratorio de dramaturgia “En blanco” Sala Cuarta Pared, la Beca de dramaturgia Sala Ultramar, el Laboratorio Ínsula Dramataria del IVC o el XI Programa de Desarrollo de Dramaturgias Actuales del INAEM, entre otros.</p>
+        </div>
+        <div className="card-compania">
           <h1>Producimos</h1>
-          <p>Buxman Producciones es una productora teatral nacida en el año 2014 de la mano de Jordi Buxó. Nuestros espectáculos han sido presentados en algunos de los teatros y festivales más importantes de España y de Europa. Consulta <span><Link to="/espectaculos">aquí</Link></span>  nuestro catálogo de obras.</p>
+          <p>Con la intención de que las palabras retumben en los oídos de los espectadores, desde el año 2015 hemos realizado producciones, coproducciones, encargos y colaboraciones; piezas cortas y largas, espectáculos grandes y pequeños, para espacios convencionales y no convencionales. Puedes ver aquí nuestros espectáculos.</p>
         </div>
         <div className="card-compania">
-          <h1>Distribuimos</h1>
-          <p>Buxman Producciones es una productora teatral nacida en el año 2014 de la mano de Jordi Buxó. Nuestros espectáculos han sido presentados en algunos de los teatros y festivales más importantes de España y de Europa. Consulta aquí nuestro catálogo de obras.</p>
-        </div>
-        <div className="card-compania">
-          <h1>Soñamos</h1>
-          <p>Buxman Producciones es una productora teatral nacida en el año 2014 de la mano de Jordi Buxó. Nuestros espectáculos han sido presentados en algunos de los teatros y festivales más importantes de España y de Europa. Consulta aquí nuestro catálogo de obras.</p>
+          <h1>Giramos</h1>
+          <p>Queremos llevar nuestro teatro a todo tipo de espacios y llegar a los máximos sitios posibles, tenemos espectáculos para sala y teatro de diferentes formatos, pero también espectáculos para espacios no convencionales como bibliotecas o salas de exposiciones. Hemos actuado por parte de todo el territorio nacional. Una vez, incluso, actuamos en un campo de fútbol. Mira nuestro calendario.</p>
         </div>
       </section>
       <section className='conocenos'>
@@ -51,10 +50,10 @@ export default function Compania() {
         </div>
         <div className="personas">
           <Link to="#" className=''>
-            <img src='src/img/compania/jordi.jpg' height="500px" width="auto" alt='Sergio Serrano' />
+            <img src='src/img/compania/ser.webp' height="500px" width="auto" alt='Sergio Serrano' />
           </Link>
           <Link to="#" className=''>
-            <img src='src/img/compania/caterina.jpg' height="500px" width="auto" alt='Sergio Serrano' />
+            <img src='src/img/compania/maf.webp' height="500px" width="auto" alt='Mafalda Bellido' />
           </Link>
         </div>
       </section>
