@@ -25,6 +25,7 @@ jobs:
          
       -  name: Install packages
          run: |
+            yarn cache clean
             yarn install --ignore-engines
 
       - name: Production build      
