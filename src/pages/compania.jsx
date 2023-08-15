@@ -49,11 +49,13 @@ export default function Compania() {
           <h3>Este es nuestro equipo</h3>
         </div>
         <div className="personas">
-          <Link to="#" className=''>
-            <img src='src/img/compania/ser.webp' height="500px" width="auto" alt='Sergio Serrano' />
+          <Link to="/mafalda-bellido" className=''>
+            <img src='src/img/compania/mafalda.webp'alt='Mafalda Bellido' />
+            <p className='recuadro' style={{textAlign: 'center', margin: 'auto'}}>Mafalda Bellido</p>
           </Link>
-          <Link to="#" className=''>
-            <img src='src/img/compania/maf.webp' height="500px" width="auto" alt='Mafalda Bellido' />
+          <Link to="/sergio-serrano" className=''>
+            <img src='src/img/compania/sergio.webp' alt='Sergio Serrano' />
+            <p className='recuadro' style={{textAlign: 'center', margin: 'auto'}}>Sergio Serrano</p>
           </Link>
         </div>
       </section>

@@ -34,6 +34,11 @@ export default function Calendario() {
         <h2>Calendario de nuestras obras</h2>
         <details>
           <summary>Espectáculos 2024</summary>
+          <p style={{fontSize:'0.9em'}}>
+              <span style={{fontWeight:'lighter', fontSize:'0.5em'}}>24/02/2024</span><br/>
+              <span style={{fontWeight:'Bold', fontSize:'1.1em'}}> Los que comen tierra </span>
+            - Teatro Serrano / Segorbe (Castellón)
+            </p>
         </details>
         <details open>
           <summary>Espectáculos 2023</summary>
@@ -50,7 +55,7 @@ export default function Calendario() {
             <p style={{fontSize:'0.9em'}}>
               <span style={{fontWeight:'lighter', fontSize:'0.5em'}}>18/11/2023</span><br/>
               <span style={{fontWeight:'Bold', fontSize:'1.1em'}}> Cuando el tiempo no tenga ya memoria </span>
-            - Teresa (Castellón)
+            - Geldo (Castellón)
             </p>
             <p style={{fontSize:'0.9em'}}>
               <span style={{fontWeight:'lighter', fontSize:'0.5em'}}>21/10/2023</span><br/>

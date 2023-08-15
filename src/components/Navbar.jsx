@@ -40,7 +40,7 @@ export default function Navbar() {
             </ul>
           </div>          
           <div className="RSociales">
-            <Link to="https://www.youtube.com/channel/UCdixLz1D6JukLIVo-_gV2kg" target="blank"> 
+            <Link to="https://www.youtube.com/@lazafirina3623" target="blank"> 
               <i className="fa-brands fa-youtube fa-l" ></i>
             </Link>
             <Link to="https://www.instagram.com/la_zafirina/" target="blank"> 

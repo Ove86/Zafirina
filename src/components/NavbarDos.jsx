@@ -24,10 +24,10 @@ export default function NavbarDos() {
     <>
     <nav className="navbar">
       <Link className="logo " to="/"> 
-          <img src='src/img/logoBlack.png' height="auto" width="117" alt="Logo La Zafirina"/>
+          <img src='src/img/logoBlue.png' height="auto" width="117" alt="Logo La Zafirina"/>
       </Link>
       <button className="barras animate__animated animate__rubberBand" onClick={abrir} >
-        <i className={open ? "fa-solid fa-x":"fa-solid fa-bars"} style={{color:"black"}} id="dropdown_menu"></i>
+        <i className={open ? "fa-solid fa-x":"fa-solid fa-bars"} style={{color:"#7b7b7b"}} id="dropdown_menu"></i>
       </button>
     </nav>
       <div className='navLinks'>
@@ -40,7 +40,7 @@ export default function NavbarDos() {
             </ul>
           </div>          
           <div className="RSociales">
-            <Link to="https://www.youtube.com/channel/UCdixLz1D6JukLIVo-_gV2kg" target="blank"> 
+            <Link to="https://www.youtube.com/@lazafirina3623" target="blank"> 
               <i className="fa-brands fa-youtube fa-l" ></i>
             </Link>
             <Link to="https://www.instagram.com/la_zafirina/" target="blank"> 

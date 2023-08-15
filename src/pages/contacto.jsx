@@ -33,7 +33,7 @@ export default function Contacto() {
       }
 
         function enviar(){       
-        emailjs.sendForm('service_8qvgx1g', 'template_s9flmkf', e.target,'_Avl_iSklEV77WDW6')
+        emailjs.sendForm('Zafirina', 'template_edsqvaq', e.target, 'xavyR65USb8tToTxw')
         .then(function(response) {
         console.log('Enviado correctamente', response.status, response.text);
         }, function(error) {
@@ -82,6 +82,7 @@ export default function Contacto() {
             {formValido &&
               <div className="email">
                 <p>Email enviado correctamente.</p>
+                <Link to="/">Volver</Link>
               </div>
             }            
             </div>

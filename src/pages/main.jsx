@@ -15,6 +15,8 @@ import Lqct from './Obras/los-que-comen-tierra'
 import Ymacp from './Obras/yo-mate-a-carmencita-polo'
 
 import {RouterProvider, createBrowserRouter } from 'react-router-dom'
+import Sergio from './compania/sergio'
+import Mafalda from './compania/mafalda'
 
 const router = createBrowserRouter([
   {
@@ -59,6 +61,14 @@ const router = createBrowserRouter([
       {
         path: '/yo-mate-a-carmencita-polo',
         element: <Ymacp />
+      },
+      {
+        path: '/sergio-serrano',
+        element: <Sergio />
+      },
+      {
+        path: '/mafalda-bellido',
+        element: <Mafalda />
       }
     ]
   },
