@@ -1,0 +1,125 @@
+body{
+    background-color: rgb(0, 0, 0);
+}
+
+.cuadro-obras{
+    padding: 13rem;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 3rem;
+}
+
+.card{
+    box-shadow: rgb(24, 24, 24) 0px 0px 10px 2px;
+}
+
+.card:hover{
+    -webkit-filter: grayscale(100%); /* Safari 6.0 - 9.0 */
+    filter: grayscale(100%);
+    transition: ease-in .5s;
+}
+
+.card p{
+    font-weight: bold;
+    padding: 1rem;
+}
+
+.cuadroGrande{
+    display: flex;
+    width: 100%;
+    justify-content: space-around;
+}
+
+.cuadroGrande h3, p{
+    margin: 0;
+}
+
+.cuadroBlanco{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background-color: white;
+    width: 50%;
+    height: 300px;
+}
+
+.cuadroBlanco a{
+    width: 220px;
+    height: 150px;
+    padding: 2rem;
+    border: 6px solid var(--azul);
+    color: var(--azul);
+    transition: all 0.5s ease;
+}
+
+.cuadroBlanco a:hover{
+    border: 6px solid black;
+    color: black;
+    transition: all 0.5s ease;
+}
+
+.cuadroAzul{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background-color: var(--azul);
+    width: 50%;
+    height: 300px; 
+}
+
+.cuadroAzul a{
+    padding: 2rem;
+    border: 6px solid white;
+}
+
+.cuadroAzul a:hover{
+    border: 6px solid black;
+    color: black;
+    transition: all 0.5s ease;
+}
+
+@media (max-width: 940px) { 
+    .cuadro-obras{
+        grid-template-columns: repeat(3,1fr);
+        padding: 11rem;
+    }
+}
+
+@media (max-width: 769px) { 
+    .cuadro-obras{
+        grid-template-columns: repeat(2,1fr);
+        padding: 8rem;
+    }
+    .cuadroGrande{
+        flex-direction: column;
+        margin-bottom: 2rem;        
+    }
+    .cuadroBlanco{
+        width: 100%;        
+    }
+    .cuadroAzul{
+        width: 100%;
+    }
+}
+
+@media (max-width: 450px) { 
+    .cuadro-obras{
+        grid-template-columns: repeat(1,1fr);
+        width: 100%;
+        padding: 10rem 0rem 8rem 0rem;
+        gap: 0;
+    }
+    .card{
+        width: 100%;
+        box-shadow:none;
+    }
+    .card p{
+        font-weight: bold;
+        padding: 1rem;
+    }
+    .foto{
+        width: 100%;
+    }
+}
