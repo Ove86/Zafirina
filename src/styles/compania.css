@@ -1,0 +1,212 @@
+/* Imagen principal */
+
+.imagen{
+    display: flex;
+    background-image: url(/src/img/compania/main.webp);
+    width: 100%;
+    height: 100vh;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    transition: all 1s;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.imagen h1{
+    color: white;
+    font-family: --letrastitulo;
+    font-size: 5em;
+    text-shadow: 8px 8px 10px black;
+    animation: fadeIn;
+    animation-duration: 3s;
+    padding: 5rem;
+}
+
+@media (max-width: 900px) {
+    .imagen h1{
+        font-size: 5em;
+    }    
+}
+@media (max-width: 769px) {
+    .imagen h1{
+        font-size: 4em;
+    }    
+}
+@media (max-width: 490px) {
+    .imagen{
+        height: 70vh;
+    } 
+    .imagen h1{
+        font-size: 3.8em;
+    }
+}
+
+
+/* Cuadrado + imagen */
+
+.cuadroGrande-compania{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+}
+
+.cuadroGrande-compania h3, p{
+    margin: 0;
+}
+
+.cuadroAzul-compania{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background-color: var(--azul);
+    height: auto;
+    padding-bottom: 3rem;
+    padding: 3rem;
+}
+
+.descripcion-compania{
+    color: white;
+}
+
+.descripcion-compania span{
+    font-size: 0.5em;
+}
+
+.recuadro{
+    background-color: white;
+    width: 160px;
+    color: var(--azul);
+    font-weight: bold;
+    text-align: center;
+}
+
+.cuadroImagen-compania{
+    background-image: url(/src/img/compania/sentados.webp);
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: auto;
+}
+
+@media (max-width: 768px) { 
+    .cuadroGrande-compania{
+        grid-template-columns: none;
+        grid-template-rows: repeat(2,1fr);
+
+    }
+    .cuadroImagen-compania{
+        background-position: center;
+    }
+}
+
+/* Listado 3 filas */
+
+.lista3-compania{
+    background-color: rgb(249, 249, 249);
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 3rem;
+}
+
+.card-compania{
+    padding: 5rem;
+}
+
+.card-compania h1{
+    color: rgb(43, 43, 43);
+    font-size: 1.8em;
+    margin-bottom: 1rem;
+}
+.card-compania p{
+    color: rgb(108, 108, 108);
+}
+
+@media (max-width: 768px) { 
+    .lista3-compania{
+        grid-template-columns: none;
+        grid-template-rows: repeat(3);
+        gap: 5rem;
+        padding: 5rem 2rem;
+    }
+    .card-compania{
+        padding: 0rem 2rem;
+        margin: auto;
+    }
+    .card-compania h1{
+        margin-top: 0;
+    }
+}
+
+
+/* Conocenos */
+
+.conocenos{
+    background-color: rgb(4, 4, 4);
+    display: flex;
+    flex-direction: column;
+    padding: 3rem;
+}
+
+.texto-conocenos p{
+    color: var(--azul);
+    width: 160px;
+    background-color: white;
+    font-weight: bold;
+    text-align: center;
+}
+
+.texto-conocenos h3{
+    color: white;
+}
+
+.personas{
+    display: flex;
+    justify-content: space-evenly;
+    padding: 2rem;
+    color: white;
+    margin-bottom: 1rem;
+}
+
+.personas a:hover{
+    transform: scale(1.1);
+    transition: 0.5s ease-in-out;   
+}
+
+@media (max-width: 490px) {
+    .personas{
+        flex-direction: column;
+        align-items: center;
+        padding: 0;
+    }
+    
+    .personas img{
+        padding: 3rem 0rem;
+    }
+}
+
+.dosPartes{
+    padding: 10rem 0rem 5rem 0rem;
+    width: 80%;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+}
+
+.izqImg{
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+
+.derText{
+    color: white;
+}
+
+@media (max-width: 400px) { 
+.dosPartes{
+    grid-template-columns: none;
+    grid-template-rows: repeat(2, 1fr);
+}
+}

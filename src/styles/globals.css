@@ -1,0 +1,37 @@
+:root {
+    --gris: #adadad;
+    --grisOscuro: #333;
+    --grisClaro: #d1d1d1;
+    --negro: #1a1a1a;
+    --rojo: rgb(255, 0, 0);
+    --azul: rgb(0, 170, 255);
+    --letrastitulo: 'EB Garamond', serif;
+}
+
+html {
+    font-size: 62.5%;
+    box-sizing: border-box;
+    list-style-type: none;
+    list-style: none;
+}
+
+*,*:before,*:after {
+    box-sizing: inherit;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    font-size: 1.6rem;
+    line-height: 1.6;
+    margin: 0;
+}
+
+a {
+    text-decoration: none;
+    color: white;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
