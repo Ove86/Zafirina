@@ -1,14 +1,10 @@
-import { Link } from 'react-router-dom'
-import "../styles/contacto.css"
-import { useEffect, useState, useRef} from "react"
+import Link from "next/link";
+import style from "../styles/contacto.module.css"
+import { useState, useRef} from "react"
 import ReCAPTCHA from 'react-google-recaptcha';
-import NavbarDos from '../components/NavbarDos.jsx'
-import Footer from '../components/footer.jsx'
+import Layout from "@/components/layout";
 
 export default function Contacto() {
-  useEffect(()=>{
-    document.title = 'La Zafirina | Contacto'
-  })
 
   const [captchaValido, cambiarCaptchaValido] = useState(null);
     const [formValido, cambiarFormValido] = useState(false);
@@ -44,15 +40,18 @@ export default function Contacto() {
 
   return (
     <>
-      <NavbarDos />
-      <div className="fondo-contacto">
-        <div className="formulario">
+      <Layout
+        title={'Contacto'}
+        description={'La zafirina.'}>
+
+      <div className={style.fondo}>
+        <div className={style.formulario}>
           <h2>CONTACTO</h2>
           <p>Cuéntanos tu consulta o proyecto</p>
 
           {!formValido &&
 
-            <form  className="form" onSubmit={enviarEmail}>          
+            <form  className={style.form} onSubmit={enviarEmail}>          
               <label htmlFor="nombre">Nombre y Apellidos:</label>
               <input type="text" id= "nombre" name="nombre" placeholder="Pon tu nombre aquí" required />
 
@@ -76,18 +75,19 @@ export default function Contacto() {
                 <p>Por favor, rellena el captcha</p>
               </div>}
 
-              <button className="enviar" type="submit" value="Submit">Enviar</button>
+              <button className={style.enviar} type="submit" value="Submit">Enviar</button>
               </form>
               }
             {formValido &&
-              <div className="email">
+              <div className={style.email}>
                 <p>Email enviado correctamente.</p>
-                <Link to="/">Volver</Link>
+                <Link href="/">Volver</Link>
               </div>
             }            
             </div>
           </div>
-      <Footer />
+          
+      </Layout>
     </>
     
   )

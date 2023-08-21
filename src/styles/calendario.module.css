@@ -3,19 +3,19 @@
 @import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@300;400;500;600&display=swap');
  
 
-.faq-container {    
+.faqContainer {    
   max-width: 800px;
   margin: 0px auto 50px auto;
   padding: 2rem;
 }
-.faq-container h2 {
+.faqCcontainer h2 {
   margin-bottom: 5rem;
   font-size: 2.5rem;
   font-weight: 600;
   text-align: center;
   color: #ffffff;
 }
-details { 
+.details { 
   background-color: #f6f8fa;
   width: 100%;
   margin-bottom: 1rem;   
@@ -24,34 +24,34 @@ details {
   color: #000000;
   position: relative;  
 }
-details summary {  
+.details summary {  
   font-weight: 400;
   font-size: 1.25rem;
   padding: 1rem;
   cursor: pointer;
   list-style: none;
 }
-details p {
+.details p {
   padding: 1rem;
   margin: 0 1rem 1rem 1rem;
   background: #dedede;
   border-left: 2px solid #364f6b;
 }
 
-details:hover,
-details[open] {
+.details:hover,
+.details[open] {
   box-shadow: 0px 0px 10px var(--azul);
 }
 
-details[open] {
+.details[open] {
   background: #ffffff;
 }
 
-details[open] summary {
+.details[open] summary {
   font-weight: 600;
 }
 
-details summary::before {
+.details summary::before {
   position: absolute;
     font-family: "Font Awesome 6 Free";
     font-weight: 700;
@@ -61,12 +61,12 @@ details summary::before {
     right: 16px;  
 }
 
-details[open] summary::before {
+.details[open] summary::before {
   -webkit-animation: rotate 0.6s ease-in-out both;
           animation: rotate-emoji 0.6s ease-in-out both;
 }
 
-@-webkit-keyframes rotate-emoji {
+@keyframes rotate-emoji {
   0% {
     -webkit-transform: rotate(0);
             transform: rotate(0);

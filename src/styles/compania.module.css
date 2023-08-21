@@ -2,7 +2,7 @@
 
 .imagen{
     display: flex;
-    background-image: url(/src/img/compania/main.webp);
+    background-image: url(/img/compania/main.webp);
     width: 100%;
     height: 100vh;
     background-position: center;
@@ -46,16 +46,19 @@
 
 /* Cuadrado + imagen */
 
-.cuadroGrande-compania{
+.cuadroGrande{
     display: grid;
     grid-template-columns: repeat(2,1fr);
 }
 
-.cuadroGrande-compania h3, p{
+.cuadroGrande h3{
+    margin: 0;
+}
+.cuadroGrande p{
     margin: 0;
 }
 
-.cuadroAzul-compania{
+.cuadroAzul{
     display: flex;
     flex-direction: column;
     justify-content: center;
@@ -67,11 +70,11 @@
     padding: 3rem;
 }
 
-.descripcion-compania{
+.descripcion{
     color: white;
 }
 
-.descripcion-compania span{
+.descripcion span{
     font-size: 0.5em;
 }
 
@@ -83,58 +86,58 @@
     text-align: center;
 }
 
-.cuadroImagen-compania{
-    background-image: url(/src/img/compania/sentados.webp);
+.cuadroImagen{
+    background-image: url(/img/compania/sentados.webp);
     background-repeat: no-repeat;
     background-size: cover;
     height: auto;
 }
 
 @media (max-width: 768px) { 
-    .cuadroGrande-compania{
+    .cuadroGrande{
         grid-template-columns: none;
         grid-template-rows: repeat(2,1fr);
 
     }
-    .cuadroImagen-compania{
+    .cuadroImagen{
         background-position: center;
     }
 }
 
 /* Listado 3 filas */
 
-.lista3-compania{
+.lista3{
     background-color: rgb(249, 249, 249);
     display: grid;
     grid-template-columns: repeat(3,1fr);
     gap: 3rem;
 }
 
-.card-compania{
+.card{
     padding: 5rem;
 }
 
-.card-compania h1{
+.card h1{
     color: rgb(43, 43, 43);
     font-size: 1.8em;
     margin-bottom: 1rem;
 }
-.card-compania p{
+.card p{
     color: rgb(108, 108, 108);
 }
 
 @media (max-width: 768px) { 
-    .lista3-compania{
+    .lista3{
         grid-template-columns: none;
         grid-template-rows: repeat(3);
         gap: 5rem;
         padding: 5rem 2rem;
     }
-    .card-compania{
+    .card{
         padding: 0rem 2rem;
         margin: auto;
     }
-    .card-compania h1{
+    .card h1{
         margin-top: 0;
     }
 }
@@ -149,7 +152,7 @@
     padding: 3rem;
 }
 
-.texto-conocenos p{
+.texto p{
     color: var(--azul);
     width: 160px;
     background-color: white;
@@ -157,7 +160,7 @@
     text-align: center;
 }
 
-.texto-conocenos h3{
+.texto h3{
     color: white;
 }
 

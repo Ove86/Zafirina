@@ -1,5 +1,5 @@
-import { Link, Outlet } from "react-router-dom"
-import '../styles/navbar.css'
+import Link from 'next/link';
+import style from '../styles/navbar.module.css'
 import {useState} from "react"
 
 export default function NavbarDos() {
@@ -22,9 +22,9 @@ export default function NavbarDos() {
  
   return (
     <>
-    <nav className="navbar">
-      <Link className="logo " to="/"> 
-          <img src='src/img/logoBlue.png' height="auto" width="117" alt="Logo La Zafirina"/>
+    <nav className={style.navbar}>
+      <Link className="logo " href="/"> 
+          <img src='/img/logoBlue.png' height="auto" width="117" alt="Logo La Zafirina"/>
       </Link>
       <button className="barras animate__animated animate__rubberBand" onClick={abrir} >
         <i className={open ? "fa-solid fa-x":"fa-solid fa-bars"} style={{color:"#7b7b7b"}} id="dropdown_menu"></i>
@@ -33,35 +33,33 @@ export default function NavbarDos() {
       <div className='navLinks'>
           <div className="mainLinks">
             <ul>
-              <li><Link to="/espectaculos"> Espectáculos </Link></li>
-              <li><Link to="/compania">La Compañía </Link></li>
-              <li><Link to="/calendario"> Calendario </Link></li>
-              <li><Link to="/contacto"> Contacto </Link></li>
+              <li><Link href="/espectaculos"> Espectáculos </Link></li>
+              <li><Link href="/compania">La Compañía </Link></li>
+              <li><Link href="/calendario"> Calendario </Link></li>
+              <li><Link href="/contacto"> Contacto </Link></li>
             </ul>
           </div>          
           <div className="RSociales">
-            <Link to="https://www.youtube.com/@lazafirina3623" target="blank"> 
+            <Link href="https://www.youtube.com/@lazafirina3623" target="blank"> 
               <i className="fa-brands fa-youtube fa-l" ></i>
             </Link>
-            <Link to="https://www.instagram.com/la_zafirina/" target="blank"> 
+            <Link href="https://www.instagram.com/la_zafirina/" target="blank"> 
               <i className="fa-brands fa-instagram fa-l"></i>
             </Link>
-            <Link to="https://www.facebook.com/lazafirina" target="blank">
+            <Link href="https://www.facebook.com/lazafirina" target="blank">
               <i className="fa-brands fa-facebook fa-l"></i>
             </Link>
-            <Link to="https://twitter.com/Lazafirina" target="blank">
+            <Link href="https://twitter.com/Lazafirina" target="blank">
               <i className="fa-brands fa-twitter fa-l"></i>
             </Link>
           </div>
           
           <div className="contacto">
-            <Link to="tel:+34655809853"><i className="fa-solid fa-phone fa-xs"></i> 655 809 853 </Link><br/>
-            <Link to="mailto:hola@lazafirina.com"><i className="fa-solid fa-envelope fa-xs"></i> hola@lazafirina.com </Link>
+            <Link href="tel:+34655809853"><i className="fa-solid fa-phone fa-xs"></i> 655 809 853 </Link><br/>
+            <Link href="mailto:hola@lazafirina.com"><i className="fa-solid fa-envelope fa-xs"></i> hola@lazafirina.com </Link>
           </div>
         
       </div>
-    
-    <Outlet />
     </>
   )
 }

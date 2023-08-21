@@ -1,38 +1,39 @@
-import { Link } from 'react-router-dom'
-import '../styles/calendario.css'
-import { useEffect } from "react"
-import Navbar from '../components/Navbar.jsx'
-import Footer from '../components/footer.jsx'
+import Link from 'next/link'
+import style from '../styles/calendario.module.css'
+import { useRef } from 'react';
+import Layout from '@/components/layout';
 
 
 export default function Calendario() {
-  useEffect(()=>{
-    document.title = 'La Zafirina | Calendario'
-  })
+  
+  const useDetail = useRef()
 
-  const closeDetails = document.querySelectorAll('details');
-
-  closeDetails.forEach(details => {
-    details.addEventListener('toggle', (e) => {
-        if (details.open) {
-            closeDetails.forEach(details => {
-                if (details != e.target && details.open) {
-                    details.open = false;
-                }
-            });
-        }
-    });
-  });
-
-
-  return (
-    <>
-    <Navbar />
+  function details () {
+    const closeDetails = document.querySelectorAll('details');
+    
+    closeDetails.forEach(details => {
+      details.addEventListener('toggle', (e) => {
+          if (details.open) {
+              closeDetails.forEach(details => {
+                  if (details != e.target && details.open) {
+                      details.open = false;
+                  }
+              });
+            }
+          });
+        });
+  }     
+      
+      return (
+        <>
+    <Layout
+      title={'Calendario'}
+      description={'Fechas de las obras de La Zafirina.'}>
 
     <div style={{paddingTop:'10rem'}}>
-      <section className="faq-container">
+      <section className={style.faqContainer}>
         <h2>Calendario de nuestras obras</h2>
-        <details>
+        <details className={style.details} ref={details}>
           <summary>Espectáculos 2024</summary>
           <p style={{fontSize:'0.9em'}}>
               <span style={{fontWeight:'lighter', fontSize:'0.5em'}}>24/02/2024</span><br/>
@@ -40,7 +41,7 @@ export default function Calendario() {
             - Teatro Serrano / Segorbe (Castellón)
             </p>
         </details>
-        <details open>
+        <details className={style.details} open>
           <summary>Espectáculos 2023</summary>
             <p style={{fontSize:'0.9em'}}>
               <span style={{fontWeight:'lighter', fontSize:'0.5em'}}>27/11/2023</span><br/>
@@ -119,7 +120,7 @@ export default function Calendario() {
             </p>
         </details>
 
-        <details>
+        <details className={style.details}>
           <summary>Espectáculos 2022</summary>
           <p style={{fontSize:'0.9em'}}>
             <span style={{fontWeight:'lighter', fontSize:'0.5em'}}>02/10/2022</span><br/>
@@ -144,7 +145,7 @@ export default function Calendario() {
 
         </details>
           
-        <details>
+        <details className={style.details}>
           <summary>Espectáculos 2021</summary>
           <p style={{fontSize:'0.9em'}}>
             <span style={{fontWeight:'lighter', fontSize:'0.5em'}}>15/10/2021</span><br/>
@@ -203,7 +204,7 @@ export default function Calendario() {
           </p>
         </details>
           
-        <details>
+        <details className={style.details}>
           <summary>Espectáculos 2020</summary>
           <p style={{fontSize:'0.9em'}}>
             <span style={{fontWeight:'lighter', fontSize:'0.5em'}}>05/12/2020</span><br/>
@@ -262,7 +263,7 @@ export default function Calendario() {
           </p>
         </details>
           
-        <details>
+        <details className={style.details}>
           <summary>Espectáculos 2019</summary>
           <p style={{fontSize:'0.9em'}}>
             <span style={{fontWeight:'lighter', fontSize:'0.5em'}}>30/11/2019</span><br/>
@@ -326,7 +327,7 @@ export default function Calendario() {
           </p>
         </details>
 
-        <details>
+        <details className={style.details}>
           <summary>Espectáculos 2018</summary>
             <p style={{fontSize:'0.9em'}}>
             <span style={{fontWeight:'lighter', fontSize:'0.5em'}}>15/12/2018</span><br/>
@@ -430,7 +431,7 @@ export default function Calendario() {
             </p>
         </details>
 
-        <details>
+        <details className={style.details}>
           <summary>Espectáculos 2017</summary>
             <p style={{fontSize:'0.9em'}}>
               <span style={{fontWeight:'lighter', fontSize:'0.5em'}}>16/12/2017</span><br/>
@@ -499,7 +500,7 @@ export default function Calendario() {
             </p>
         </details>
 
-        <details>
+        <details className={style.details}>
           <summary>Espectáculos 2016</summary>
             <p style={{fontSize:'0.9em'}}>
               <span style={{fontWeight:'lighter', fontSize:'0.5em'}}>22/12/2016</span><br/>
@@ -558,7 +559,7 @@ export default function Calendario() {
             </p>
         </details>  
 
-        <details>
+        <details className={style.details}>
           <summary>Espectáculos 2015</summary>
             <p style={{fontSize:'0.9em'}}>
               <span style={{fontWeight:'lighter', fontSize:'0.5em'}}>17/05/2015</span><br/>
@@ -590,15 +591,15 @@ export default function Calendario() {
       </section>
     </div>
 
-    <div className="cuadroGrande">
-          <div className="cuadroAzul">
-            <Link to="/contacto" className=''>
+    <div className={style.cuadroGrande}>
+          <div className={style.cuadroAzul}>
+            <Link href="/contacto">
               <p>Contacta con nosotros</p>
               <h3>¿Hablamos?</h3>
             </Link>   
           </div>
-          <div className="cuadroBlanco">
-            <Link to="/compania" className=''>
+          <div className={style.cuadroBlanco}>
+            <Link href="/compania">
               <p>Continua explorando</p>
               <h3>Conócenos</h3>
             </Link>            
@@ -606,7 +607,7 @@ export default function Calendario() {
 
     </div>
 
-    <Footer />
+    </Layout>
     </>
   )
 }
