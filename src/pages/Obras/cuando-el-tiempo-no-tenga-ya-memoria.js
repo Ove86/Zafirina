@@ -47,7 +47,7 @@ export default function Cetntym() {
               </div>
           </div>
           <div className="video-obra">
-            <iframe src="https://www.youtube.com/embed/bbNf1mXwYuI" title="Cuando el tiempo no tenga ya memoria" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowFullScreen></iframe>
+            <iframe className={style.iframe} src="https://www.youtube.com/embed/bbNf1mXwYuI" title="Cuando el tiempo no tenga ya memoria" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowFullScreen></iframe>
           </div>         
         </div>
 

@@ -1,5 +1,5 @@
 import { useState } from "react"
-import "/src/styles/obra.css"
+import style from "@/styles/obra.module.css"
 
 const ImageSlider = ({slides}) => {
     
@@ -29,11 +29,11 @@ const ImageSlider = ({slides}) => {
     }
 
     return(
-        <div className="sliderStyles">
-            <div className="leftArrow" onClick={goToPrevious}>
+        <div className={style.sliderStyles}>
+            <div className={style.leftArrow} onClick={goToPrevious}>
                 <i className="fa-solid fa-chevron-left" style={{margin: '0 10px'}}></i>
             </div>
-            <div className="rightArrow" onClick={goToNext}>
+            <div className={style.rightArrow} onClick={goToNext}>
                 <i className="fa-solid fa-chevron-right" style={{margin: '0 10px'}}></i>
             </div>
             <div style={slideStyles}></div>

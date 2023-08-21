@@ -53,7 +53,7 @@ export default function Lqct() {
               </div>
           </div>
           <div className="video-obra">
-            <iframe src="https://www.youtube.com/embed/oYeW9O9a27o" title="Los que comen tierra" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowFullScreen></iframe>
+            <iframe className={style.iframe} src="https://www.youtube.com/embed/oYeW9O9a27o" title="Los que comen tierra" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowFullScreen></iframe>
           </div>         
         </div>
 

@@ -23,7 +23,7 @@ export default function Chucho() {
 
 
     <div className={style.background}>
-      <div className='imagen-obra' style={{backgroundImage:'url(src/img/espectaculos/chucho/chucho-main.webp)'}}>
+      <div className='imagen-obra' style={{backgroundImage:'url(/img/espectaculos/chucho/chucho-main.webp)'}}>
         <h3>CHUCHO</h3>
       </div>
       <div className='grid-2partes'>
@@ -34,7 +34,7 @@ export default function Chucho() {
             <p>Son un padre y una madre que discuten la custodia de su hija. Se puede decir que en ese preciso momento asistimos a la parte más fea de la especie humana.</p>
             <br/><p style={{fontStyle:'italic', fontSize:'0.8em'}}>Finalista Premios Max - Mejor autoría revelación. Candidato Premios Max - Mejor espectáculo revelación y mejor actriz protagonista. Ganadora 2º Torneo de Dramaturgia Valenciana. Premio Teatro Autor Exprés Fundación SGAE. Nominada mejor texto Premio de las Artes Escénicas Valencianas. Nominada Premios de la Crítica Valenciana. Traducida al euskera y polaco.</p>
           </div>
-          <img src="/img/espectaculos/chucho/premiosMax.jpg" style={{height: 'auto', width: '300px', margin:'0 auto'}}></img>
+          <img src="//espectaculos/chucho/premiosMax.jpg" style={{height: 'auto', width: '300px', margin:'0 auto'}}></img>
           <div className='criticas-obra'>
             <h2>Críticas</h2>
             <div className='flex-critica'>
@@ -61,7 +61,7 @@ export default function Chucho() {
               </div>
           </div>
           <div className="video-obra">
-            <iframe src="https://www.youtube.com/embed/79pks7tUt3w" title="CHUCHO | Trailer" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowFullScreen></iframe>
+            <iframe className={style.iframe} src="https://www.youtube.com/embed/79pks7tUt3w" title="CHUCHO | Trailer" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowFullScreen></iframe>
           </div>         
         </div>
 
@@ -73,7 +73,7 @@ export default function Chucho() {
 
         <div className="secciones-obra">
             <div className="cartel-obra">
-              <img className="img-cartel-obra" src="src/img/espectaculos/chucho/chucho-cartel.webp" alt="Obra de teatro Chucho" />
+              <img className="img-cartel-obra" src="/img/espectaculos/chucho/chucho-cartel.webp" alt="Obra de teatro Chucho" />
             </div>
 
             <div className="ficha-artistica-obra">

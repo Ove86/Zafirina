@@ -24,7 +24,7 @@ return (
         description={'La zafirina.'}>
 
     <div className={style.background}>
-      <div className='imagen-obra' style={{backgroundImage:'url(src/img/espectaculos/csefnfc/csefnfc-main.webp)'}}>
+      <div className='imagen-obra' style={{backgroundImage:'url(/img/espectaculos/csefnfc/csefnfc-main.webp)'}}>
         <h3>Como si el fuego no fuera contigo</h3>
       </div>
       <div className='grid-2partes'>
@@ -62,7 +62,7 @@ return (
               </div>
           </div>
           <div className="video-obra">
-            <iframe src="https://www.youtube.com/embed/GCiKIaQl744" title="CHUCHO | Trailer" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowFullScreen></iframe>
+            <iframe className={style.iframe} src="https://www.youtube.com/embed/GCiKIaQl744" title="CHUCHO | Trailer" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowFullScreen></iframe>
           </div>         
         </div>
 
@@ -74,7 +74,7 @@ return (
 
         <div className="secciones-obra">
             <div className="cartel-obra">
-              <img className="img-cartel-obra" src="src/img/espectaculos/csefnfc/csefnfc-cartel.webp" alt="Obra de teatro Chucho" />
+              <img className="img-cartel-obra" src="/img/espectaculos/csefnfc/csefnfc-cartel.webp" alt="Obra de teatro Chucho" />
             </div>
 
             <div className="ficha-artistica-obra">

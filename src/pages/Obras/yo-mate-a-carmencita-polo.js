@@ -38,7 +38,7 @@ export default function Ymacp() {
         </div>
         <div className="right-obra">
           <div className="video-obra">
-            <iframe src="https://www.youtube.com/embed/5WHL7kOMuS4" title="Yo maté a Carmencita Polo" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowFullScreen></iframe>
+            <iframe className={style.iframe} src="https://www.youtube.com/embed/5WHL7kOMuS4" title="Yo maté a Carmencita Polo" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowFullScreen></iframe>
           </div>         
         </div>
 
