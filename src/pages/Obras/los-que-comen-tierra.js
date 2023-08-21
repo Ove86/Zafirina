@@ -1,31 +1,29 @@
-import "/src/styles/obra.css"
-import { useEffect} from "react"
-import NavbarDos from '../../components/NavbarDos'
-import Footer from '/src/components/footer'
+import style from "@/styles/obra.module.css"
+import Layout from "@/components/layout"
 import ImageSlider from '../../components/ImageSlider'
 
 export default function Lqct() {
-  useEffect(()=>{
-    document.title = 'La Zafirina | Los que comen tierra - Obra de teatro'
-  })
 
   const slides = [
-    {url: 'src/img/espectaculos/lqct/lqct1.webp', title:'Los que comen tierra 1'},
-    {url: 'src/img/espectaculos/lqct/lqct2.webp', title:'Los que comen tierra 2'},
-    {url: 'src/img/espectaculos/lqct/lqct3.webp', title:'Los que comen tierra 3'},
-    {url: 'src/img/espectaculos/lqct/lqct4.webp', title:'Los que comen tierra 4'},
-    {url: 'src/img/espectaculos/lqct/lqct5.webp', title:'Los que comen tierra 5'},
-    {url: 'src/img/espectaculos/lqct/lqct6.webp', title:'Los que comen tierra 6'},
-    {url: 'src/img/espectaculos/lqct/lqct7.webp', title:'Los que comen tierra 7'},
-    {url: 'src/img/espectaculos/lqct/lqct8.webp', title:'Los que comen tierra 8'},
-    {url: 'src/img/espectaculos/lqct/lqct9.webp', title:'Los que comen tierra 9'}
+    {url: '/img/espectaculos/lqct/lqct1.webp', title:'Los que comen tierra 1'},
+    {url: '/img/espectaculos/lqct/lqct2.webp', title:'Los que comen tierra 2'},
+    {url: '/img/espectaculos/lqct/lqct3.webp', title:'Los que comen tierra 3'},
+    {url: '/img/espectaculos/lqct/lqct4.webp', title:'Los que comen tierra 4'},
+    {url: '/img/espectaculos/lqct/lqct5.webp', title:'Los que comen tierra 5'},
+    {url: '/img/espectaculos/lqct/lqct6.webp', title:'Los que comen tierra 6'},
+    {url: '/img/espectaculos/lqct/lqct7.webp', title:'Los que comen tierra 7'},
+    {url: '/img/espectaculos/lqct/lqct8.webp', title:'Los que comen tierra 8'},
+    {url: '/img/espectaculos/lqct/lqct9.webp', title:'Los que comen tierra 9'}
   ];
 
   return (
     <>
-    <NavbarDos/>
-    <div className="background-obra">
-      <div className='imagen-obra' style={{backgroundImage:'url(src/img/espectaculos/lqct/lqct-main.webp)'}}>
+    <Layout
+        title={'Los que comen tierra'}
+        description={'La zafirina.'}>
+
+    <div className={style.background}>
+      <div className='imagen-obra' style={{backgroundImage:'url(/img/espectaculos/lqct/lqct-main.webp)'}}>
         <h3>Los que comen tierra</h3>
       </div>
       <div className='grid-2partes'>
@@ -67,7 +65,7 @@ export default function Lqct() {
 
         <div className="secciones-obra">
             <div className="cartel-obra">
-              <img className="img-cartel-obra" src="src/img/espectaculos/lqct/lqct-cartel.webp" alt="Obra de teatro - Los que comen tierra" />
+              <img className="img-cartel-obra" src="/img/espectaculos/lqct/lqct-cartel.webp" alt="Obra de teatro - Los que comen tierra" />
             </div>
 
             <div className="ficha-artistica-obra">
@@ -102,7 +100,7 @@ export default function Lqct() {
           </div>
     </div>
 
-    <Footer />
+    </Layout>
     </>
   )
 }

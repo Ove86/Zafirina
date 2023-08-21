@@ -1,27 +1,26 @@
-import "/src/styles/obra.css"
-import { useEffect} from "react"
-import NavbarDos from '../../components/NavbarDos'
-import Footer from '/src/components/footer'
+import style from "@/styles/obra.module.css"
+import Layout from "@/components/layout"
 import ImageSlider from '../../components/ImageSlider'
 
+
 export default function Ymacp() {
-  useEffect(()=>{
-    document.title = 'La Zafirina | Yo maté a Carmencita Polo - Obra de teatro'
-  })
 
   const slides = [
-    {url: 'src/img/espectaculos/ymacp/ymacp1.webp', title:'Yo maté a Carmencita Polo 1'},
-    {url: 'src/img/espectaculos/ymacp/ymacp2.webp', title:'Yo maté a Carmencita Polo 2'},
-    {url: 'src/img/espectaculos/ymacp/ymacp3.webp', title:'Yo maté a Carmencita Polo 3'},
-    {url: 'src/img/espectaculos/ymacp/ymacp4.webp', title:'Yo maté a Carmencita Polo 4'},
-    {url: 'src/img/espectaculos/ymacp/ymacp5.webp', title:'Yo maté a Carmencita Polo 5'}
+    {url: '/img/espectaculos/ymacp/ymacp1.webp', title:'Yo maté a Carmencita Polo 1'},
+    {url: '/img/espectaculos/ymacp/ymacp2.webp', title:'Yo maté a Carmencita Polo 2'},
+    {url: '/img/espectaculos/ymacp/ymacp3.webp', title:'Yo maté a Carmencita Polo 3'},
+    {url: '/img/espectaculos/ymacp/ymacp4.webp', title:'Yo maté a Carmencita Polo 4'},
+    {url: '/img/espectaculos/ymacp/ymacp5.webp', title:'Yo maté a Carmencita Polo 5'}
   ];
 
   return (
     <>
-    <NavbarDos/>
-    <div className="background-obra">
-      <div className='imagen-obra' style={{backgroundImage:'url(src/img/espectaculos/ymacp/ymacp-main.webp)'}}>
+    <Layout
+        title={'Yo maté a Carmencita Polo'}
+        description={'La zafirina.'}>
+
+    <div className={style.background}>
+      <div className='imagen-obra' style={{backgroundImage:'url(/img/espectaculos/ymacp/ymacp-main.webp)'}}>
         <h3>Yo maté a Carmencita Polo</h3>
       </div>
       <div className='grid-2partes'>
@@ -51,7 +50,7 @@ export default function Ymacp() {
 
         <div className="secciones-obra">
             <div className="cartel-obra">
-              <img className="img-cartel-obra" src="src/img/espectaculos/ymacp/ymacp-cartel.webp" alt="Obra de teatro - Yo maté a Carmencita Polo" />
+              <img className="img-cartel-obra" src="/img/espectaculos/ymacp/ymacp-cartel.webp" alt="Obra de teatro - Yo maté a Carmencita Polo" />
             </div>
 
             <div className="ficha-artistica-obra">
@@ -80,7 +79,7 @@ export default function Ymacp() {
           </div>
     </div>
 
-    <Footer />
+    </Layout>
     </>
   )
 }

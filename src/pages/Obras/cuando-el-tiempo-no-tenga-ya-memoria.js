@@ -1,28 +1,26 @@
-import "/src/styles/obra.css"
-import { useEffect} from "react"
-import NavbarDos from '../../components/NavbarDos'
-import Footer from '/src/components/footer'
+import style from "@/styles/obra.module.css"
+import Layout from "@/components/layout"
 import ImageSlider from '../../components/ImageSlider'
 
 export default function Cetntym() {
-  useEffect(()=>{
-    document.title = 'La Zafirina | Cuando el tiempo no tenga ya memoria - Obra de teatro'
-  })
 
   const slides = [
-    {url: 'src/img/espectaculos/cetntym/cetntym1.webp', title:'cuando el tiempo no tenga ya memoria 1'},
-    {url: 'src/img/espectaculos/cetntym/cetntym2.webp', title:'cuando el tiempo no tenga ya memoria 2'},
-    {url: 'src/img/espectaculos/cetntym/cetntym3.webp', title:'cuando el tiempo no tenga ya memoria 3'},
-    {url: 'src/img/espectaculos/cetntym/cetntym4.webp', title:'cuando el tiempo no tenga ya memoria 4'},
-    {url: 'src/img/espectaculos/cetntym/cetntym5.webp', title:'cuando el tiempo no tenga ya memoria 5'},
-    {url: 'src/img/espectaculos/cetntym/cetntym6.webp', title:'cuando el tiempo no tenga ya memoria 6'}
+    {url: '/img/espectaculos/cetntym/cetntym1.webp', title:'cuando el tiempo no tenga ya memoria 1'},
+    {url: '/img/espectaculos/cetntym/cetntym2.webp', title:'cuando el tiempo no tenga ya memoria 2'},
+    {url: '/img/espectaculos/cetntym/cetntym3.webp', title:'cuando el tiempo no tenga ya memoria 3'},
+    {url: '/img/espectaculos/cetntym/cetntym4.webp', title:'cuando el tiempo no tenga ya memoria 4'},
+    {url: '/img/espectaculos/cetntym/cetntym5.webp', title:'cuando el tiempo no tenga ya memoria 5'},
+    {url: '/img/espectaculos/cetntym/cetntym6.webp', title:'cuando el tiempo no tenga ya memoria 6'}
   ];
 
   return (
     <>
-    <NavbarDos/>
-    <div className="background-obra">
-      <div className='imagen-obra' style={{backgroundImage:'url(src/img/espectaculos/cetntym/cetntym-main.webp)'}}>
+    <Layout
+        title={'Cuando el tiempo no tenga ya memoria'}
+        description={'La zafirina.'}>
+
+    <div className={style.background}>
+      <div className='imagen-obra' style={{backgroundImage:'url(/img/espectaculos/cetntym/cetntym-main.webp)'}}>
         <h3>Cuando el tiempo no tenga ya memoria</h3>
       </div>
       <div className='grid-2partes'>
@@ -61,7 +59,7 @@ export default function Cetntym() {
 
         <div className="secciones-obra">
             <div className="cartel-obra">
-              <img className="img-cartel-obra" src="src/img/espectaculos/cetntym/cetntym-cartel.webp" alt="Obra de teatro - Cuando el tiempo no tenga ya memoria" />
+              <img className="img-cartel-obra" src="/img/espectaculos/cetntym/cetntym-cartel.webp" alt="Obra de teatro - Cuando el tiempo no tenga ya memoria" />
             </div>
 
             <div className="ficha-artistica-obra">
@@ -88,7 +86,7 @@ export default function Cetntym() {
           </div>
     </div>
 
-    <Footer />
+    </Layout>
     </>
   )
 }

@@ -1,19 +1,16 @@
-import "/src/styles/compania.css"
-import { useEffect} from "react"
-import NavbarDos from '../../components/NavbarDos'
-import Footer from '/src/components/footer'
+import style from "@/styles/compania.module.css"
+import Layout from "@/components/layout"
 
 
 export default function Mafalda() {
-  useEffect(()=>{
-    document.title = 'La Zafirina | Mafalda Bellido'
-  })
    
   return (
     <>
-    <NavbarDos />
+    <Layout
+        title={'Mafalda Bellido'}
+        description={'La zafirina.'}>
 
-    <div className="dosPartes">
+    <div className={style.dosPartes}>
 
         <div className="izqImg" style={{backgroundImage: 'url(src/img/compania/mafalda.webp)'}}/>
         <div className="derText">
@@ -25,7 +22,7 @@ export default function Mafalda() {
 
     </div>
 
-    <Footer />
+    </Layout>
     </>
   )
 }

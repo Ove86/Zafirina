@@ -1,33 +1,29 @@
-import "/src/styles/obra.css"
-import { useEffect} from "react"
-import NavbarDos from '../../components/NavbarDos'
-import Footer from '/src/components/footer'
+import style from "@/styles/obra.module.css"
+import Layout from "@/components/layout"
 import ImageSlider from '../../components/ImageSlider'
 
-
 export default function Csefnfc() {
-
-  useEffect(()=>{
-    document.title = 'La Zafirina | Como si el fuego no fuera contigo - Obra de teatro'
-  })
   
   const slides = [
-    {url: 'src/img/espectaculos/csefnfc/csefnfc1.webp', title:'como si el fuego no fuera contigo 1'},
-    {url: 'src/img/espectaculos/csefnfc/csefnfc2.webp', title:'como si el fuego no fuera contigo 2'},
-    {url: 'src/img/espectaculos/csefnfc/csefnfc3.webp', title:'como si el fuego no fuera contigo 3'},
-    {url: 'src/img/espectaculos/csefnfc/csefnfc4.webp', title:'como si el fuego no fuera contigo 4'},
-    {url: 'src/img/espectaculos/csefnfc/csefnfc5.webp', title:'como si el fuego no fuera contigo 5'},
-    {url: 'src/img/espectaculos/csefnfc/csefnfc6.webp', title:'como si el fuego no fuera contigo 6'},
-    {url: 'src/img/espectaculos/csefnfc/csefnfc7.webp', title:'como si el fuego no fuera contigo 7'},
-    {url: 'src/img/espectaculos/csefnfc/csefnfc8.webp', title:'como si el fuego no fuera contigo 8'},
-    {url: 'src/img/espectaculos/csefnfc/csefnfc9.webp', title:'como si el fuego no fuera contigo 9'},
-    {url: 'src/img/espectaculos/csefnfc/csefnfc10.webp', title:'como si el fuego no fuera contigo 10'}
+    {url: '/img/espectaculos/csefnfc/csefnfc1.webp', title:'como si el fuego no fuera contigo 1'},
+    {url: '/img/espectaculos/csefnfc/csefnfc2.webp', title:'como si el fuego no fuera contigo 2'},
+    {url: '/img/espectaculos/csefnfc/csefnfc3.webp', title:'como si el fuego no fuera contigo 3'},
+    {url: '/img/espectaculos/csefnfc/csefnfc4.webp', title:'como si el fuego no fuera contigo 4'},
+    {url: '/img/espectaculos/csefnfc/csefnfc5.webp', title:'como si el fuego no fuera contigo 5'},
+    {url: '/img/espectaculos/csefnfc/csefnfc6.webp', title:'como si el fuego no fuera contigo 6'},
+    {url: '/img/espectaculos/csefnfc/csefnfc7.webp', title:'como si el fuego no fuera contigo 7'},
+    {url: '/img/espectaculos/csefnfc/csefnfc8.webp', title:'como si el fuego no fuera contigo 8'},
+    {url: '/img/espectaculos/csefnfc/csefnfc9.webp', title:'como si el fuego no fuera contigo 9'},
+    {url: '/img/espectaculos/csefnfc/csefnfc10.webp', title:'como si el fuego no fuera contigo 10'}
   ];
   
 return (
     <>
-    <NavbarDos/>
-    <div className="background-obra">
+    <Layout
+        title={'Como si el fuego no fuera contigo'}
+        description={'La zafirina.'}>
+
+    <div className={style.background}>
       <div className='imagen-obra' style={{backgroundImage:'url(src/img/espectaculos/csefnfc/csefnfc-main.webp)'}}>
         <h3>Como si el fuego no fuera contigo</h3>
       </div>
@@ -105,7 +101,7 @@ return (
           </div>
     </div>
 
-    <Footer />
+    </Layout>
     </>
   )
 }
