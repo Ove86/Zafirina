@@ -12,7 +12,7 @@ export default function Mafalda() {
 
     <div className={style.dosPartes}>
 
-        <div className="izqImg" style={{backgroundImage: 'url(src/img/compania/mafalda.webp)'}}/>
+        <div className="izqImg" style={{backgroundImage: 'url(/img/compania/mafalda.webp)'}}/>
         <div className="derText">
             <p className='recuadro'>Mafalda Bellido</p>
             <h3>Where does it come from?</h3>

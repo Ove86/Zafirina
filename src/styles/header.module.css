@@ -1,5 +1,5 @@
 .navbar{
-    height: 10vh;
+    height: 8vh;
     -webkit-backdrop-filter: blur(8px);
     backdrop-filter: blur(8px);
     background-color: rgba(0,0,0, 0.3);
@@ -9,6 +9,7 @@
     justify-content: space-between;
     align-items: center;
     padding: 0 5rem;
+    z-index: 1;
 }
 
 .logo{
@@ -49,13 +50,42 @@
 .navLinks{
     display: none;
     flex-direction: column;
-    position: absolute;
-    height: 90vh;
+    position: fixed;
+    height: 92vh;
     width: 100%;
-    justify-content: center;
+    justify-content: space-evenly;
     align-items: center;
-    margin-top: 10vh;
+    margin-top: 8vh;
     background-color: var(--azul);
+    z-index: 1;
+}
+
+.navLinks ul{
+    list-style: none;
+    font-weight: bold;
+    text-align: center;
+    padding: 0;
+    margin: 0;
+}
+.navLinks ul li {
+    margin: 5rem 0;
+    font-size: 1.8em;
+}
+
+.RSociales{
+    display: flex;
+    width: 80%;
+    justify-content: space-evenly;
+}
+.contacto {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: 7rem;
+    justify-content: space-between;
+}
+.contacto a:hover{
+    color: black;
 }
 
 @media (max-width: 769px) {
@@ -64,5 +94,11 @@
     }
     .barras{
         display: unset;
+    }
+}
+
+@media (max-width: 400px) { 
+    .navbar{
+        padding: 0 4rem;
     }
 }

@@ -12,7 +12,7 @@ export default function Sergio() {
 
     <div className={style.dosPartes}>
 
-        <div className="izqImg" style={{backgroundImage: 'url(src/img/compania/sergio.webp)'}}/>
+        <div className="izqImg" style={{backgroundImage: 'url(/img/compania/sergio.webp)'}}/>
         <div className="derText">
             <p className='recuadro'>Sergio Serrano</p>
             <h3>Where does it come from?</h3>

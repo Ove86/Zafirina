@@ -33,6 +33,7 @@ export default function Calendario() {
     <div style={{paddingTop:'10rem'}}>
       <section className={style.faqContainer}>
         <h2>Calendario de nuestras obras</h2>
+
         <details className={style.details} ref={details}>
           <summary>Espectáculos 2024</summary>
           <p style={{fontSize:'0.9em'}}>
@@ -41,6 +42,7 @@ export default function Calendario() {
             - Teatro Serrano / Segorbe (Castellón)
             </p>
         </details>
+        
         <details className={style.details} open>
           <summary>Espectáculos 2023</summary>
             <p style={{fontSize:'0.9em'}}>
