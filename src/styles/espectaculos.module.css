@@ -50,7 +50,6 @@
 
 .cuadroBlanco a{
     width: 220px;
-    height: 150px;
     padding: 2rem;
     border: 6px solid var(--azul);
     color: var(--azul);
@@ -97,14 +96,7 @@
         padding: 8rem;
     }
     .cuadroGrande{
-        flex-direction: column;
-        margin-bottom: 2rem;        
-    }
-    .cuadroBlanco{
-        width: 100%;        
-    }
-    .cuadroAzul{
-        width: 100%;
+        display: none;     
     }
 }
 

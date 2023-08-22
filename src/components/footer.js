@@ -26,7 +26,7 @@ export default function Footer() {
       </div>
 
       <div className={style.seccion2}>
-        <h3>CONTACTO</h3>
+        <h3>Contacto</h3>
         <Link href="tel:+34655809853" className={style.enlaces}>655 809 853 </Link><br/>
         <Link href="mailto:lazafirinateatre@gmail.com" className={style.enlaces}>lazafirinateatre@gmail.com</Link>
       </div>
