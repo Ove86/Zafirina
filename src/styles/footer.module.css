@@ -2,6 +2,7 @@
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     width: 100%;
+    border-top: 1px solid rgb(239, 239, 239);
 }
 
 .seccion1{

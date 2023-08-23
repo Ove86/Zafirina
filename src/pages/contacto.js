@@ -42,7 +42,7 @@ export default function Contacto() {
     <>
       <Layout
         title={'Contacto'}
-        description={'La zafirina.'}>
+        description={'Ponte en contacto con nosotros a través del formulario, teléfono o email.'}>
 
       <div className={style.fondo}>
         <div className={style.formulario}>

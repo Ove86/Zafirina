@@ -1,11 +1,11 @@
 /* Fondo */
-.background-obra{
+.background{
     background-color: rgb(255, 255, 255);
 }
 
 
 /* Imagen principal */
-.imagen-obra{
+.imagenMain{
     display: flex;
     justify-content: center;
     align-items: center;
@@ -17,70 +17,70 @@
     text-align: center;
 }
 
-.imagen-obra h3{
+.imagenMain h3{
     color: #fff;
     font-family: var(--letrastitulo);
     font-size: 5em;
     font-weight: bold;
-    text-shadow: 0px 0px 10px rgba(0,0,0,0.2);
+    text-shadow: 0px 0px 10px rgba(0,0,0,0.8);
 }
 
 @media (max-width: 400px) { 
-    .imagen-obra h3{
+    .imagenMain h3{
         font-size: 3em;
     }
 }
 
 
 /* Seccion partida en 2 */
-.grid-2partes{
+.grid2partes{
     padding: 5rem 4rem;
     display: grid;
     grid-template-columns: repeat(3,1fr);
 }
 
-.left-obra{
+.left{
     grid-column: 1/3;
     animation: backInLeft;
     animation-duration: 2s;
 }
 
-.about-obra h2{
+.about h2{
     padding: 2rem;
     background-color: var(--azul);
     color: white;
 }
 
-.criticas-obra{
+.criticas{
     display: grid;
     margin: auto;   
 }
 
-.criticas-obra h2{
+.criticas h2{
     padding: 2rem;
     background-color: var(--azul);
     color: white;
 }
 
-.flex-critica{
+.flexCritica{
     display: flex;
     gap: 10px;
 }
 
-.critica-obra{
+.critica{
     font-size: 0.8em;
     margin-top: 2rem;
     color: #202020;
 }
 
-.right-obra{
+.right{
     grid-column: 3/4;
     text-align: center;
     animation: backInRight;
     animation-duration: 2s;
 }
 
-.video-obra{
+.video{
     padding: 5rem 0rem 0rem 3rem;
 }
 
@@ -90,17 +90,17 @@
 }
 
 @media (max-width: 769px) { 
-    .grid-2partes{
+    .grid2partes{
         grid-template-columns: repeat(1, 1fr);
         padding: 5rem 2rem;
     }
-    .left-obra{
+    .left{
         grid-column: auto;
     }
-    .right-obra{
+    .right{
         grid-column: auto;
     }
-    .fechas-obra h2{
+    .fechas h2{
         text-align: left;
         margin-top: 5rem;
         padding: 2rem;
@@ -114,15 +114,15 @@
 }
 
 @media (max-width: 400px) { 
-    .flex-critica{
+    .flexCritica{
         flex-direction: column;
     }
 
-    .fechas-obra{
+    .fechas{
         display: none;
     }
 
-    .video-obra{
+    .video{
         padding: 5rem 0rem 0rem 0rem
     }
 
@@ -131,48 +131,48 @@
         height: 200px;
         margin: 0 auto;
     }
-    .ficha-artistica-obra{
+    .fichaArtistica{
         margin-top: 5rem;
     }
 }
 
 
 /*Apartado cartel+ficha tecnica */
-.secciones-obra{
+.secciones{
     display: flex;
     justify-content: space-around;
     padding: 0rem 4rem 5rem 4rem;
 }
 
-.cartel-obra{
+.cartel{
     padding: 1rem;
 }
 
-.cartel-obra img{
+.cartel img{
     width: 400px;
     height: auto;
     box-shadow: 0px 0px 5px 5px rgba(92, 92, 92, 0.3);
 }
 
-.ficha-artistica-obra{
+.fichaArtistica{
     width: 50%;
     background-color: var(--azul);
     padding: 0rem 3rem 3rem 3rem;
     color: white;
 }
 
-.ficha-artistica-obra h3{
+.fichaArtistica h3{
     background-color: white;
     color: var(--azul);
     padding: 1rem;
     width: 160px;
 }
 
-.ficha-artistica-obra p{
+.fichaArtistica p{
     font-weight: bold;
 }
 
-.ficha-artistica-obra span{
+.descripcion span{
     font-weight: 400;
 }
 
@@ -184,11 +184,11 @@
 }
 
 @media (max-width: 400px) { 
-    .secciones-obra{
+    .secciones{
         flex-direction: column;
         padding: 0rem 2rem 5rem 2rem;
     }
-    .ficha-artistica-obra{
+    .fichaArtistica{
         width: 100%;
     }
 }

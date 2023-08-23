@@ -5,18 +5,17 @@ export default function Document() {
     <Html lang="es">
       <Head>
         <meta charSet="UTF-8"/>
-        <meta name="google-site-verification" content="IhQrPLPxu6MKGw9MQ4Jn1o0kVjdgmHqNykwn7md0mdo"/>
-        <meta name="theme-color" content="#ffffff"/>
-        <meta property="og:site_name" content="ARC"/>
+        <meta name="theme-color" content="#000"/>
+        <meta property="og:site_name" content="La Zafirina"/>
         <meta property="og:url" content="https://www.lazafirina.com"/>
         <meta property="og:locale" content="es_ES"/>
-        <meta property="og:title" content="ARC - Fabricación y reparación de ropa motera"/>
+        <meta property="og:title" content="La Zafirina - Compañía de teatro"/>
         <meta property="og:type" content="website" />
-        <meta property="og:description" content="Monos de 1 y 2 piezas, cazadoras, pantalones, vaqueros con kevlar, cordura. Fabricación a medida y personalizada en piel. Fabricación en España." />
+        <meta property="og:description" content="Artefacto escénico. Trinchera teatral." />
         <meta property="og:site_name" content="ARC"/>
         <meta property="og:image" content="/img/logoBlack.png" />
-        <meta property="og:image:secure_url" content="https://www.arcmoto.com/img/logoBlack.png"/>
-        <meta property="og:image:alt" content="Logo ARC" />
+        <meta property="og:image:secure_url" content="https://www.lazafirina.com/img/logoBlack.png"/>
+        <meta property="og:image:alt" content="Logo La Zafirina" />
         <link rel="icon" type="image/jpg" href="img/favicon.ico"/>
         <link rel="preconnect" href="https://fonts.googleapis.com"/>
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin={'true'}/>

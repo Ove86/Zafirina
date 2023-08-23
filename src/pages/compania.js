@@ -8,7 +8,7 @@ export default function Compania() {
     <>
       <Layout
         title={'Compañía'}
-        description={'La zafirina.'}>
+        description={'Artefacto escénico. Trinchera teatral.'}>
 
       <div className={style.imagen}>
         <h1>La Compañía</h1>
@@ -45,11 +45,11 @@ export default function Compania() {
           <h3>Este es nuestro equipo</h3>
         </div>
         <div className={style.personas}>
-          <Link href="/mafalda-bellido">
+          <Link href="/compania/mafalda-bellido">
             <img src='/img/compania/mafalda.webp'alt='Mafalda Bellido' />
             <p className={style.recuadro} style={{textAlign: 'center', margin: 'auto'}}>Mafalda Bellido</p>
           </Link>
-          <Link href="/sergio-serrano" className=''>
+          <Link href="compania/sergio-serrano" className=''>
             <img src='/img/compania/sergio.webp' alt='Sergio Serrano' />
             <p className={style.recuadro} style={{textAlign: 'center', margin: 'auto'}}>Sergio Serrano</p>
           </Link>

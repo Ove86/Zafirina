@@ -28,7 +28,7 @@ export default function Calendario() {
         <>
     <Layout
       title={'Calendario'}
-      description={'Fechas de las obras de La Zafirina.'}>
+      description={'Fechas de las obras producidas por La Zafirina.'}>
 
     <div className={style.fondo}>
 

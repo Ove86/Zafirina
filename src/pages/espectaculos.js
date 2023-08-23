@@ -7,7 +7,7 @@ export default function Espectaculos() {
     <>
     <Layout
         title={'Espectáculos'}
-        description={'La zafirina.'}>
+        description={'Obras teatrales producidas por La Zafirina'}>
 
     <div className={style.background}>
     <div className={style.contenedor}>

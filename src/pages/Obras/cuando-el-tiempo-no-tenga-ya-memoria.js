@@ -17,15 +17,15 @@ export default function Cetntym() {
     <>
     <Layout
         title={'Cuando el tiempo no tenga ya memoria'}
-        description={'La zafirina.'}>
+        description={'Obra de teatro Cuando el tiempo no tenga ya memoria. La Zafirina'}>
 
     <div className={style.background}>
-      <div className='imagen-obra' style={{backgroundImage:'url(/img/espectaculos/cetntym/cetntym-main.webp)'}}>
+      <div className={style.imagenMain} style={{backgroundImage:'url(/img/espectaculos/cetntym/cetntym-main.webp)'}}>
         <h3>Cuando el tiempo no tenga ya memoria</h3>
       </div>
-      <div className='grid-2partes'>
-        <div className="left-obra">
-          <div className='about-obra'>
+      <div className={style.grid2partes}>
+        <div className={style.left}>
+          <div className={style.about}>
             <h2>Sobre la obra</h2>
             <p>A través de una correspondencia conocemos la vida y relación de dos mujeres durante el final del verano de 1970.</p>
             <p>Estas cartas se convierten en el refugio de Rosa y Antonia para intentar hacer frente al contexto en el que les ha tocado vivir y las dificultades que tienen para seguir adelante. La literatura, la poesía y la condición de ser mujer se mezclan en esta relación epistolar que trata sobre el proceso de empoderamiento y el cambio vital de sus vidas.</p>
@@ -34,51 +34,51 @@ export default function Cetntym() {
           </div>
           
         </div>
-        <div className="right-obra">
-          <div className="fechas-obra">
+        <div className={style.right}>
+          <div className={style.fechas}>
             <h2>Fechas de la obra</h2>
-              <div className='card-obra'>
-                <p className='site-obra'>Teresa (Castellón)</p>
-                <p className='date-obra' style={{fontStyle: 'italic', marginBottom: '20px'}}>15 de Abril</p>
+              <div className={style.card}>
+                <p className={style.site}>Teresa (Castellón)</p>
+                <p className={style.date} style={{fontStyle: 'italic', marginBottom: '20px'}}>15 de Abril</p>
               </div>
-              <div className='card-obra'>
-                <p className='site-obra'>Geldo (Castellón)</p>
-                <p className='date-obra' style={{fontStyle: 'italic', marginBottom: '20px'}}>18 de Noviembre</p>
+              <div className={style.card}>
+                <p className={style.site}> Geldo (Castellón)</p>
+                <p className={style.date} style={{fontStyle: 'italic', marginBottom: '20px'}}>18 de Noviembre</p>
               </div>
           </div>
-          <div className="video-obra">
+          <div className={style.video}>
             <iframe className={style.iframe} src="https://www.youtube.com/embed/bbNf1mXwYuI" title="Cuando el tiempo no tenga ya memoria" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowFullScreen></iframe>
           </div>         
         </div>
 
       </div>
 
-        <div className="containterStyles" >
+        <div className={style.containterStyles}>
           <ImageSlider slides={slides} />
         </div>
 
-        <div className="secciones-obra">
-            <div className="cartel-obra">
-              <img className="img-cartel-obra" src="/img/espectaculos/cetntym/cetntym-cartel.webp" alt="Obra de teatro - Cuando el tiempo no tenga ya memoria" />
+        <div className={style.secciones}>
+            <div className={style.cartel}>
+              <img className={style.imgCartel} src="/img/espectaculos/cetntym/cetntym-cartel.webp" alt="Obra de teatro - Cuando el tiempo no tenga ya memoria" />
             </div>
 
-            <div className="ficha-artistica-obra">
+            <div className={style.fichaArtistica}>
               <h3>Ficha artística</h3>
-              <div className='descripcion-obra'>
+              <div className={style.descripcion}>
                 <p>Dirección: <br/> <span> Sergio Serrano</span></p>
-                <div className='linea' />
+                <div className={style.linea} />
                 <p>Texto: <br/> <span> Mafalda Bellido Monterde</span></p>
-                <div className='linea' />
+                <div className={style.linea} />
                 <p>Intérpretes: <br/><span> Arianne Algarra y Mafalda Bellido</span></p>
-                <div className='linea' />
+                <div className={style.linea} />
                 <p>Producción: <br/><span>María Cortés</span></p>
-                <div className='linea' />
+                <div className={style.linea} />
                 <p>Cartel: <br/><span>Marta Pina</span></p>
-                <div className='linea' />
+                <div className={style.linea} />
                 <p>Iluminación y fotografía: <br/><span>Sergio Serrano</span></p>
-                <div className='linea' />
+                <div className={style.linea} />
                 <p>Video: <br/><span>Marcos Sproston y Sergio Serrano</span></p>
-                <div className='linea' />
+                <div className={style.linea} />
                 <p>Moderación coloquios: <br/><span>Alicia Sellés</span></p>
               </div>             
             </div>

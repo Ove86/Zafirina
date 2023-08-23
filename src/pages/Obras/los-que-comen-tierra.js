@@ -20,15 +20,15 @@ export default function Lqct() {
     <>
     <Layout
         title={'Los que comen tierra'}
-        description={'La zafirina.'}>
+        description={'Obra de teatro Los que comen tierra. La Zafirina'}>
 
     <div className={style.background}>
-      <div className='imagen-obra' style={{backgroundImage:'url(/img/espectaculos/lqct/lqct-main.webp)'}}>
+      <div className={style.imagenMain} style={{backgroundImage:'url(/img/espectaculos/lqct/lqct-main.webp)'}}>
         <h3>Los que comen tierra</h3>
       </div>
-      <div className='grid-2partes'>
-        <div className="left-obra">
-          <div className='about-obra'>
+      <div className={style.grid2partes}>
+        <div className={style.left}>
+          <div className={style.about}>
             <h2>Sobre la obra</h2>
             <p>Tres momentos de espera.</p>
             <p>La espera para descansar.</p>
@@ -40,59 +40,59 @@ export default function Lqct() {
           </div>
           
         </div>
-        <div className="right-obra">
-          <div className="fechas-obra">
+        <div className={style.right}>
+          <div className={style.fechas}>
             <h2>Fechas de la obra</h2>
-              <div className='card-obra'>
-                <p className='site-obra'>La Beneficiencia - Valencia</p>
-                <p className='date-obra' style={{fontStyle: 'italic', marginBottom: '20px'}}>26 de Noviembre</p>
+              <div className={style.card}>
+                <p className={style.site}>La Beneficiencia - Valencia</p>
+                <p className={style.date} style={{fontStyle: 'italic', marginBottom: '20px'}}>26 de Noviembre</p>
               </div>
-              <div className='card-obra'>
-                <p className='site-obra'>La Beneficiencia - Valencia</p>
-                <p className='date-obra' style={{fontStyle: 'italic', marginBottom: '20px'}}>27 de Noviembre</p>
+              <div className={style.card}>
+                <p className={style.site}>La Beneficiencia - Valencia</p>
+                <p className={style.date} style={{fontStyle: 'italic', marginBottom: '20px'}}>27 de Noviembre</p>
               </div>
           </div>
-          <div className="video-obra">
+          <div className={style.video}>
             <iframe className={style.iframe} src="https://www.youtube.com/embed/oYeW9O9a27o" title="Los que comen tierra" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowFullScreen></iframe>
           </div>         
         </div>
 
       </div>
 
-        <div className="containterStyles" >
+        <div className={style.containterStyles} >
           <ImageSlider slides={slides} />
         </div>
 
-        <div className="secciones-obra">
-            <div className="cartel-obra">
-              <img className="img-cartel-obra" src="/img/espectaculos/lqct/lqct-cartel.webp" alt="Obra de teatro - Los que comen tierra" />
+        <div className={style.secciones}>
+            <div className={style.cartel}>
+              <img className={style.imgCartel} src="/img/espectaculos/lqct/lqct-cartel.webp" alt="Obra de teatro - Los que comen tierra" />
             </div>
 
-            <div className="ficha-artistica-obra">
+            <div className={style.fichaArtistica}>
               <h3>Ficha artística</h3>
-              <div className='descripcion-obra'>
+              <div className={style.descripcion}>
                 <p>Dirección: <br/> <span> Sergio Serrano</span></p>
-                <div className='linea' />
+                <div className={style.linea} />
                 <p>Ayudante de Dirección <br/> <span> Marcos Sproston</span></p>
-                <div className='linea' />
+                <div className={style.linea} />
                 <p>Texto: <br/> <span> Mafalda Bellido Monterde</span></p>
-                <div className='linea' />
+                <div className={style.linea} />
                 <p>Iluminación: <br/> <span> Ximo Olcina</span></p>
-                <div className='linea' />
+                <div className={style.linea} />
                 <p>Espacio Sonoro: <br/> <span> David Alarcón</span></p>
-                <div className='linea' />
+                <div className={style.linea} />
                 <p>Vestuario y caracterización: <br/> <span> Josán Carbonell</span></p>
-                <div className='linea' />
+                <div className={style.linea} />
                 <p>Composición musical: <br/> <span> Begoña Tena</span></p>
-                <div className='linea' />
+                <div className={style.linea} />
                 <p>Canción nana: <br/> <span> Lola López</span></p>
-                <div className='linea' />
+                <div className={style.linea} />
                 <p>Fotografía, cartel y diseño gráfico: <br/> <span> Sergio Serrano</span></p>
-                <div className='linea' />
+                <div className={style.linea} />
                 <p>Prensa: <br/> <span> Begoña Donat</span></p>
-                <div className='linea' />
+                <div className={style.linea} />
                 <p>Intérpretes: <br/><span> Mafalda Bellido, Lola López, Ernesto Pastor, Begoña Tena y Jorge Valle</span></p>
-                <div className='linea' />
+                <div className={style.linea} />
                 <p>Producción: <br/><span>La Zafirina y La Rambleta</span></p>
               </div>             
             </div>
