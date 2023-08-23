@@ -34,7 +34,7 @@ export default function Chucho() {
             <p>Son un padre y una madre que discuten la custodia de su hija. Se puede decir que en ese preciso momento asistimos a la parte más fea de la especie humana.</p>
             <br/><p style={{fontStyle:'italic', fontSize:'0.8em'}}>Finalista Premios Max - Mejor autoría revelación. Candidato Premios Max - Mejor espectáculo revelación y mejor actriz protagonista. Ganadora 2º Torneo de Dramaturgia Valenciana. Premio Teatro Autor Exprés Fundación SGAE. Nominada mejor texto Premio de las Artes Escénicas Valencianas. Nominada Premios de la Crítica Valenciana. Traducida al euskera y polaco.</p>
           </div>
-          <img src="//espectaculos/chucho/premiosMax.jpg" style={{height: 'auto', width: '300px', margin:'0 auto'}}></img>
+          <img src="/img/espectaculos/chucho/premiosMax.jpg" style={{height: 'auto', width: '300px', margin:'0 auto'}}></img>
           <div className={style.criticas}>
             <h2>Críticas</h2>
             <div className={style.flexCritica}>

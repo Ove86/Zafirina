@@ -216,18 +216,18 @@
 }
 
 @media (max-width: 769px) { 
-.dosPartes{
-    grid-template-columns: none;
-    grid-template-rows: repeat(2, 1fr);
-    width: 100%;
-}
-.izqImg{
-    width: 100%;
-}
+    .dosPartes{
+        grid-template-columns: none;
+        grid-template-rows: repeat(2, 1fr);
+        width: 100%;
+    }
+    .izqImg{
+        width: 100%;
+        max-height: 90vh;
+    }
 
-.derText{
-    
-    margin-left: 0;
-    padding: 2rem;
-}
+    .derText{   
+        margin-left: 0;
+        padding: 2rem;
+    }
 }
