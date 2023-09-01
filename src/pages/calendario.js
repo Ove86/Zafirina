@@ -272,7 +272,7 @@ export default function Calendario() {
             <p style={{fontSize:'0.9em'}}>
               <span style={{fontWeight:'lighter', fontSize:'0.5em'}}>30/11/2019</span><br/>
               <span style={{fontWeight:'Bold', fontSize:'1.1em'}}> Chucho </span>
-              - Villafranca (Navarra)
+              - Villafranca del cid (Castellón)
             </p>
             <p style={{fontSize:'0.9em'}}>
               <span style={{fontWeight:'lighter', fontSize:'0.5em'}}>19/11/2019</span><br/>

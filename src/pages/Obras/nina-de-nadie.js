@@ -3,7 +3,7 @@ import Layout from "@/components/layout"
 import ImageSlider from '../../components/ImageSlider'
 
 
-export default function Ymacp() {
+export default function NinaDeNadie() {
 
   const slides = [
     {url: '/img/espectaculos/ndn/ndn1.webp', title:'Niña de nadie 1'},
