@@ -51,6 +51,10 @@ export default function Lqct() {
                 <p className={style.site}>La Beneficiencia - Valencia</p>
                 <p className={style.date} style={{fontStyle: 'italic', marginBottom: '20px'}}>27 de Noviembre</p>
               </div>
+              <div className={style.card}>
+                <p className={style.site}>Teatro Serrano - Segorbe (Castellón)</p>
+                <p className={style.date} style={{fontStyle: 'italic', marginBottom: '20px'}}>24 de Febrero 2024</p>
+              </div>
           </div>
           <div className={style.video}>
             <iframe className={style.iframe} src="https://www.youtube.com/embed/oYeW9O9a27o" title="Los que comen tierra" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowFullScreen></iframe>
@@ -71,11 +75,13 @@ export default function Lqct() {
             <div className={style.fichaArtistica}>
               <h3>Ficha artística</h3>
               <div className={style.descripcion}>
+                <p>Texto: <br/> <span> Mafalda Bellido Monterde</span></p>
+                <div className={style.linea} />
                 <p>Dirección: <br/> <span> Sergio Serrano</span></p>
                 <div className={style.linea} />
-                <p>Ayudante de Dirección <br/> <span> Marcos Sproston</span></p>
+                <p>Intérpretes: <br/><span> Mafalda Bellido, Lola López, Ernesto Pastor, Begoña Tena y Jorge Valle</span></p>
                 <div className={style.linea} />
-                <p>Texto: <br/> <span> Mafalda Bellido Monterde</span></p>
+                <p>Ayudante de Dirección <br/> <span> Marcos Sproston</span></p>
                 <div className={style.linea} />
                 <p>Iluminación: <br/> <span> Ximo Olcina</span></p>
                 <div className={style.linea} />
@@ -90,8 +96,6 @@ export default function Lqct() {
                 <p>Fotografía, cartel y diseño gráfico: <br/> <span> Sergio Serrano</span></p>
                 <div className={style.linea} />
                 <p>Prensa: <br/> <span> Begoña Donat</span></p>
-                <div className={style.linea} />
-                <p>Intérpretes: <br/><span> Mafalda Bellido, Lola López, Ernesto Pastor, Begoña Tena y Jorge Valle</span></p>
                 <div className={style.linea} />
                 <p>Producción: <br/><span>La Zafirina y La Rambleta</span></p>
               </div>             

@@ -56,11 +56,11 @@ export default function Ymacp() {
             <div className={style.fichaArtistica}>
               <h3>Ficha artística</h3>
               <div className={style.descripcion}>
+                <p>Texto: <br/> <span> Mafalda Bellido Monterde</span></p>
+                <div className={style.linea} />
                 <p>Dirección: <br/> <span> Lola López</span></p>
                 <div className={style.linea} />
-                <p>Interpretación: <br/> <span> Mafalda Bellido Monterde</span></p>
-                <div className={style.linea} />
-                <p>Texto: <br/> <span> Mafalda Bellido Monterde</span></p>
+                <p>Intérpretes: <br/> <span> Mafalda Bellido Monterde</span></p>
                 <div className={style.linea} />
                 <p>Iluminación: <br/> <span> Damian Gonçalves</span></p>
                 <div className={style.linea} />

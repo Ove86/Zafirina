@@ -1,0 +1,81 @@
+import style from "@/styles/obra.module.css"
+import Layout from "@/components/layout"
+import ImageSlider from '../../components/ImageSlider'
+
+
+export default function Ymacp() {
+
+  const slides = [
+    {url: '/img/espectaculos/ndn/ndn1.webp', title:'Niña de nadie 1'},
+    {url: '/img/espectaculos/ndn/ndn2.webp', title:'Niña de nadie 2'}
+  ];
+
+  return (
+    <>
+    <Layout
+        title={'Niña de nadie'}
+        description={'Obra de teatro Niña de nadie. La zafirina.'}>
+
+    <div className={style.background}>
+      <div className={style.imagenMain} style={{backgroundImage:'url(/img/espectaculos/ndn/ndn-main.webp)'}}>
+        <h3>Niña de nadie</h3>
+      </div>
+      <div className={style.grid2partes}>
+        <div className={style.left}>
+          <div className={style.about}>
+            <h2>Sobre la obra</h2>
+            <p>Spoiler. Estoy a punto de cumplir dieciocho años, va a sonar mi móvil, mi vida se va a ir a la mierda y esto va ser una movida. Una movida muy gorda.</p>
+            <p>Tres días en la vida de una adolescente. Tres días que comienzan con una llamada “Tu madre lleva unos días sin venir, me ha parecido extraño, me he acercado a tu casa y…” Un viaje de iniciación en ese momento en que todo está por descubrir y el caparazón por romper.</p>
+            <br/><p style={{fontStyle:'italic', fontSize:'0.8em'}}>Un proyecto de La Zafirina, coproducido junto a Russafa Escènica. Festival de Tardor 2023, con el soporte de Escalante Centre Teatral y Ayuntamiento de Segorbe</p>
+          </div>
+          
+        </div>
+        <div className={style.right}>
+          <div className={style.fechas}>
+            <h2>Fechas de la obra</h2>
+              <div className={style.card}>
+                <p className={style.site}> ESTRENO - Russafa Escènica - Nau Ribes</p>
+                <p className={style.date}> 22, 23 y 24 de Septiembre</p>
+              </div>
+          </div>      
+        </div>
+
+      </div>
+
+        <div className= {style.containterStyles} >
+          <ImageSlider slides={slides} />
+        </div>
+
+        <div className= {style.secciones}>
+            <div className={style.cartel}>
+              <img className={style.imgCartel} src="/img/espectaculos/ndn/ndn-cartel.webp" alt="Obra de teatro - Niña de nadie" />
+            </div>
+
+            <div className={style.fichaArtistica}>
+              <h3>Ficha artística</h3>
+              <div className={style.descripcion}>
+                <p>Texto: <br/> <span> Mafalda Bellido y Sergio Serrano</span></p>
+                <div className={style.linea} />
+                <p>Dirección: <br/> <span> Mafalda Bellido y Sergio Serrano</span></p>
+                <div className={style.linea} />
+                <p>Intérpretes: <br/> <span> Arianne Algarra</span></p>
+                <div className={style.linea} />
+                <p>Iluminación: <br/> <span> Ximo Olicina</span></p>
+                <div className={style.linea} />
+                <p>Vestuario: <br/> <span> Arianne Algarra</span></p>
+                <div className={style.linea} />
+                <p>Espacio Escénico: <br/> <span> Los reyes del mambo</span></p>
+                <div className={style.linea} />
+                <p>Audiovisuales, diseño gráfico, cartel y fotografía: <br/> <span> Sergio Serrano</span></p>
+                <div className={style.linea} />
+                <p>Producción ejecutiva: <br/><span>María Cortés</span></p>
+              </div>             
+            </div>
+            
+          </div>
+    </div>
+
+    </Layout>
+    </>
+  )
+}

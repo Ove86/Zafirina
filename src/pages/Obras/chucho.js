@@ -24,14 +24,13 @@ export default function Chucho() {
 
     <div className={style.background}>
       <div className={style.imagenMain} style={{backgroundImage:'url(/img/espectaculos/chucho/chucho-main.webp)'}}>
-        <h3>CHUCHO</h3>
+        <h3>Chucho</h3>
       </div>
       <div className={style.grid2partes}>
         <div className={style.left}>
           <div className={style.about}>
             <h2>Sobre la obra</h2>
             <p>Toni y Bea conversan de una manera excesiva y exacerbada. Chucho es una comedia de pareja apta para todos los perros. Chucho es una obra recomendable para ver con tu ex… o no. Chucho también es una comedia olímpica. Chucho tiene la edad de un olivo milenario y de un cachorro. Chucho habla del amor en general y en toda su magnitud cósmica. Toni, Bea y Chucho están, ahora mismo… entre la humanidad y la animalidad. </p>
-            <p>Son un padre y una madre que discuten la custodia de su hija. Se puede decir que en ese preciso momento asistimos a la parte más fea de la especie humana.</p>
             <br/><p style={{fontStyle:'italic', fontSize:'0.8em'}}>Finalista Premios Max - Mejor autoría revelación. Candidato Premios Max - Mejor espectáculo revelación y mejor actriz protagonista. Ganadora 2º Torneo de Dramaturgia Valenciana. Premio Teatro Autor Exprés Fundación SGAE. Nominada mejor texto Premio de las Artes Escénicas Valencianas. Nominada Premios de la Crítica Valenciana. Traducida al euskera y polaco.</p>
           </div>
           <img src="/img/espectaculos/chucho/premiosMax.jpg" style={{height: 'auto', width: '300px', margin:'0 auto'}}></img>
@@ -56,8 +55,8 @@ export default function Chucho() {
           <div className={style.fechas}>
             <h2>Fechas de la obra</h2>
               <div className={style.card}>
-                <p className={style.site}> Teatro Serrano</p>
-                <p className={style.date}> 15 de Abril</p>
+                <p className={style.site}> Agost (Alicante)</p>
+                <p className={style.date}> 21 de Octubre</p>
               </div>
           </div>
           <div className={style.video}>
@@ -79,9 +78,9 @@ export default function Chucho() {
             <div className={style.fichaArtistica}>
               <h3>Ficha artística</h3>
               <div className={style.descripcion}>
-                <p>Dirección: <br/> <span> Xavi Puchades</span></p>
-                <div className={style.linea} />
                 <p>Texto: <br/> <span> Mafalda Bellido Monterde</span></p>
+                <div className={style.linea} />
+                <p>Dirección: <br/> <span> Xavi Puchades</span></p>
                 <div className={style.linea} />
                 <p>Intérpretes: <br/><span> Mafalda Bellido Monterde y Jordi Ballester Benito</span></p>
                 <div className={style.linea} />

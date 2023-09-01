@@ -561,35 +561,6 @@ export default function Calendario() {
                 <span style={{fontWeight:'Bold', fontSize:'1.1em'}}> Como si el fuego no fuera contigo </span>
                 - Sala Ultramar / Valencia
               </p>
-          </details>  
-
-          <details className={style.details}>
-            <summary>Espectáculos 2015</summary>
-              <p style={{fontSize:'0.9em'}}>
-                <span style={{fontWeight:'lighter', fontSize:'0.5em'}}>17/05/2015</span><br/>
-                <span style={{fontWeight:'Bold', fontSize:'1.1em'}}> Yo maté a Carmencita Polo </span>
-                - Cabanyal Íntim / Valencia
-              </p>
-              <p style={{fontSize:'0.9em'}}>
-                <span style={{fontWeight:'lighter', fontSize:'0.5em'}}>16/05/2015</span><br/>
-                <span style={{fontWeight:'Bold', fontSize:'1.1em'}}> Yo maté a Carmencita Polo </span>
-                - Cabanyal Íntim / Valencia
-              </p>
-              <p style={{fontSize:'0.9em'}}>
-                <span style={{fontWeight:'lighter', fontSize:'0.5em'}}>15/05/2015</span><br/>
-                <span style={{fontWeight:'Bold', fontSize:'1.1em'}}> Yo maté a Carmencita Polo </span>
-                - Cabanyal Íntim / Valencia
-              </p>
-              <p style={{fontSize:'0.9em'}}>
-                <span style={{fontWeight:'lighter', fontSize:'0.5em'}}>09/05/2015</span><br/>
-                <span style={{fontWeight:'Bold', fontSize:'1.1em'}}> Yo maté a Carmencita Polo </span>
-                - Cabanyal Íntim / Valencia
-              </p>
-              <p style={{fontSize:'0.9em'}}>
-                <span style={{fontWeight:'lighter', fontSize:'0.5em'}}>08/05/2015</span><br/>
-                <span style={{fontWeight:'Bold', fontSize:'1.1em'}}> Yo maté a Carmencita Polo </span>
-                - Cabanyal Íntim / Valencia
-              </p>
           </details>
 
         </section>

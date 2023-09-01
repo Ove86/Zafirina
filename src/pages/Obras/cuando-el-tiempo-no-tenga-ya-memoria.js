@@ -29,7 +29,7 @@ export default function Cetntym() {
             <h2>Sobre la obra</h2>
             <p>A través de una correspondencia conocemos la vida y relación de dos mujeres durante el final del verano de 1970.</p>
             <p>Estas cartas se convierten en el refugio de Rosa y Antonia para intentar hacer frente al contexto en el que les ha tocado vivir y las dificultades que tienen para seguir adelante. La literatura, la poesía y la condición de ser mujer se mezclan en esta relación epistolar que trata sobre el proceso de empoderamiento y el cambio vital de sus vidas.</p>
-            <p>Años después en la actualidad, estas cartas aparecen en una biblioteca. Virgina, la bibliotecaria las encuentra en un libro y rápidamente llama a Luisa, una amiga periodista con la intención de que las lea.</p>
+            <p>Años después en la actualidad, estas cartas aparecen en una biblioteca. Virgina, la bibliotecaria, las encuentra en un libro y rápidamente llama a Luisa, una amiga periodista, con la intención de que las lea.</p>
 
           </div>
           
@@ -39,7 +39,7 @@ export default function Cetntym() {
             <h2>Fechas de la obra</h2>
               <div className={style.card}>
                 <p className={style.site}>Teresa (Castellón)</p>
-                <p className={style.date} style={{fontStyle: 'italic', marginBottom: '20px'}}>15 de Abril</p>
+                <p className={style.date} style={{fontStyle: 'italic', marginBottom: '20px'}}>8 de Octubre</p>
               </div>
               <div className={style.card}>
                 <p className={style.site}> Geldo (Castellón)</p>
@@ -65,9 +65,9 @@ export default function Cetntym() {
             <div className={style.fichaArtistica}>
               <h3>Ficha artística</h3>
               <div className={style.descripcion}>
-                <p>Dirección: <br/> <span> Sergio Serrano</span></p>
-                <div className={style.linea} />
                 <p>Texto: <br/> <span> Mafalda Bellido Monterde</span></p>
+                <div className={style.linea} />
+                <p>Dirección: <br/> <span> Sergio Serrano</span></p>
                 <div className={style.linea} />
                 <p>Intérpretes: <br/><span> Arianne Algarra y Mafalda Bellido</span></p>
                 <div className={style.linea} />

@@ -54,13 +54,6 @@ return (
           
         </div>
         <div className={style.right}>
-          <div className={style.fechas}>
-            <h2>Fechas de la obra</h2>
-              <div className={style.card}>
-                <p className={style.site}> Teatro Serrano</p>
-                <p className={style.date}> 15 de Abril</p>
-              </div>
-          </div>
           <div className={style.video}>
             <iframe className={style.iframe} src="https://www.youtube.com/embed/GCiKIaQl744" title="CHUCHO | Trailer" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowFullScreen></iframe>
           </div>         
@@ -80,9 +73,9 @@ return (
             <div className={style.fichaArtistica}>
               <h3>Ficha artística</h3>
               <div className={style.descripcion}>
-                <p>Dirección: <br/> <span> Mafalda Bellido Monterde</span></p>
-                <div className={style.linea} />
                 <p>Texto: <br/> <span> Mafalda Bellido Monterde</span></p>
+                <div className={style.linea} />
+                <p>Dirección: <br/> <span> Mafalda Bellido Monterde</span></p>
                 <div className={style.linea} />
                 <p>Intérpretes: <br/><span> Juan Mandli, Begoña Tena, Amparo Oltra y José Zamit</span></p>
                 <div className={style.linea} />

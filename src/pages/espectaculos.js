@@ -13,6 +13,11 @@ export default function Espectaculos() {
     <div className={style.contenedor}>
         <section className={style.cuadroObras}>
           
+          <Link className={style.card} href="/Obras/nina-de-nadie">
+            <img className={style.foto} src='/img/espectaculos/1ndn.webp'/>
+            <p>NIÑA DE NADIE</p>
+          </Link>
+          
           <Link className={style.card} href="/Obras/cuando-el-tiempo-no-tenga-ya-memoria">
             <img className={style.foto} src='/img/espectaculos/2CETNTYM.webp'/>
             <p>CUANDO EL TIEMPO NO TENGA YA MEMORIA</p>
