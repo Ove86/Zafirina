@@ -14,7 +14,7 @@ export default function Espectaculos() {
         <section className={style.cuadroObras}>
           
           <Link className={style.card} href="/Obras/nina-de-nadie">
-            <img className={style.foto} src='/img/espectaculos/1ndn.webp'/>
+            <img className={style.foto} src='/img/espectaculos/1NDN.webp'/>
             <p>NIÑA DE NADIE</p>
           </Link>
           
