@@ -32,11 +32,11 @@ export default function Compania() {
         </div>
         <div className={style.card}>
           <h1>Producimos</h1>
-          <p>Con la intención de que las palabras retumben en los oídos de los espectadores, desde el año 2016 hemos realizado producciones, coproducciones, encargos y colaboraciones; piezas cortas y largas, espectáculos grandes y pequeños, para espacios convencionales y no convencionales. Puedes ver aquí nuestros espectáculos.</p>
+          <p>Con la intención de que las palabras retumben en los oídos de los espectadores, desde el año 2016 hemos realizado producciones, coproducciones, encargos y colaboraciones; piezas cortas y largas, espectáculos grandes y pequeños, para espacios convencionales y no convencionales. Puedes ver <Link href="/espectaculos" style={{color: "var(--azul)"}}>aquí</Link> nuestros espectáculos.</p>
         </div>
         <div className={style.card}>
           <h1>Giramos</h1>
-          <p>Queremos llevar nuestro teatro a todo tipo de espacios y llegar a los máximos sitios posibles, tenemos espectáculos para sala y teatro de diferentes formatos, pero también espectáculos para espacios no convencionales como bibliotecas o salas de exposiciones. Hemos actuado por parte de todo el territorio nacional. Una vez, incluso, actuamos en un campo de fútbol. Mira nuestro calendario.</p>
+          <p>Queremos llevar nuestro teatro a todo tipo de espacios y llegar a los máximos sitios posibles, tenemos espectáculos para sala y teatro de diferentes formatos, pero también espectáculos para espacios no convencionales como bibliotecas o salas de exposiciones. Hemos actuado por parte de todo el territorio nacional. Una vez, incluso, actuamos en un campo de fútbol. Mira nuestro <Link href="/calendario" style={{color: "var(--azul)"}}>calendario</Link>.</p>
         </div>
       </section>
       <section className={style.conocenos}>

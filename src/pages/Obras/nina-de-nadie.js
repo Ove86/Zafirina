@@ -37,7 +37,11 @@ export default function NinaDeNadie() {
                 <p className={style.site}> ESTRENO - Russafa Escènica - Nau Ribes</p>
                 <p className={style.date}> 22, 23 y 24 de Septiembre</p>
               </div>
-          </div>      
+          </div>
+          <div className={style.video}>
+            <iframe className={style.iframe} src="https://www.youtube.com/embed/eDSpwMcout4" title="Los que comen tierra" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowFullScreen></iframe>
+          </div>
+      
         </div>
 
       </div>
@@ -64,9 +68,13 @@ export default function NinaDeNadie() {
                 <div className={style.linea} />
                 <p>Vestuario: <br/> <span> Arianne Algarra</span></p>
                 <div className={style.linea} />
-                <p>Espacio Escénico: <br/> <span> Los reyes del mambo</span></p>
+                <p>Espacio Escénico: <br/> <span> La Zafirian y Los reyes del mambo</span></p>
                 <div className={style.linea} />
                 <p>Audiovisuales, diseño gráfico, cartel y fotografía: <br/> <span> Sergio Serrano</span></p>
+                <div className={style.linea} />
+                <p>Fotografía: <br/> <span> Patricia Vargas</span></p>
+                <div className={style.linea} />
+                <p>Video: <br/> <span> Pablo Pérez y Sergio Serrano</span></p>
                 <div className={style.linea} />
                 <p>Producción ejecutiva: <br/><span>María Cortés</span></p>
               </div>             

@@ -63,6 +63,11 @@ export default function Calendario() {
               - Geldo (Castellón)
               </p>
               <p style={{fontSize:'0.9em'}}>
+                <span style={{fontWeight:'lighter', fontSize:'0.5em'}}>11/11/2023</span><br/>
+                <span style={{fontWeight:'Bold', fontSize:'1.1em'}}> Cuando el tiempo no tenga ya memoria </span>
+              - Navajas (Castellón)
+              </p>
+              <p style={{fontSize:'0.9em'}}>
                 <span style={{fontWeight:'lighter', fontSize:'0.5em'}}>21/10/2023</span><br/>
                 <span style={{fontWeight:'Bold', fontSize:'1.1em'}}> Chucho </span>
               - Agost (Alicante)

@@ -21,7 +21,7 @@ export default function Footer() {
         </Link>
         <Link href="https://twitter.com/Lazafirina" target="blank">
           <i className="fa-brands fa-twitter fa-xl"></i>
-         </Link>
+        </Link>
       </div>
       </div>
 

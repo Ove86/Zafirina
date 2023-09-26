@@ -40,7 +40,7 @@ return (
             <h2>Críticas</h2>
             <div className={style.flexCritica}>
               <div className={style.critica}>
-                <p style={{fontStyle:'italic', color:'#121212'}}>LLeno de ternura y hondura (...) Un texto magnífico (...) Imprescindible.</p>
+                <p style={{fontStyle:'italic', color:'#121212'}}>Lleno de ternura y hondura (...) Un texto magnífico (...) Imprescindible.</p>
                 <p style={{fontWeight:'bold', color:'#121212', marginTop:'10px'}}>José Vicente Peiró</p>
                 <p style={{color:'#b0b0b0'}}>Las Provincias</p>
               </div>

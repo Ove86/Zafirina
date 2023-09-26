@@ -35,7 +35,7 @@ export default function Lqct() {
             <p>La espera para conseguir los restos de un familiar.</p>
             <p>La espera para ser ejecutado.</p>
             <p>Los que comen tierra aúna tres puntos de vista de un mismo hecho en un mismo lugar, una fosa común.</p>
-            <br/><p style={{fontStyle:'italic', fontSize:'0.8em'}}>Texto escrito en el laboratorio de dramaturgia Ínsula Dramataria "Josep Lluís Sirera" del IVC. Texto traducido al inglés (Traductor: William Gregory)</p>
+            <br/><p style={{fontStyle:'italic', fontSize:'0.8em'}}>Texto escrito en el laboratorio de dramaturgia Ínsula Dramataria "Josep Lluís Sirera" del IVC. Texto traducido al inglés (Traductor: William Gregory). Nominada a Mejor Texto en los Premis de les Arts Escèniques Valencianes 2023.</p>
 
           </div>
           
