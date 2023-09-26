@@ -68,7 +68,7 @@ export default function NinaDeNadie() {
                 <div className={style.linea} />
                 <p>Vestuario: <br/> <span> Arianne Algarra</span></p>
                 <div className={style.linea} />
-                <p>Espacio Escénico: <br/> <span> La Zafirian y Los reyes del mambo</span></p>
+                <p>Espacio Escénico: <br/> <span> La Zafirina y Los reyes del mambo</span></p>
                 <div className={style.linea} />
                 <p>Audiovisuales, diseño gráfico, cartel y fotografía: <br/> <span> Sergio Serrano</span></p>
                 <div className={style.linea} />
