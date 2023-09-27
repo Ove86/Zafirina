@@ -25,6 +25,15 @@
     color: rgba(25, 25, 25, 0.8);
 }
 
+.RSociales img{
+    fill: rgba(25, 25, 25, 0.8);
+    width: 23px;
+    height: 23px;
+}
+.linktree .st0:hover{
+    fill: black;
+}
+
 .RSociales i:hover{
     color: rgb(0, 0, 0);
 }
