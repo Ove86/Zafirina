@@ -1,10 +1,10 @@
-FROM node:16
+FROM node:18
 
 COPY ./ ./app
 
 WORKDIR /app
 
-RUN npm install
+RUN npm ci
 
 RUN npm run build
 
