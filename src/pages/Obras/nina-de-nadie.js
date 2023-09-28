@@ -7,7 +7,10 @@ export default function NinaDeNadie() {
 
   const slides = [
     {url: '/img/espectaculos/ndn/ndn1.webp', title:'Niña de nadie 1'},
-    {url: '/img/espectaculos/ndn/ndn2.webp', title:'Niña de nadie 2'}
+    {url: '/img/espectaculos/ndn/ndn2.webp', title:'Niña de nadie 2'},
+    {url: '/img/espectaculos/ndn/ndn3.webp', title:'Niña de nadie 3'},
+    {url: '/img/espectaculos/ndn/ndn4.webp', title:'Niña de nadie 4'},
+    {url: '/img/espectaculos/ndn/ndn5.webp', title:'Niña de nadie 5'}
   ];
 
   return (
@@ -69,6 +72,8 @@ export default function NinaDeNadie() {
                 <p>Vestuario: <br/> <span> Arianne Algarra</span></p>
                 <div className={style.linea} />
                 <p>Espacio Escénico: <br/> <span> La Zafirina y Los reyes del mambo</span></p>
+                <div className={style.linea} />
+                <p>Espacio Sonoro: <br/> <span> Jorge Valle y Sergio Serrano</span></p>
                 <div className={style.linea} />
                 <p>Audiovisuales, diseño gráfico, cartel y fotografía: <br/> <span> Sergio Serrano</span></p>
                 <div className={style.linea} />
