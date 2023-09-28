@@ -67,7 +67,7 @@ export default function Contacto() {
               <ReCAPTCHA
                   style={{marginTop: '2rem'}}
                   ref={captcha}
-                  sitekey='6LeN2-8SAAAAADde2-8lj_qE16i1mTXr-OxzqztS'
+                  sitekey='6LcS8V0oAAAAAOrIfEkrbuqtJ1iKntoeoHcA8NVS'
                   onChange={onchange}
               />
 
