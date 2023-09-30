@@ -3,6 +3,7 @@ import style from "../styles/contacto.module.css"
 import { useState, useRef} from "react"
 import ReCAPTCHA from 'react-google-recaptcha';
 import Layout from "@/components/layout";
+import emailjs from "@emailjs/browser";
 
 export default function Contacto() {
 

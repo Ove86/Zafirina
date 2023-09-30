@@ -31,16 +31,19 @@ export default function NinaDeNadie() {
             <p>Tres días en la vida de una adolescente. Tres días que comienzan con una llamada “Tu madre lleva unos días sin venir, me ha parecido extraño, me he acercado a tu casa y…” Un viaje de iniciación en ese momento en que todo está por descubrir y el caparazón por romper.</p>
             <br/><p style={{fontStyle:'italic', fontSize:'0.8em'}}>Un proyecto de La Zafirina, coproducido junto a Russafa Escènica. Festival de Tardor 2023, con el soporte de Escalante Centre Teatral y Ayuntamiento de Segorbe</p>
           </div>
+          <div className={style.criticas}>
+            <h2>Críticas</h2>
+            <div className={style.flexCritica}>
+              <div className={style.critica}>
+                <p style={{fontStyle:'italic', color:'#121212'}}>"Un viaje inquietante  (...) Una interpretación sobresaliente (...) Hasta dejar inmóvil al espectador. (...) Se unen compenetrados los estilos de Bellido y Serrano (...) Dos excelentes creadores."</p>
+                <p style={{fontWeight:'bold', color:'#121212', marginTop:'10px'}}>José Vicente Peiró</p>
+                <p style={{color:'#b0b0b0'}}>LAS PROVINCIAS</p>
+              </div>
+            </div>
+          </div>
           
         </div>
         <div className={style.right}>
-          <div className={style.fechas}>
-            <h2>Fechas de la obra</h2>
-              <div className={style.card}>
-                <p className={style.site}> ESTRENO - Russafa Escènica - Nau Ribes</p>
-                <p className={style.date}> 22, 23 y 24 de Septiembre</p>
-              </div>
-          </div>
           <div className={style.video}>
             <iframe className={style.iframe} src="https://www.youtube.com/embed/eDSpwMcout4" title="Los que comen tierra" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowFullScreen></iframe>
           </div>
@@ -75,7 +78,7 @@ export default function NinaDeNadie() {
                 <div className={style.linea} />
                 <p>Espacio Sonoro: <br/> <span> Jorge Valle y Sergio Serrano</span></p>
                 <div className={style.linea} />
-                <p>Audiovisuales, diseño gráfico, cartel y fotografía: <br/> <span> Sergio Serrano</span></p>
+                <p>Audiovisuales y diseño gráfico: <br/> <span> Sergio Serrano</span></p>
                 <div className={style.linea} />
                 <p>Fotografía: <br/> <span> Patricia Vargas</span></p>
                 <div className={style.linea} />
