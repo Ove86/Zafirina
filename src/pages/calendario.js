@@ -68,6 +68,11 @@ export default function Calendario() {
               - Navajas (Castellón)
               </p>
               <p style={{fontSize:'0.9em'}}>
+                <span style={{fontWeight:'lighter', fontSize:'0.5em'}}>08/11/2023</span><br/>
+                <span style={{fontWeight:'Bold', fontSize:'1.1em'}}> Niña de nadie </span>
+              - Paraninfo Universidad de Alicante. Muestra de teatro español de autores contemporáneos.
+              </p>
+              <p style={{fontSize:'0.9em'}}>
                 <span style={{fontWeight:'lighter', fontSize:'0.5em'}}>21/10/2023</span><br/>
                 <span style={{fontWeight:'Bold', fontSize:'1.1em'}}> Chucho </span>
               - Agost (Alicante)

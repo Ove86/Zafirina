@@ -44,6 +44,13 @@ export default function NinaDeNadie() {
           
         </div>
         <div className={style.right}>
+        <div className={style.fechas}>
+            <h2>Fechas de la obra</h2>
+              <div className={style.card}>
+                <p className={style.site}>Paraninfo Universidad de Alicante. Muestra de teatro español de autores contemporáneos.</p>
+                <p className={style.date} style={{fontStyle: 'italic', marginBottom: '20px'}}>8 de Noviembre</p>
+              </div>
+          </div>
           <div className={style.video}>
             <iframe className={style.iframe} src="https://www.youtube.com/embed/eDSpwMcout4" title="Los que comen tierra" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowFullScreen></iframe>
           </div>
