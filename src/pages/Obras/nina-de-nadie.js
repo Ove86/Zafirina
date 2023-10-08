@@ -39,6 +39,11 @@ export default function NinaDeNadie() {
                 <p style={{fontWeight:'bold', color:'#121212', marginTop:'10px'}}>José Vicente Peiró</p>
                 <p style={{color:'#b0b0b0'}}>LAS PROVINCIAS</p>
               </div>
+              <div className={style.critica}>
+                <p style={{fontStyle:'italic', color:'#121212'}}>"Un viaje impresionante y angustioso, pero también lleno de ternura y amor. (...) Un texto redondo de interés y tensión crecientes (...) Un retrato a través del lenguaje de una juventud marginada que necesita nuestra atención."</p>
+                <p style={{fontWeight:'bold', color:'#121212', marginTop:'10px'}}>Inma Garín</p>
+                <p style={{color:'#b0b0b0'}}>CARTELERA TURIA</p>
+              </div>
             </div>
           </div>
           
