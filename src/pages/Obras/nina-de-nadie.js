@@ -35,9 +35,9 @@ export default function NinaDeNadie() {
             <h2>Críticas</h2>
             <div className={style.flexCritica}>
               <div className={style.critica}>
-                <p style={{fontStyle:'italic', color:'#121212'}}>"Un viaje inquietante  (...) Una interpretación sobresaliente (...) Hasta dejar inmóvil al espectador. (...) Se unen compenetrados los estilos de Bellido y Serrano (...) Dos excelentes creadores."</p>
+                <p style={{fontStyle:'italic', color:'#121212'}}>“Un texto excelente (...) Una interpretación sobresaliente (...) Hasta dejar inmóvil al espectador (...) Se unen compenetrados los estilos de Bellido y Serrano (...) Dos de los autores más en forma y destacables del teatro valenciano contemporáneo. (...) Un montaje que llena.”</p>
                 <p style={{fontWeight:'bold', color:'#121212', marginTop:'10px'}}>José Vicente Peiró</p>
-                <p style={{color:'#b0b0b0'}}>LAS PROVINCIAS</p>
+                <p style={{color:'#b0b0b0'}}>LAS PROVINCIAS / RED ESCÉNICA</p>
               </div>
               <div className={style.critica}>
                 <p style={{fontStyle:'italic', color:'#121212'}}>"Un viaje impresionante y angustioso, pero también lleno de ternura y amor. (...) Un texto redondo de interés y tensión crecientes (...) Un retrato a través del lenguaje de una juventud marginada que necesita nuestra atención."</p>
