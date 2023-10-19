@@ -231,6 +231,14 @@
     .containterStyles{
         height: 400px;
     }
+    .leftArrow{
+        font-size: 30px;
+        text-shadow: 0 0 5px black;
+    }
+    .rightArrow{
+        font-size: 30px;
+        text-shadow: 0 0 5px black;
+    }
 }
 
 @media (max-width: 400px) { 

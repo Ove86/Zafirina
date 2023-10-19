@@ -43,7 +43,7 @@ export default function Cetntym() {
               </div>
               <div className={style.card}>
                 <p className={style.site}> Navajas (Castellón)</p>
-                <p className={style.date} style={{fontStyle: 'italic', marginBottom: '20px'}}>11 de Noviembre</p>
+                <p className={style.date} style={{fontStyle: 'italic', marginBottom: '20px'}}>17 de Noviembre</p>
               </div>
               <div className={style.card}>
                 <p className={style.site}> Geldo (Castellón)</p>
