@@ -58,7 +58,7 @@ export default function Calendario() {
               - La Beneficiencia / Valencia
               </p>
               <p style={{fontSize:'0.9em'}}>
-                <span style={{fontWeight:'lighter', fontSize:'0.6em'}}>17/11/2023</span><br/>
+                <span style={{fontWeight:'lighter', fontSize:'0.6em'}}>18/11/2023</span><br/>
                 <span style={{fontWeight:'Bold', fontSize:'1.1em'}}> Cuando el tiempo no tenga ya memoria </span>
               - Geldo (Castellón)
               </p>
