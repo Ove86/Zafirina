@@ -212,7 +212,6 @@
     left: 40px;
     font-size: 45px;
     color: #fff;
-    z-index: 2;
     cursor: pointer;
 }
 
@@ -223,7 +222,6 @@
     right: 40px;
     font-size: 45px;
     color: #fff;
-    z-index:2;
     cursor: pointer;
 }
 
@@ -234,10 +232,12 @@
     .leftArrow{
         font-size: 30px;
         text-shadow: 0 0 5px black;
+        left: 25px;
     }
     .rightArrow{
         font-size: 30px;
         text-shadow: 0 0 5px black;
+        right: 25px;
     }
 }
 

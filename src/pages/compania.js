@@ -28,7 +28,7 @@ export default function Compania() {
       <section className={style.lista3}>
         <div className={style.card}>
           <h1>Escribimos</h1>
-          <p>Especializados en la dramaturgia contemporánea hemos recibido numerosos reconocimientos como Finalista Premios Max, Premio de Teatro Internacional Ricardo López Aranda, finalistas Premios de les Arts Escèniques Valencianes, Torneo de Dramaturgia Valenciana, Teatro Autor Exprés SGAE o Crítica Literaria Valenciana, entre muchos otros. Hemos participado en laboratorios de dramaturgia como el Laboratorio teatral de la Fundación Sgae, el laboratorio de dramaturgia “En blanco” Sala Cuarta Pared, la Beca de dramaturgia Sala Ultramar, el Laboratorio Ínsula Dramataria del IVC o el XI Programa de Desarrollo de Dramaturgias Actuales del INAEM, entre otros.</p>
+          <p>Especializados en dramaturgia contemporánea hemos recibido numerosos reconocimientos como Finalista Premios Max, Premio de Teatro Internacional Ricardo López Aranda, Premio Mejor Texto de les Arts Escèniques Valencianes, Ganadores Torneo de Dramaturgia Valenciana, Premio Teatro Autor Exprés SGAE, Premio Crítica Literaria Valenciana o Premio Lorena Palau, entre muchos otros. Hemos participado en laboratorios de dramaturgia como el Laboratorio teatral de la Fundación Sgae, el laboratorio de dramaturgia “En blanco” Sala Cuarta Pared, la Beca de dramaturgia Sala Ultramar, el Laboratorio Ínsula Dramataria del IVC o el XI Programa de Desarrollo de Dramaturgias Actuales del INAEM, entre otros.</p>
         </div>
         <div className={style.card}>
           <h1>Producimos</h1>

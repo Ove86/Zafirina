@@ -10,7 +10,10 @@ export default function Cetntym() {
     {url: '/img/espectaculos/cetntym/cetntym3.webp', title:'cuando el tiempo no tenga ya memoria 3'},
     {url: '/img/espectaculos/cetntym/cetntym4.webp', title:'cuando el tiempo no tenga ya memoria 4'},
     {url: '/img/espectaculos/cetntym/cetntym5.webp', title:'cuando el tiempo no tenga ya memoria 5'},
-    {url: '/img/espectaculos/cetntym/cetntym6.webp', title:'cuando el tiempo no tenga ya memoria 6'}
+    {url: '/img/espectaculos/cetntym/cetntym6.webp', title:'cuando el tiempo no tenga ya memoria 6'},
+    {url: '/img/espectaculos/cetntym/cetntym7.webp', title:'cuando el tiempo no tenga ya memoria 7'},
+    {url: '/img/espectaculos/cetntym/cetntym8.webp', title:'cuando el tiempo no tenga ya memoria 8'},
+    {url: '/img/espectaculos/cetntym/cetntym9.webp', title:'cuando el tiempo no tenga ya memoria 9'}
   ];
 
   return (
@@ -30,7 +33,7 @@ export default function Cetntym() {
             <p>A través de una correspondencia conocemos la vida y relación de dos mujeres durante el final del verano de 1970.</p>
             <p>Estas cartas se convierten en el refugio de Rosa y Antonia para intentar hacer frente al contexto en el que les ha tocado vivir y las dificultades que tienen para seguir adelante. La literatura, la poesía y la condición de ser mujer se mezclan en esta relación epistolar que trata sobre el proceso de empoderamiento y el cambio vital de sus vidas.</p>
             <p>Años después en la actualidad, estas cartas aparecen en una biblioteca. Virgina, la bibliotecaria, las encuentra en un libro y rápidamente llama a Luisa, una amiga periodista, con la intención de que las lea.</p>
-
+            <br/><p style={{fontStyle:'italic', fontSize:'0.8em'}}>Espectáculo para espacios no convencionales y teatros.</p>
           </div>
           
         </div>
@@ -69,21 +72,31 @@ export default function Cetntym() {
             <div className={style.fichaArtistica}>
               <h3>Ficha artística</h3>
               <div className={style.descripcion}>
-                <p>Texto: <br/> <span> Mafalda Bellido Monterde</span></p>
+                <p>Texto: <br/> <span> Mafalda Bellido</span></p>
                 <div className={style.linea} />
                 <p>Dirección: <br/> <span> Sergio Serrano</span></p>
                 <div className={style.linea} />
-                <p>Intérpretes: <br/><span> Arianne Algarra y Mafalda Bellido</span></p>
+                <p>Interpretación: <br/><span> Arianne Algarra y Mafalda Bellido</span></p>
                 <div className={style.linea} />
-                <p>Producción: <br/><span>María Cortés</span></p>
+                <p>Iluminación y espacio escénico: <br/><span>La Zafirina</span></p>
                 <div className={style.linea} />
-                <p>Cartel: <br/><span>Marta Pina</span></p>
+                <p>Música y espacio sonoro: <br/><span>Isabel Latorre</span></p>
                 <div className={style.linea} />
-                <p>Iluminación y fotografía: <br/><span>Sergio Serrano</span></p>
+                <p>Vestuario: <br/><span>Arianne Algarra</span></p>
                 <div className={style.linea} />
-                <p>Video: <br/><span>Marcos Sproston y Sergio Serrano</span></p>
+                <p>Voz en off: <br/><span>Blanca Martínez</span></p>
+                <div className={style.linea} />
+                <p>Fotografía: <br/><span>Patricia Vargas</span></p>
+                <div className={style.linea} />
+                <p>Video: <br/><span>Sergio Serrano</span></p>
+                <div className={style.linea} />
+                <p>Cartel y diseño gráfico: <br/><span>Marta Pina</span></p>
+                <div className={style.linea} />
+                <p>Prensa: <br/><span>Begoña Donat</span></p>
                 <div className={style.linea} />
                 <p>Moderación coloquios: <br/><span>Alicia Sellés</span></p>
+                <div className={style.linea} />
+                <p>Producción ejecutiva: <br/><span>María Cortés</span></p>
               </div>             
             </div>
             
