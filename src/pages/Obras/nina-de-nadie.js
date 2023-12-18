@@ -52,8 +52,12 @@ export default function NinaDeNadie() {
         <div className={style.fechas}>
             <h2>Fechas de la obra</h2>
               <div className={style.card}>
-                <p className={style.site}>Paraninfo Universidad de Alicante. Muestra de teatro español de autores contemporáneos.</p>
-                <p className={style.date} style={{fontStyle: 'italic', marginBottom: '20px'}}>8 de Noviembre</p>
+                <p className={style.site}>La Coruña (Matinal) - Forum Metropolitano</p>
+                <p className={style.date} style={{fontStyle: 'italic', marginBottom: '20px'}}>8 de Marzo 2024</p>
+              </div>
+              <div className={style.card}>
+                <p className={style.site}>La Coruña - Público general - Forum Metropolitano</p>
+                <p className={style.date} style={{fontStyle: 'italic', marginBottom: '20px'}}>8 de Marzo 2024</p>
               </div>
           </div>
           <div className={style.video}>
