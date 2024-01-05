@@ -39,11 +39,6 @@ export default function Calendario() {
           <details className={style.details} ref={details} open>
             <summary>Espectáculos 2024</summary>
             <p style={{fontSize:'0.9em'}}>
-                <span style={{fontWeight:'lighter', fontSize:'0.6em'}}>19/01/2024</span><br/>
-                <span style={{fontWeight:'Bold', fontSize:'1.1em'}}> Los que comen tierra </span>
-              - Altura (Castellón)
-            </p>
-            <p style={{fontSize:'0.9em'}}>
                 <span style={{fontWeight:'lighter', fontSize:'0.6em'}}>24/02/2024</span><br/>
                 <span style={{fontWeight:'Bold', fontSize:'1.1em'}}> Los que comen tierra </span>
               - Teatro Serrano / Segorbe (Castellón)
@@ -57,6 +52,11 @@ export default function Calendario() {
                 <span style={{fontWeight:'lighter', fontSize:'0.6em'}}>08/03/2024</span><br/>
                 <span style={{fontWeight:'Bold', fontSize:'1.1em'}}> Niña de nadie </span>
               - Forum Metropolitano - Público general / A Coruña
+            </p>
+            <p style={{fontSize:'0.9em'}}>
+                <span style={{fontWeight:'lighter', fontSize:'0.6em'}}>20/04/2024</span><br/>
+                <span style={{fontWeight:'Bold', fontSize:'1.1em'}}> Los que comen tierra </span>
+              - Altura (Castellón)
             </p>
           </details>
           

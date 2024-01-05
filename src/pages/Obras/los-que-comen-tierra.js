@@ -46,12 +46,12 @@ export default function Lqct() {
           <div className={style.fechas}>
             <h2>Fechas de la obra</h2>
               <div className={style.card}>
-                <p className={style.site}>Altura (Castellón)</p>
-                <p className={style.date} style={{fontStyle: 'italic', marginBottom: '20px'}}>19 de Enero</p>
-              </div>
-              <div className={style.card}>
                 <p className={style.site}>Teatro Serrano - Segorbe (Castellón)</p>
                 <p className={style.date} style={{fontStyle: 'italic', marginBottom: '20px'}}>24 de Febrero 2024</p>
+              </div>
+              <div className={style.card}>
+                <p className={style.site}>Altura (Castellón)</p>
+                <p className={style.date} style={{fontStyle: 'italic', marginBottom: '20px'}}>20 de Abril</p>
               </div>
           </div>
           <div className={style.video}>
