@@ -64,22 +64,22 @@ export default function Calendario() {
               - Vinaroz (Castellón)
             </p>
             <p style={{fontSize:'0.9em'}}>
-                <span style={{fontWeight:'lighter', fontSize:'0.6em'}}>'02/05/2024</span><br/>
+                <span style={{fontWeight:'lighter', fontSize:'0.6em'}}>02/05/2024</span><br/>
                 <span style={{fontWeight:'Bold', fontSize:'1.1em'}}> Cuando el tiempo no tenga ya memoria </span>
               - Teatre Rialto / Valencia
             </p>
             <p style={{fontSize:'0.9em'}}>
-                <span style={{fontWeight:'lighter', fontSize:'0.6em'}}>'03/05/2024</span><br/>
+                <span style={{fontWeight:'lighter', fontSize:'0.6em'}}>03/05/2024</span><br/>
                 <span style={{fontWeight:'Bold', fontSize:'1.1em'}}> Cuando el tiempo no tenga ya memoria </span>
               - Teatre Rialto / Valencia
             </p>
             <p style={{fontSize:'0.9em'}}>
-                <span style={{fontWeight:'lighter', fontSize:'0.6em'}}>'04/05/2024</span><br/>
+                <span style={{fontWeight:'lighter', fontSize:'0.6em'}}>04/05/2024</span><br/>
                 <span style={{fontWeight:'Bold', fontSize:'1.1em'}}> Cuando el tiempo no tenga ya memoria </span>
               - Teatre Rialto / Valencia
             </p>
             <p style={{fontSize:'0.9em'}}>
-                <span style={{fontWeight:'lighter', fontSize:'0.6em'}}>'05/05/2024</span><br/>
+                <span style={{fontWeight:'lighter', fontSize:'0.6em'}}>05/05/2024</span><br/>
                 <span style={{fontWeight:'Bold', fontSize:'1.1em'}}> Cuando el tiempo no tenga ya memoria </span>
               - Teatre Rialto / Valencia
             </p>
