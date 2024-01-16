@@ -53,6 +53,10 @@ export default function Lqct() {
                 <p className={style.site}>Altura (Castellón)</p>
                 <p className={style.date} style={{fontStyle: 'italic', marginBottom: '20px'}}>20 de Abril</p>
               </div>
+              <div className={style.card}>
+                <p className={style.site}>Vinaroz (Castellón)</p>
+                <p className={style.date} style={{fontStyle: 'italic', marginBottom: '20px'}}>21 de Abril</p>
+              </div>
           </div>
           <div className={style.video}>
             <iframe className={style.iframe} src="https://www.youtube.com/embed/oYeW9O9a27o" title="Los que comen tierra" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowFullScreen></iframe>

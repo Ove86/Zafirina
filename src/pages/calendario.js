@@ -58,6 +58,31 @@ export default function Calendario() {
                 <span style={{fontWeight:'Bold', fontSize:'1.1em'}}> Los que comen tierra </span>
               - Altura (Castellón)
             </p>
+            <p style={{fontSize:'0.9em'}}>
+                <span style={{fontWeight:'lighter', fontSize:'0.6em'}}>21/04/2024</span><br/>
+                <span style={{fontWeight:'Bold', fontSize:'1.1em'}}> Los que comen tierra </span>
+              - Vinaroz (Castellón)
+            </p>
+            <p style={{fontSize:'0.9em'}}>
+                <span style={{fontWeight:'lighter', fontSize:'0.6em'}}>'02/05/2024</span><br/>
+                <span style={{fontWeight:'Bold', fontSize:'1.1em'}}> Cuando el tiempo no tenga ya memoria </span>
+              - Teatre Rialto / Valencia
+            </p>
+            <p style={{fontSize:'0.9em'}}>
+                <span style={{fontWeight:'lighter', fontSize:'0.6em'}}>'03/05/2024</span><br/>
+                <span style={{fontWeight:'Bold', fontSize:'1.1em'}}> Cuando el tiempo no tenga ya memoria </span>
+              - Teatre Rialto / Valencia
+            </p>
+            <p style={{fontSize:'0.9em'}}>
+                <span style={{fontWeight:'lighter', fontSize:'0.6em'}}>'04/05/2024</span><br/>
+                <span style={{fontWeight:'Bold', fontSize:'1.1em'}}> Cuando el tiempo no tenga ya memoria </span>
+              - Teatre Rialto / Valencia
+            </p>
+            <p style={{fontSize:'0.9em'}}>
+                <span style={{fontWeight:'lighter', fontSize:'0.6em'}}>'05/05/2024</span><br/>
+                <span style={{fontWeight:'Bold', fontSize:'1.1em'}}> Cuando el tiempo no tenga ya memoria </span>
+              - Teatre Rialto / Valencia
+            </p>
           </details>
           
           <details className={style.details}>

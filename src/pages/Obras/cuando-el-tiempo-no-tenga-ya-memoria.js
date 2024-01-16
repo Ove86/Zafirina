@@ -41,16 +41,20 @@ export default function Cetntym() {
           <div className={style.fechas}>
             <h2>Fechas de la obra</h2>
               <div className={style.card}>
-                <p className={style.site}>Teresa (Castellón)</p>
-                <p className={style.date} style={{fontStyle: 'italic', marginBottom: '20px'}}>8 de Octubre</p>
+                <p className={style.site}>Teatre Rialto / Valencia</p>
+                <p className={style.date} style={{fontStyle: 'italic', marginBottom: '20px'}}>2 de Mayo</p>
               </div>
               <div className={style.card}>
-                <p className={style.site}> Navajas (Castellón)</p>
-                <p className={style.date} style={{fontStyle: 'italic', marginBottom: '20px'}}>17 de Noviembre</p>
+                <p className={style.site}>Teatre Rialto / Valencia</p>
+                <p className={style.date} style={{fontStyle: 'italic', marginBottom: '20px'}}>3 de Mayo</p>
               </div>
               <div className={style.card}>
-                <p className={style.site}> Geldo (Castellón)</p>
-                <p className={style.date} style={{fontStyle: 'italic', marginBottom: '20px'}}>18 de Noviembre</p>
+                <p className={style.site}>Teatre Rialto / Valencia</p>
+                <p className={style.date} style={{fontStyle: 'italic', marginBottom: '20px'}}>4 de Mayo</p>
+              </div>
+              <div className={style.card}>
+                <p className={style.site}>Teatre Rialto / Valencia</p>
+                <p className={style.date} style={{fontStyle: 'italic', marginBottom: '20px'}}>5 de Mayo</p>
               </div>
           </div>
           <div className={style.video}>
