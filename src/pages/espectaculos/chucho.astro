@@ -1,0 +1,105 @@
+---
+import Layout from "@layouts/Layout.astro";
+import ImageSlider from "@components/ImageSlider.astro";
+---
+
+
+<Layout title="Chucho" description="Obra de teatro Chucho. La Zafirina">
+
+    <div class="bg-white lg:pb-20 grid">
+        <div class="flex justify-center items-center w-full h-[70vh] bg-chucho bg-top bg-no-repeat bg-cover text-center">
+          <h1 class="text-5xl lg:text-6xl text-white font-garamond font-bold [text-shadow:_1px_1px_2px_rgb(0_0_0_/_80%)]">Chucho</h1>
+        </div>
+        <div class="p-4 lg:p-16 flex flex-col lg:grid lg:grid-cols-3 gap-x-8">
+          <div class="lg:col-span-2">
+            <article>
+              <h2 class="text-white text-xl font-semibold p-4 bg-[--azul] mb-4">Sobre la obra</h2>
+              <p class="text-pretty mb-6">Toni y Bea conversan de una manera excesiva y exacerbada. Chucho es una comedia de pareja apta para todos los perros. Chucho es una obra recomendable para ver con tu ex… o no. Chucho también es una comedia olímpica. Chucho tiene la edad de un olivo milenario y de un cachorro. Chucho habla del amor en general y en toda su magnitud cósmica. Toni, Bea y Chucho están, ahora mismo… entre la humanidad y la animalidad. </p>
+              <p class="text-pretty text-xs">Finalista Premios Max - Mejor autoría revelación. Candidato Premios Max - Mejor espectáculo revelación y mejor actriz protagonista. Ganadora 2º Torneo de Dramaturgia Valenciana. Premio Teatro Autor Exprés Fundación SGAE. Nominada mejor texto Premio de las Artes Escénicas Valencianas. Nominada Premios de la Crítica Valenciana. Traducida al euskera y polaco.</p>
+            </article>
+
+            <img src="/espectaculos/premiosMax.jpg" alt="Premios Max 2020" class="h-auto w-36 md:w-44 lg:w-72 m-auto"/>
+
+            <section>
+              <h2 class="text-white text-xl font-semibold p-4 bg-[--azul] mb-4">Críticas</h2>
+              <div class="flex flex-col lg:flex-row gap-x-6">
+                <article class="mb-6">
+                  <p class="italic text-black/90 text-sm text-pretty">Buen texto y excelente interpretación. Una formula que nunca falla. Eso es Chucho (…) Aunque parezca sencillo, el nivel de interpretación de Bellido y Ballester es exquisito (..) Chucho es una comedia divertida, actual, fresca y honesta, como la compañía La Zafirina. (…) No se la pierdan.</p>
+                  <p class="font-semibold text-black/90 mt-2">Joan Carles Martí</p>
+                  <p class="text-xs text-gray-500">Levante EMV</p>
+                </article>
+                <article class="mb-2 lg:mb-0">
+                  <p class="italic text-black/90 text-sm text-pretty">La interpretación de Mafalda Bellido, siempre potente, roza la perfección (…) Muy bien acompañada por el despliegue de dotes de Jordi Ballester (…) Una de las mejores direcciones valencianas (Xavier Puchades) vista este año. (…) El conjunto es inolvidable y consolida a Bellido como una autora imprescindible. (…) Debe verse y subir a más escenarios.</p>
+                  <p class="font-semibold text-black/90 mt-2">José Vicente Peiró</p>
+                  <p class="text-xs text-gray-500">Las Provincias</p>
+                </article>
+              </div>
+            </section>
+          </div>
+        
+          <aside class="lg:col-start-3 text-center">
+              <h3 class="text-white text-xl font-semibold p-4 bg-[--azul] mb-4">Fechas de la obra</h3>
+              <div class=" my-6">
+                <h3 class="font-semibold">Chucho</h3>
+                <p> Agost (Alicante)</p>
+                <p class="text-[--azul]"> 21 de Octubre 2024</p>
+              </div>
+              <div class="lg:pt-10">
+                <iframe class="w-full h-[200px] md:h-[400px] lg:w-auto lg:h-[200px] m-auto mt-10 lg:mt-0" src="https://www.youtube.com/embed/79pks7tUt3w" title="CHUCHO | Trailer" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+              </div>         
+          </aside>  
+        </div>
+        
+        <div class="flex justify-center items-center bg-white h-[400px] lg:h-[500px] mt-0 md:mb-4">
+          <ImageSlider espectaculo="chucho" />
+        </div>
+  
+        <section class="flex justify-center lg:justify-evenly pt-8 lg:py-8 flex-col lg:flex-row">
+            <img class="w-full md:w-[300px] lg:w-[500px] lg:h-[725px] mx-auto lg:mx-0 shadow-lg shadow-gray-500 mb-8 lg:mb-0" src="/espectaculos/chucho-cartel.webp" alt="Obra de teatro Chucho" />
+            <div class="bg-[--azul] text-white p-10 lg:rounded-lg lg:shadow-lg lg:shadow-gray-500">
+                <h3 class="text-[--azul] p-3 bg-white text-xl font-semibold mb-6 max-w-[165px]">Ficha artística</h3>
+                <div>
+                  <p class="font-semibold text-black/90 text-xs">Texto:</p>
+                  <p>Mafalda Bellido Monterde</p>
+                  <hr class="my-2 w-[80%]"/>
+                  <p class="font-semibold text-black/90 text-xs">Dirección:</p> 
+                  <p> Xavi Puchades</p>
+                  <hr class="my-2 w-[80%]"/>
+                  <p class="font-semibold text-black/90 text-xs">Intérpretes:</p>
+                  <p> Mafalda Bellido Monterde y Jordi Ballester Benito</p>
+                  <hr class="my-2 w-[80%]"/>
+                  <p class="font-semibold text-black/90 text-xs">Diseño de iluminación:</p>
+                  <p>Toni Sancho</p>
+                  <hr class="my-2 w-[80%]"/>
+                  <p class="font-semibold text-black/90 text-xs">Espacio Escénico:</p>
+                  <p>Damián Gonçalves</p>
+                  <hr class="my-2 w-[80%]"/>
+                  <p class="font-semibold text-black/90 text-xs">Espacio Sonoro:</p>
+                  <p>Quique Palomares y Jose Sepúlveda</p>
+                  <hr class="my-2 w-[80%]"/>
+                  <p class="font-semibold text-black/90 text-xs">Vestuario:</p> 
+                  <p>María Almudever</p>
+                  <hr class="my-2 w-[80%]"/>
+                  <p class="font-semibold text-black/90 text-xs">Fotografía:</p>
+                  <p>Jordi Pla</p>
+                  <hr class="my-2 w-[80%]"/>
+                  <p class="font-semibold text-black/90 text-xs">Ayudante de dirección, diseño gráfico y vídeo:</p>
+                  <p>Sergio Serrano</p>
+                  <hr class="my-2 w-[80%]"/>
+                  <p class="font-semibold text-black/90 text-xs">Cartel:</p>
+                  <p>Marta Pina</p>
+                  <hr class="my-2 w-[80%]"/>
+                  <p class="font-semibold text-black/90 text-xs">Construcción de espacio:</p>
+                  <p>Toni Sancho y Laura Valero</p>
+                  <hr class="my-2 w-[80%]"/>
+                  <p class="font-semibold text-black/90 text-xs">Prensa:</p>
+                  <p>Begoña Donat</p>
+                  <hr class="my-2 w-[80%]"/>
+                  <p class="font-semibold text-black/90 text-xs">Producción:</p>
+                  <p>La Zafirina</p>
+                </div>             
+              </div>              
+            </section>
+        </div>
+
+</Layout>

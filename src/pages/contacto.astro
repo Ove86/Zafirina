@@ -1,0 +1,67 @@
+---
+import Layout from "@layouts/Layout.astro";
+---
+
+
+<Layout title="Contacto" description="Ponte en contacto con nosotros a través del formulario, teléfono o email.">
+    <main class="p-8 mt-16 lg:max-w-4xl m-auto">
+        <h1 class="text-2xl text-[--azul] font-bold max-md:mb-4">Contacto</h1>
+        <p class="max-md:hidden text-xs text-white/80 mb-10">Teléfono:<a href="tel:655809853" class="text-[--azul] hover:text-white"> 655 809 853</a><span class="px-2">|</span>Email: <a href="mailto:lazafirinateatre@gmail.com" class="text-[--azul] hover:text-white">lazafirinateatre@gmail.com</a></p>
+        <p class="lg:hidden text-xs text-white/80 mb-10">Teléfono:<a href="tel:655809853" class="text-[--azul] hover:text-white"> 655 809 853</a></br></br>Email: <a href="mailto:lazafirinateatre@gmail.com" class="text-[--azul] hover:text-white">lazafirinateatre@gmail.com</a></p>
+        <form id="formulario">
+            <div class="grid gap-6 mb-6 md:grid-cols-2">
+                <div>
+                    <label for="nombre" class="block mb-2 text-sm font-medium text-white">Nombre</label>
+                    <input type="text" id="nombre" class="bg-gray-50 border border-gray-300 text-gray-900 text-sm rounded-lg focus:ring-blue-500 focus:border-blue-500 block w-full p-2.5" placeholder="Nombre" required>
+                </div>
+                <div>
+                    <label for="apellido" class="block mb-2 text-sm font-medium text-white">Apellido</label>
+                    <input type="text" id="apellido" class="bg-gray-50 border border-gray-300 text-gray-900 text-sm rounded-lg focus:ring-blue-500 focus:border-blue-500 block w-full p-2.5" placeholder="Apellido" required>
+                </div>
+                <div>
+                    <label for="email" class="block mb-2 text-sm font-medium text-white">Email</label>
+                    <input type="email" id="email" class="bg-gray-50 border border-gray-300 text-gray-900 text-sm rounded-lg focus:ring-blue-500 focus:border-blue-500 block w-full p-2.5" placeholder="Email" required>
+                </div>  
+                <div>
+                    <label for="phone" class="block mb-2 text-sm font-medium text-white">Teléfono (opcional)</label>
+                    <input type="tel" id="phone" class="bg-gray-50 border border-gray-300 text-gray-900 text-sm rounded-lg focus:ring-blue-500 focus:border-blue-500 block w-full p-2.5" placeholder="Teléfono">
+                </div>
+            </div>
+            <div class="mb-6">
+                <label for="message" class="block mb-2 text-sm font-medium text-white">Mensaje</label>
+                <textarea id="message" class="bg-gray-50 border border-gray-300 text-gray-900 text-sm rounded-lg focus:ring-blue-500 focus:border-blue-500 block w-full p-2.5 min-h-[100px]" placeholder="Escriba aquí su mensaje..." required></textarea>
+            </div>
+            <button type="submit" class="text-white bg-[--azul] hover:bg-blue-600 focus:ring-4 focus:outline-none focus:ring-blue-300 font-medium rounded-lg text-sm w-full sm:w-auto px-5 py-2.5 text-center" id="sendButton" value="Enviar Mensaje">Enviar mensaje</button>            
+        </form>
+    </main>
+
+</Layout>
+
+<script type="text/javascript"
+        src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js">
+</script>
+<script type="text/javascript">
+   (function(){
+      emailjs.init("xavyR65USb8tToTxw");
+   })();
+
+    const sendButton = document.getElementById("sendButton")
+    const formulario = document.getElementById("formulario")
+
+    formulario.addEventListener("submit", function(e){
+        const serviceID = "Zafirina"
+        const templateID = "template_edsqvaq"
+        e.preventDefault()
+        sendButton.value = "Enviando..."
+        emailjs.sendForm(serviceID, templateID, this).then(
+            ()=>{
+                sendButton.value="Enviar mensaje"
+                alert("¡Enviado!")
+            },
+            (err) => {
+                sendButton.value="Enviar mensaje"
+                alert(JSON.stringify(err))
+            }
+        )
+    })    
+</script>

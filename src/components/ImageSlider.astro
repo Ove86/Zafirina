@@ -1,0 +1,97 @@
+---
+interface Props {
+	espectaculo: string;
+}
+const { espectaculo } = Astro.props;
+---
+
+<section class="img-slider relative w-full md:w-[600px] lg:w-[950px] h-[375px] lg:h-[500px] flex items-center justify-center transition-all duration-200">
+    {
+      Array.from({length:8}).map((_,i)=>(   
+        //{`slide ${i === 0 ? 'active' : ''}`}     
+        <div class={`slide ${i === 0 ? 'active' : ''} "slide z-[1] absolute w-full "`}> 
+          <img 
+            class="z-[1] w-full md:rounded-md h-[350px] lg:h-[500px] object-scale-down "
+            src={`/espectaculos/${espectaculo}/${espectaculo}${i+1}.webp`} 
+            alt={espectaculo+(i+1)} />
+        </div>
+        ))
+    }
+    <div class="navigation z-[1] absolute flex bottom-20 md:bottom-6 lg:bottom-8 gap-x-3">
+      <div class="btn bg-white/50 hover:bg-[--azul] size-3 rounded-full cursor-pointer active" />
+      <div class="btn bg-white/50 hover:bg-[--azul] size-3 rounded-full cursor-pointer"/>
+      <div class="btn bg-white/50 hover:bg-[--azul] size-3 rounded-full cursor-pointer"/>
+      <div class="btn bg-white/50 hover:bg-[--azul] size-3 rounded-full cursor-pointer"/>
+      <div class="btn bg-white/50 hover:bg-[--azul] size-3 rounded-full cursor-pointer"/>
+      <div class="btn bg-white/50 hover:bg-[--azul] size-3 rounded-full cursor-pointer"/>
+      <div class="btn bg-white/50 hover:bg-[--azul] size-3 rounded-full cursor-pointer"/>
+      <div class="btn bg-white/50 hover:bg-[--azul] size-3 rounded-full cursor-pointer"/>
+    </div>
+    </div>
+  </section>
+
+<script>
+  var slides = document.querySelectorAll('.slide')
+  var btns = document.querySelectorAll('.btn')
+  let currentSlider = 1;
+
+  const manualNav = function(manual){
+    slides.forEach((slide)=>{
+      slide.classList.remove('active')
+      btns.forEach((btn)=>{
+        btn.classList.remove('active')
+      })
+    })
+
+
+    slides[manual].classList.add('active')
+    btns[manual].classList.add('active')
+  }
+
+  btns.forEach((btn, i) => {
+    btn.addEventListener("click", ()=>{
+      manualNav(i);
+      currentSlider = i
+    })
+  })
+
+  const repeat = function(){
+    let active = document.getElementsByClassName('active');
+    let i = 1
+
+    const repeater = () => {
+      setTimeout(function(){
+        [...active].forEach((activeSlide) => {
+          activeSlide.classList.remove('active')
+        })
+
+        slides[i].classList.add('active');
+        btns[i].classList.add('active');
+        i++;
+
+        if(slides.length == i){
+          i=0
+        }
+        if(i >= slides.length){
+          return
+        }
+        repeater()
+      },6000);
+    }
+    repeater()
+  }
+  
+  repeat()
+  
+</script>
+
+<style>
+  .slide{
+    clip-path: circle(0% at 0 100%);
+  }
+  .active{
+    clip-path: circle(150% at 0 50%); 
+    transition: 1s;
+    transition-property: clip-path; 
+  }
+</style>

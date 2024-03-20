@@ -1,0 +1,59 @@
+---
+import Layout from "@layouts/Layout.astro";
+import Calendar from "@components/calendar/Calendario.astro";
+import NextDates from "@components/Nextdates.astro"
+---
+
+
+<Layout title="Calendario" description="">
+    
+    <main class="max-w-[980px] m-auto mt-20 ">
+        <div class="flex flex-col-reverse lg:grid lg:grid-cols-3 gap-4">
+            <div class="bg-gray-800 rounded-md shadow-md shadow-slate-950">
+                <h1 class="text-white font-semibold text-lg text-center underline p-8">Próximas fechas</h1>
+                <ul>
+                    <NextDates
+                        titulo="Los que comen tierra"
+                        imagen="3LQCT"
+                        fecha="14/04/2024"
+                        lugar="Teatro Serrano / Segorbe (Castellón)"
+                    />
+                    <NextDates
+                        titulo="Los que comen tierra"
+                        imagen="3LQCT"
+                        fecha="20/04/2024"
+                        lugar="Altura (Castellón)"
+                    />
+                    <NextDates
+                        titulo="Cuando el tiempo no tenga ya memoria"
+                        imagen="2CETNTYM"
+                        fecha="02/05/2024"
+                        lugar="Teatre Rialto / Valencia"
+                    />
+                    <NextDates
+                        titulo="Cuando el tiempo no tenga ya memoria"
+                        imagen="2CETNTYM"
+                        fecha="03/05/2024"
+                        lugar="Teatre Rialto / Valencia"
+                    />
+                    <NextDates
+                        titulo="Cuando el tiempo no tenga ya memoria"
+                        imagen="2CETNTYM"
+                        fecha="04/05/2024"
+                        lugar="Teatre Rialto / Valencia"
+                    />
+                    <NextDates
+                        titulo="Cuando el tiempo no tenga ya memoria"
+                        imagen="2CETNTYM"
+                        fecha="05/05/2024"
+                        lugar="Teatre Rialto / Valencia"
+                    />
+                </ul>
+            </div>
+            <div class="bg-gray-800 lg:col-span-2 rounded-md shadow-md shadow-slate-950 h-[420px]">
+              <Calendar />
+            </div>
+        </div>
+    </main>
+
+</Layout>

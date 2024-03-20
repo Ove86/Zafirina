@@ -1,0 +1,109 @@
+---
+import Layout from "@layouts/Layout.astro";
+import ImageSlider from "@components/ImageSlider.astro";
+---
+
+
+<Layout title="Niña de nadie" description="Obra de teatro: Niña de nadie. La Zafirina">
+
+    <div class="bg-white lg:pb-20 grid">
+        <div class="flex justify-center items-center w-full h-[70vh] bg-ndn bg-no-repeat bg-cover bg-center text-center">
+          <h1 class="text-5xl lg:text-6xl text-white font-garamond font-bold [text-shadow:_1px_1px_2px_rgb(0_0_0_/_80%)]">Niña de nadie</h1>
+        </div>
+        <div class="p-4 lg:p-16 flex flex-col lg:grid lg:grid-cols-3 gap-x-8">
+          <div class="lg:col-span-2">
+            <article class="mb-8">
+              <h2 class="text-white text-xl font-semibold p-4 bg-[--azul] mb-4">Sobre la obra</h2>
+              <p class="text-pretty">Spoiler. Estoy a punto de cumplir dieciocho años, va a sonar mi móvil, mi vida se va a ir a la mierda y esto va ser una movida. Una movida muy gorda.</p>
+              <p class="text-pretty mb-6">Tres días en la vida de una adolescente. Tres días que comienzan con una llamada “Tu madre lleva unos días sin venir, me ha parecido extraño, me he acercado a tu casa y…” Un viaje de iniciación en ese momento en que todo está por descubrir y el caparazón por romper.</p>
+              <p class="text-pretty text-xs">Un proyecto de La Zafirina, coproducido junto a Russafa Escènica. Festival de Tardor 2023, con el soporte de Escalante Centre Teatral y Ayuntamiento de Segorbe.</p>
+            </article>
+            <section>
+              <h2 class="text-white text-xl font-semibold p-4 bg-[--azul] mb-4">Críticas</h2>
+              <div class="flex flex-col lg:flex-row gap-x-6">
+                <article class="mb-6">
+                  <p class="italic text-black/90 text-sm text-pretty">“Un texto excelente (...) Una interpretación sobresaliente (...) Hasta dejar inmóvil al espectador (...) Se unen compenetrados los estilos de Bellido y Serrano (...) Dos de los autores más en forma y destacables del teatro valenciano contemporáneo. (...) Un montaje que llena.”</p>
+                  <p class="font-semibold text-black/90 mt-2">José Vicente Peiró</p>
+                  <p class="text-xs text-gray-500">Las provincias / Red Escénica</p>
+                </article>
+                <article class="mb-2 lg:mb-0">
+                  <p class="italic text-black/90 text-sm text-pretty">"Un viaje impresionante y angustioso, pero también lleno de ternura y amor. (...) Un texto redondo de interés y tensión crecientes (...) Un retrato a través del lenguaje de una juventud marginada que necesita nuestra atención."</p>
+                  <p class="font-semibold text-black/90 mt-2">Inma Garín</p>
+                  <p class="text-xs text-gray-500">Cartelera Turia</p>
+                </article>
+              </div>
+            </section>
+          </div>
+        
+          <aside class="lg:col-start-3 text-center">
+            <!-- 
+            <h3 class="text-white text-xl font-semibold p-4 bg-[--azul] mb-4">Fechas de la obra</h3>
+              <div class=" my-6">
+                <h3 class="font-semibold">Niña de nadie</h3>
+                <p> Teatro Serrano - Segorbe</p>
+                <p class="text-[--azul]"> 14 de Abril 2024</p>
+              </div>
+              <div class=" my-6">
+                <h3 class="font-semibold">Niña de nadie</h3>
+                <p> Altura (Castellón)</p>
+                <p class="text-[--azul]"> 20 de Abril 2024</p>
+              </div>
+              <div class=" my-6">
+                <h3 class="font-semibold">Niña de nadie</h3>
+                <p> Vinaroz (Castellón)</p>
+                <p class="text-[--azul]"> 21 de Abril 2024</p>
+              </div>
+            -->
+              <div class="lg:pt-10">
+                <iframe class="w-full h-[200px] md:h-[400px] lg:w-auto lg:h-[200px] m-auto mt-10 lg:mt-0" src="https://www.youtube.com/embed/eDSpwMcout4" title="Niña de nadie | Trailer" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+              </div>         
+          </aside>  
+        </div>
+        
+        <div class="flex justify-center items-center bg-white h-[400px] lg:h-[500px] mt-0 md:mb-4">
+          <ImageSlider espectaculo="ndn" />
+        </div>
+  
+        <section class="flex justify-center lg:justify-evenly pt-8 lg:py-8 flex-col lg:flex-row">
+            <img class="w-full md:w-[300px] lg:w-[500px] lg:h-[725px] mx-auto lg:mx-0 shadow-lg shadow-gray-500 mb-8 lg:mb-0" src="/espectaculos/ndn-cartel.webp" alt="Obra de teatro: Niña de nadie" />
+            <div class="bg-[--azul] text-white p-10 lg:rounded-lg lg:shadow-lg lg:shadow-gray-500">
+                <h3 class="text-[--azul] p-3 bg-white text-xl font-semibold mb-6 max-w-[165px]">Ficha artística</h3>
+                <div>
+                  <p class="font-semibold text-black/90 text-xs">Texto:</p>
+                  <p>Mafalda Bellido y Sergio Serrano</p>
+                  <hr class="my-2 w-[80%]"/>
+                  <p class="font-semibold text-black/90 text-xs">Dirección:</p> 
+                  <p>Mafalda Bellido y Sergio Serrano</p>
+                  <hr class="my-2 w-[80%]"/>
+                  <p class="font-semibold text-black/90 text-xs">Intérpretes:</p>
+                  <p>Arianne Algarra</p>
+                  <hr class="my-2 w-[80%]"/>
+                  <p class="font-semibold text-black/90 text-xs">Iluminación:</p>
+                  <p>Ximo Olcina</p>
+                  <hr class="my-2 w-[80%]"/>
+                  <p class="font-semibold text-black/90 text-xs">Vestuario:</p> 
+                  <p>Arianne Algarra</p>
+                  <hr class="my-2 w-[80%]"/>
+                  <p class="font-semibold text-black/90 text-xs">Espacio Escénico:</p>
+                  <p>La Zafirina y Los reyes del mambo</p>
+                  <hr class="my-2 w-[80%]"/>
+                  <p class="font-semibold text-black/90 text-xs">Espacio Sonoro:</p>
+                  <p>Jorge Valle y Sergio Serrano</p>
+                  <hr class="my-2 w-[80%]"/>
+                  <p class="font-semibold text-black/90 text-xs">Audiovisuales y diseño gráfico:</p>
+                  <p>Sergio Serrano</p>
+                  <hr class="my-2 w-[80%]"/>
+                  <p class="font-semibold text-black/90 text-xs">Fotografía:</p>
+                  <p>Patricia Vargas</p>
+                  <hr class="my-2 w-[80%]"/>
+                  <p class="font-semibold text-black/90 text-xs">Video:</p>
+                  <p>Pablo Pérez y Sergio Serrano</p>
+                  <hr class="my-2 w-[80%]"/>
+                  <p class="font-semibold text-black/90 text-xs">Producción ejecutiva:</p>
+                  <p>María Cortés</p>
+                </div>             
+              </div>              
+            </section>
+        </div>
+
+</Layout>

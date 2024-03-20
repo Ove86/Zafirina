@@ -1,0 +1,27 @@
+---
+interface Props {
+	titulo: string;
+	fecha: string;
+    lugar: string;
+    imagen: string;
+}
+const { titulo, fecha, lugar, imagen } = Astro.props;
+
+import Calendar from "@icons/Calendar.astro"
+import Locate from "@icons/Locate.astro"
+---
+
+<li class="flex px-8 pb-8 items-center">
+    <img src=`/espectaculos/${imagen}.webp` alt="Imagen de la obra" class="rounded-full w-12 h-12 mr-6">
+    <div class="flex flex-col">
+        <h3 class="text-semibold text-white/90 text-md">{titulo}</h3>
+        <div class="flex mb-1">
+            <Calendar class="stroke-[--azul] size-4 mr-2" />
+            <p class="text-white/60 text-xs">{fecha}</p>
+        </div>
+        <div class="flex w-full">
+            <Locate class="stroke-[--azul] min-w-4 max-w-4 mr-2" />
+            <p class="text-white/60 text-xs text-balance">{lugar}</p>
+        </div>
+    </div> 
+</li>

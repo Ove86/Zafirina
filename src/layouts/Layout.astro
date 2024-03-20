@@ -1,0 +1,78 @@
+---
+interface Props {
+	title: string;
+	description: string;
+}
+const { title, description } = Astro.props;
+
+import Header from '@components/Header.astro';
+import Footer from '@components/Footer.astro';
+---
+
+<!doctype html>
+<html lang="es">
+	<head>
+		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+		<link rel='canonical' href='https://lazafirina.com'/>		
+		<meta property="og:title" content=`La Zafirina | ${title}` />
+		<meta property="og:url" content={Astro.url} />
+		<meta property="og:locale" content="es_ES"/>
+		<meta property="og:description" content={description} />
+		<meta property="og:site_name" content="La Zafirina" />
+		<meta property="og:image" content="https://www.lazafirina.com/inicio/main1.webp" />
+		<meta name='robots' content='index, follow'/>
+
+		<meta charset="UTF-8" />
+		<meta name="description" content={description} />
+		<meta name="viewport" content="width=device-width" />
+		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+		<title>La Zafirina | {title}</title>
+	</head>
+	<body>
+		<Header />
+			<slot />
+		<Footer />
+	</body>
+</html>
+<style is:global>
+	:root {
+		--gris: #adadad;
+    	--grisOscuro: #333;
+    	--grisClaro: #d1d1d1;
+    	--negro: #1a1a1a;
+    	--rojo: rgb(255, 0, 0);
+    	--azul: rgb(0, 170, 255);
+    	--letrastitulo: 'EB Garamond', serif;
+		color-scheme: light dark;
+	}
+	html {
+		font-family: system-ui, sans-serif;
+		background: #13151a;
+	}
+
+	body{
+		font-family: 'Poppins', sans-serif;
+	}
+
+	a{
+		text-decoration: none;
+	}
+
+	@font-face {
+		font-family: 'Garamond';
+		font-style: normal;
+		font-display: swap;
+		font-weight: 400 800;
+		src: url(https://cdn.jsdelivr.net/fontsource/fonts/eb-garamond:vf@latest/latin-wght-normal.woff2) format('woff2-variations');
+		unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+2000-206F,U+2074,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+	}
+	@font-face {
+		font-family: 'Poppins';
+		font-style: normal;
+		font-display: swap;
+		font-weight: 400;
+		src: url(https://cdn.jsdelivr.net/fontsource/fonts/poppins@latest/latin-400-normal.woff2) format('woff2'), url(https://cdn.jsdelivr.net/fontsource/fonts/poppins@latest/latin-400-normal.woff) format('woff');
+		unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+2074,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+	}
+
+</style>
