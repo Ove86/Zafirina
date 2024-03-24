@@ -299,13 +299,17 @@ function caleandar(el,data,settings){
 
 var events = [
   /* Hay que poner un mes menos del que toca, Enero es el mes 0 */
+  {'Date': new Date(2024, 4, 18), 'Title': 'Cuando el tiempo no tenga ya memoria - Soneja', 'Link': '#'},
   {'Date': new Date(2024, 4, 5), 'Title': 'Cuando el tiempo no tenga ya memoria - Valencia', 'Link': '#'},
   {'Date': new Date(2024, 4, 4), 'Title': 'Cuando el tiempo no tenga ya memoria - Valencia', 'Link': '#'},
   {'Date': new Date(2024, 4, 3), 'Title': 'Cuando el tiempo no tenga ya memoria - Valencia', 'Link': '#'},
   {'Date': new Date(2024, 4, 2), 'Title': 'Cuando el tiempo no tenga ya memoria - Valencia', 'Link': '#'},
+  {'Date': new Date(2024, 3, 21), 'Title': 'Los que comen tierra - Vinaroz', 'Link': '#'},
   {'Date': new Date(2024, 3, 20), 'Title': 'Los que comen tierra - Altura', 'Link': '#'},
+  {'Date': new Date(2024, 3, 14), 'Title': 'Los que comen tierra - Segorbe', 'Link': '#'},
+  {'Date': new Date(2024, 3, 13), 'Title': 'Los que comen tierra - Silla', 'Link': '#'},
+  {'Date': new Date(2024, 2, 24), 'Title': 'Cuando el tiempo no tenga ya memoria - Valencia', 'Link': '#'},
   {'Date': new Date(2024, 2, 8), 'Title': 'Niña de nadie - A Coruña', 'Link': '#'},
-  {'Date': new Date(2024, 1, 24), 'Title': 'Los que comen tierra - Segorbe', 'Link': 'https://entradas.segorbe.es/espectaculos.php?evento=1X0101'},
   {'Date': new Date(2023, 10, 27), 'Title': 'Los que comen tierra - Valencia', 'Link': '#'},
   {'Date': new Date(2023, 10, 26), 'Title': 'Los que comen tierra - Valencia', 'Link': '#'},
   {'Date': new Date(2023, 10, 18), 'Title': 'Cuando el tiempo no tenga ya memoria - Geldo', 'Link': '#'},
