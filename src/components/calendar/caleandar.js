@@ -299,6 +299,7 @@ function caleandar(el,data,settings){
 
 var events = [
   /* Hay que poner un mes menos del que toca, Enero es el mes 0 */
+  {'Date': new Date(2024, 4, 25), 'Title': 'Los que comen terra - Foios', 'Link': '#'},
   {'Date': new Date(2024, 4, 18), 'Title': 'Cuando el tiempo no tenga ya memoria - Soneja', 'Link': '#'},
   {'Date': new Date(2024, 4, 5), 'Title': 'Cuando el tiempo no tenga ya memoria - Valencia', 'Link': '#'},
   {'Date': new Date(2024, 4, 4), 'Title': 'Cuando el tiempo no tenga ya memoria - Valencia', 'Link': '#'},
