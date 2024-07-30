@@ -1,9 +1,13 @@
 ---
 import Layout from "@layouts/Layout.astro";
+import Inaem from "@icons/transparencia/Inaem.astro"
+import NextGeneration from "@icons/transparencia/nextGeneration.astro"
+import Recuparacion from "@icons/transparencia/recuparacion.astro";
+import Generalitat from "@icons/transparencia/generalitat.astro";
 ---
 
 <Layout title="Transparencia" description="Ponte en contacto con nosotros a través del formulario, teléfono o email.">
-  <main class="lg:max-w-[90%] m-auto mt-20 md:mb-12">
+  <main class="lg:max-w-[90%] m-auto mt-20 md:mb-12 p-4">
     <div>
       <h3 class="font-semibold mb-4 text-[--azul]">Institut Valencià de Cultura</h3>
       <p class="text-white text-pretty">- 34.306,98 € | <span class="text-gray-500">2023</span>  Ayuda para Ampliar y diversificar la oferta cultural en áreas no urbanas al amparo de los fondos de Next Generation EU y el Mecanismo de recuperación y resiliencia del Reglamento UE.</p>        
@@ -19,5 +23,10 @@ import Layout from "@layouts/Layout.astro";
       <p class="text-white text-pretty font-normal">- Financiado por la Unión Europea- Next Generation EU (Programa KitDigital).</p>
     </div>
   </main>
-  <footer class="bg-black/90 lg:mt-10 w-full "></footer>
+  <footer class="mt-10 w-full flex flex-col md:flex-row md:justify-around items-center border-t-2 border-zinc-200 py-2 md:h-20">
+    <Inaem class="fill-white max-w-32 py-4" />
+    <NextGeneration class="fill-white max-w-32 py-4" />
+    <Recuparacion class="fill-white max-w-32 py-4" />
+    <Generalitat class="fill-white max-w-32 py-4" />
+  </footer>
 </Layout>
