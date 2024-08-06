@@ -299,6 +299,12 @@ function caleandar(el,data,settings){
 
 var events = [
   /* Hay que poner un mes menos del que toca, Enero es el mes 0 */
+  {'Date': new Date(2024, 10, 10), 'Title': 'Los que comen tierra - El Puig', 'Link': '#'},
+  {'Date': new Date(2024, 10, 8), 'Title': 'Los que comen tierra - El Puig (Matinal)', 'Link': '#'},
+  {'Date': new Date(2024, 9, 25), 'Title': 'Niña de nadie - Segorbe', 'Link': '#'},
+  {'Date': new Date(2024, 9, 11), 'Title': 'Cuando el tiempo no tenga ya memoria - San Vicente de la Barquera', 'Link': '#'},
+  {'Date': new Date(2024, 9, 5), 'Title': 'Cuando el tiempo no tenga ya memoria - Caudiel', 'Link': '#'},
+  {'Date': new Date(2024, 7, 11), 'Title': 'Cuando el tiempo no tenga ya memoria - Azuébar', 'Link': '#'},
   {'Date': new Date(2024, 4, 25), 'Title': 'Los que comen terra - Foios', 'Link': '#'},
   {'Date': new Date(2024, 4, 18), 'Title': 'Cuando el tiempo no tenga ya memoria - Soneja', 'Link': '#'},
   {'Date': new Date(2024, 4, 5), 'Title': 'Cuando el tiempo no tenga ya memoria - Valencia', 'Link': '#'},
