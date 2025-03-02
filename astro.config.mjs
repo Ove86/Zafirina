@@ -4,7 +4,7 @@ import tailwind from "@astrojs/tailwind";
 
 // https://astro.build/config
 export default defineConfig({
-  site: "https://www.arcmoto.com",
+  site: "https://www.lazafirina.com",
    vite: {
      server: {
        allowedHosts: true,
