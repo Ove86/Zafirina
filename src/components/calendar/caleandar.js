@@ -299,6 +299,8 @@ function caleandar(el,data,settings){
 
 var events = [
   /* Hay que poner un mes menos del que toca, Enero es el mes 0 */
+  {'Date': new Date(2025, 11, 27), 'Title': 'Los que comen tierra - Burjassot', 'Link': '#'}, 
+  {'Date': new Date(2025, 9, 10), 'Title': 'Cuando el tiempo no tenga ya memoria - Segorbe', 'Link': '#'}, 
   {'Date': new Date(2025, 1, 21), 'Title': 'Niña de nadie - Segorbe', 'Link': '#'}, 
   {'Date': new Date(2025, 0, 11), 'Title': 'Los que comen tierra - Alboraia', 'Link': '#'},
   {'Date': new Date(2024, 4, 25), 'Title': 'Los que comen tierra - Foios', 'Link': '#'},
