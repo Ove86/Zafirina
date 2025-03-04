@@ -11,6 +11,7 @@ export default defineConfig({
      },
      preview: {
        allowedHosts: true,
+       port: 4321,
      },
    },
   integrations: [tailwind()]
