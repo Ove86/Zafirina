@@ -1,5 +1,5 @@
 export default {
   server: {
-    allowedHosts: ["htttps://www.lazafirina.com"],
+    allowedHosts: ["www.lazafirina.com"],
   }
 }
