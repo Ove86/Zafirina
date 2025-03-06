@@ -6,10 +6,10 @@ export default defineConfig({
   site: "https://www.lazafirina.com",
    vite: {
      server: {
-       allowedHosts: ["www.lazafirina.com"],
+       allowedHosts: ["www.lazafirina.com","lazafirina.com"],
      },
      preview: {
-       allowedHosts: ["www.lazafirina.com"],
+       allowedHosts: ["www.lazafirina.com","lazafirina.com"],
      },
    },
   integrations: [tailwind()]
