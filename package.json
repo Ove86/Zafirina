@@ -10,11 +10,11 @@
 		"astro": "astro"
 	},
 	"dependencies": {
-		"@astrojs/tailwind": "^6.0.0",
+		"@astrojs/tailwind": "^6.0.2",
 		"@emailjs/browser": "^3.12.1",
 		"@types/react": "^18.2.53",
 		"@types/react-dom": "^18.2.18",
-		"astro": "^5.4.0",
+		"astro": "^5.7.4",
 		"vite": "^6.2.0"
 	},
 	"devDependencies": {
