@@ -11,49 +11,49 @@ import Phone from "@icons/Phone.astro"
 <nav class="w-full fixed top-0 left-0 z-40 backdrop-blur-md">	
 	<div class="lg:flex items-center justify-between lg:bg-black/10 py-2 lg:px-10 px-7" id="navbar">
 		<picture class="flex items-center cursor-pointer">
-			<a href="/" class="mr-1 pt2">
+			<a href="/" class="mr-1 pt-2">
 				<Logo class="fill-white/90 w-28" />
 			</a>
 		</picture>
 		<ul class="lg:flex lg:items-center lg:pb-0 pb-12 absolute lg:static max-lg:bg-black lg:z-auto z-[-1] left-0 w-full lg:w-auto lg:pl-0 pl-9 transition-all duration-500 ease-in top-[-490px]" id="menu">
 				<li class="lg:ml-8 lg:my-0 my-7">
-					<a href="/espectaculos" class="text-white/90 hover:text-[--azul] duration-300">Espectáculos</a>
+					<a href="/espectaculos" class="text-white/90 hover:text-[--azul] duration-500">Espectáculos</a>
 				</li>
 				<!-- <li class="lg:ml-8 lg:my-0 my-7">
-					<a href="/proyectos" class="text-white/90 hover:text-[--azul] duration-300">Proyectos</a>
+					<a href="/proyectos" class="text-white/90 hover:text-[--azul] duration-500">Proyectos</a>
 				</li>
 				 -->
 				<li class="lg:ml-8 lg:my-0 my-7">
-					<a href="/compania" class="text-white/90 hover:text-[--azul] duration-300">Compañía</a>
+					<a href="/compania" class="text-white/90 hover:text-[--azul] duration-500">Compañía</a>
 				</li>
 				<li class="lg:ml-8 lg:my-0 my-7">
-					<a href="/calendario" class="text-white/90 hover:text-[--azul] duration-300">Calendario</a>
+					<a href="/calendario" class="text-white/90 hover:text-[--azul] duration-500">Calendario</a>
 				</li>
 		</ul>
-		<ul class="absolute lg:static flex items-center gap-x-8 transition-all duration-300 ease-in top-[-490px] max-lg:mb-8" id="menu2">
+		<ul class="absolute lg:static flex items-center gap-x-8 transition-all duration-500 ease-in top-[-490px] max-lg:pb-12 bg-black w-full left-0 px-8" id="menu2">
 				<li>
 					<a href="https://linktr.ee/lazafirina" target="_blank">
-						<LinktreeIcon class="fill-white/50 hover:fill-white/90 size-4 duration-300" />
+						<LinktreeIcon class="fill-white/50 hover:fill-white/90 size-4 duration-500" />
 					</a>
 				</li>
 				<li>
 					<a href="https://www.youtube.com/@lazafirina3623" target="_blank">
-						<YoutubeIcon class="fill-white/50 hover:fill-white/90 size-4 duration-300" />
+						<YoutubeIcon class="fill-white/50 hover:fill-white/90 size-4 duration-500" />
 					</a>
 				</li>
 				<li>
 					<a href="https://www.instagram.com/la_zafirina" target="_blank">
-						<InstagramIcon class="fill-white/50 hover:fill-white/90 size-4 duration-300" />
+						<InstagramIcon class="fill-white/50 hover:fill-white/90 size-4 duration-500" />
 					</a>
 				</li>
 				<li>
 					<a href="https://www.facebook.com/lazafirina" target="_blank">
-						<FbIcon class="fill-white/50 hover:fill-white/90 size-4 duration-300" />
+						<FbIcon class="fill-white/50 hover:fill-white/90 size-4 duration-500" />
 					</a>
 				</li>
 				<li>
 					<a href="tel:655809853" target="_blank">
-						<Phone class="fill-white/50 hover:fill-white/90 size-4 duration-300 lg:hidden" />
+						<Phone class="fill-white/50 hover:fill-white/90 size-4 duration-500 lg:hidden" />
 						<p class="hidden lg:block text-white/50 hover:text-white/90 m-0">655809853</p>
 					</a>
 				</li>				
@@ -87,9 +87,9 @@ import Phone from "@icons/Phone.astro"
 		}
 		if (menuList2.classList.contains('top-[-490px]')){
 			menuList2.classList.remove('top-[-490px]')
-			menuList2.classList.add('top-[290px]')
+			menuList2.classList.add('top-[250px]')
 		}else{
-			menuList2.classList.remove('top-[290px]')
+			menuList2.classList.remove('top-[250px]')
 			menuList2.classList.add('top-[-490px]')
 		}
 	})
