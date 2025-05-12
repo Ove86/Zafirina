@@ -22,7 +22,8 @@ export default {
 				'ymacp': "url('../../espectaculos/ymacp-main.webp')",
 				'mafalda': "url('../../compania/mafalda.webp')",
 				'sergio': "url('../../compania/sergio.webp')",
-				'maria': "url('../../compania/mafe.webp')",								
+				'maria': "url('../../compania/mafe.webp')",	
+				'mujeres': "url('../../proyectos/mujeres/5.webp')",							
 			  }
 		},
 	},

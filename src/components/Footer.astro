@@ -3,35 +3,32 @@ import Logo from "@icons/Logo.astro"
 import Phone from "@icons/Phone.astro"
 ---
 
-<footer class="bg-black/90 lg:mt-10 w-full ">
-    <div class="w-full mx-auto px-6 py-4 max-sm:pt-10">
-        <div class="sm:flex sm:items-center sm:justify-between ">
-            <a href="/" class="max-sm:mb-5 md:mr-1 pt-2">
-				<Logo class="fill-white/60 hover:fill-white/90 w-28 max-sm:m-auto" />
-			</a>
-            <ul class="flex max-sm:flex-col max-sm:gap-y-6 flex-wrap items-center mb-6 text-sm font-medium text-white/60 sm:mb-0 max-sm:mt-5">
-                <li>
-                    <a href="/espectaculos" class="hover:text-[--azul] md:me-6">Espectáculos</a>
-                </li>
-                 <!-- 
-                <li>
-                    <a href="/proyectos" class="hover:text-[--azul] md:me-6">Proyectos</a>
-                </li>
-                -->
-                <li>
-                    <a href="/compania" class="hover:text-[--azul] md:me-6">Compañía</a>
-                </li>
-                <li>
-                    <a href="/calendario" class="hover:text-[--azul] md:me-6">Calendario</a>
-                </li>
-                <li>
-                    <a href="tel:655809853" class="hover:text-[--azul] md:me-6 fill-white/60 hover:fill-[--azul] flex gap-x-2">
-                        <Phone class="size-4" />
-                        <p>655809853</p>
-                    </a>
-                </li>
-            </ul>
-            
-        </div>
+<footer class="bg-black/90 w-full mx-auto px-6 py-4 max-sm:pt-10">
+    <div class="sm:flex sm:items-center sm:justify-between ">
+        <a href="/" class="max-sm:mb-5 md:mr-1 pt-2">
+			<Logo class="fill-white/60 hover:fill-white/90 w-28 max-sm:m-auto" />
+		</a>
+        <ul class="flex max-sm:flex-col max-sm:gap-y-6 flex-wrap items-center mb-6 text-xs font-medium text-white/60 sm:mb-0 max-sm:mt-5">
+            <li>
+                <a href="/espectaculos" class="hover:text-[--azul] md:me-6">Espectáculos</a>
+            </li>
+            <!-- 
+            <li>
+                <a href="/proyectos" class="hover:text-[--azul] md:me-6">Proyectos</a>
+            </li>
+             -->
+            <li>
+                <a href="/compania" class="hover:text-[--azul] md:me-6">Compañía</a>
+            </li>
+            <li>
+                <a href="/calendario" class="hover:text-[--azul] md:me-6">Calendario</a>
+            </li>
+            <li>
+                <a href="tel:655809853" class="hover:text-[--azul] md:me-6 fill-white/60 hover:fill-[--azul] flex gap-x-2">
+                    <Phone class="size-4" />
+                    <p>655809853</p>
+                </a>
+            </li>
+        </ul>        
     </div>
 </footer>
