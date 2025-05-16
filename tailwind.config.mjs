@@ -23,7 +23,11 @@ export default {
 				'mafalda': "url('../../compania/mafalda.webp')",
 				'sergio': "url('../../compania/sergio.webp')",
 				'maria': "url('../../compania/mafe.webp')",	
-				'mujeres': "url('../../proyectos/mujeres/5.webp')",							
+				'mujeres': "url('../../proyectos/mujeres/5.webp')",
+				'bachillerato': "url('../../proyectos/bachillerato/6.webp')",
+				'escritura': "url('../../proyectos/escritura/6.webp')",
+				'rural': "url('../../proyectos/rural/8.webp')",
+				'nosotras': "url('../../proyectos/nosotras/7.webp')",							
 			  }
 		},
 	},

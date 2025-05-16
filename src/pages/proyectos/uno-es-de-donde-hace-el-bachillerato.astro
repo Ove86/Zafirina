@@ -1,21 +1,22 @@
 ---
 import Layout from "@layouts/Layout.astro";
 const images = [
-  "/proyectos/mujeres/2.webp",
-  "/proyectos/mujeres/3.webp",
-  "/proyectos/mujeres/4.webp",
-  "/proyectos/mujeres/5.webp",
-  "/proyectos/mujeres/1.webp"
+  "/proyectos/bachillerato/1.webp",
+  "/proyectos/bachillerato/2.webp",
+  "/proyectos/bachillerato/3.webp",
+  "/proyectos/bachillerato/4.webp",
+  "/proyectos/bachillerato/5.webp",
+  "/proyectos/bachillerato/6.webp"
 ];
 ---
 
-<Layout title="Uno es de donde hace el bachillerato" description="Propuesta cultural que pretende rescatar la historia de las mujeres de nuestro entorno." mainImage="espectaculos/mujeres/portada.webp">
+<Layout title="Uno es de donde hace el bachillerato" description="Con este taller-laboratorio dramatúrgico se ofrece al alumnado adentrarse en la escritura teatral de una forma lúdica y divertida." mainImage="espectaculos/bachillerato/6.webp">
 
     <div class="bg-white flex flex-col pb-10">
-        <div class="flex justify-center items-center w-full h-[70vh] bg-mujeres bg-bottom bg-no-repeat bg-cover text-center">
+        <div class="flex justify-center items-center w-full h-[70vh] bg-bachillerato bg-top bg-no-repeat bg-cover text-center">
           <h1 class="text-5xl lg:text-6xl text-white font-garamond font-bold [text-shadow:_1px_1px_2px_rgb(0_0_0_/_80%)]">Uno es de donde hace el bachillerato</h1>
         </div>
-        <article class="w-full p-10 lg:p-20 text-white">
+        <article class="w-full p-10 lg:pt-20 lg:pb-10 text-white">
             <h2 class="text-white text-xl font-semibold p-4 bg-[--azul] mb-4">Sobre el proyecto</h2>
             <p class="text-pretty mb-6 text-black">Con este taller-laboratorio dramatúrgico se ofrece al alumnado adentrarse en la escritura teatral de una forma lúdica y divertida. Disfrutando del proceso creativo y con la intención de hacerles descubrir, si no lo han hecho ya, de la importancia de la lectura y la escritura. Un espacio para escribir, para explorar su propia voz narrativa, en definitiva para escuchar su grito y que puedan expresar su realidad en primera persona desde las posibilidades infinitas que ofrece la escena dramática.</p>
         </article>
@@ -52,12 +53,10 @@ const images = [
               </button>
             </div>
           </div>              
+          <div class="lg:w-1/3">
+            <img src="/proyectos/bachillerato/cartel.webp" alt="Imagen del proyecto" class="w-auto h-72 lg:h-96 drop-shadow-lg rounded-md" />
+          </div>
         </div>
-        <!--
-        <div class="w-1/3">
-          <img src="/proyectos/mujeres/cartel.webp" alt="Imagen de la obra" class="max-w-52 h-auto" />
-        </div>
-        -->
 </Layout>
 
 <script>
