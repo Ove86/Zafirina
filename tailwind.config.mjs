@@ -27,7 +27,10 @@ export default {
 				'bachillerato': "url('../../proyectos/bachillerato/6.webp')",
 				'escritura': "url('../../proyectos/escritura/6.webp')",
 				'rural': "url('../../proyectos/rural/8.webp')",
-				'nosotras': "url('../../proyectos/nosotras/7.webp')",							
+				'nosotras': "url('../../proyectos/nosotras/7.webp')",	
+				'lectura': "url('../../proyectos/lectura/9.webp')",
+				'fadrines': "url('../../proyectos/fadrines/2.webp')",
+				'perros': "url('../../proyectos/perros/4.webp')"						
 			  }
 		},
 	},

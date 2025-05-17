@@ -1,0 +1,144 @@
+---
+import Layout from "@layouts/Layout.astro";
+const images = [
+  "/proyectos/perros/2.webp",
+  "/proyectos/perros/3.webp",
+  "/proyectos/perros/4.webp",
+  "/proyectos/perros/1.webp"
+];
+---
+
+<Layout title="Los perros ladran" description="Propuesta cultural que pretende rescatar la historia de las mujeres de nuestro entorno." mainImage="espectaculos/perros/4.webp">
+
+    <div class="bg-white flex flex-col pb-10">
+        <div class="flex justify-center items-center w-full h-[70vh] bg-perros bg-center bg-no-repeat bg-cover text-center">
+          <h1 class="text-5xl lg:text-6xl text-white font-garamond font-bold [text-shadow:_1px_1px_2px_rgb(0_0_0_/_80%)]">Los perros ladran</h1>
+        </div>
+        <div class="flex max-lg:flex-col mb-6">
+          <article class="w-full lg:w-1/2 p-10 lg:p-20 text-white">
+            <h2 class="text-white text-xl font-semibold p-4 bg-[--azul] mb-4">Sobre el proyecto</h2>
+            <h3 class="text-xs text-gray-800 mb-4">Sinopsis | No es usted la única a la que le gusta asomarse al balcón para ver como llueve y para oír ladrar a los perros. Ayer la vi con su paraguas rojo y la reconocí.</h3>
+            <p class="text-pretty mb-6 text-black">Cortometraje realizado durante la pandemia y seleccionado en más de 30 festivales como Alicine, Filmets o Palm Spring de Los Ángeles; Distribuido en el catálogo CURTS 2020 del Institut Valencia de Cultura y considerado por la revista “Caimán Cuadernos de Cine” como uno de los mejores 20 cortometrajes españoles de 2020.</p>
+            <p class="text-xs text-gray-800 mb-2">Disponible en FILMIN</p> 
+            <a href="https://www.filmin.es/corto/los-perros-ladran" class="text-xs text-gray-800 underline mb-6" target="_blank">https://www.filmin.es/corto/los-perros-ladran</a>
+          </article>
+          <div class="lg:pt-20 mb-10 lg:w-1/2">
+            <iframe class="w-full md:w-full lg:w-[600px] h-[200px] md:h-[500px] lg:h-[400px] m-auto px-6 mt-10 lg:mt-0" src="https://www.youtube.com/embed/xDhsfyiHSvU" title="Las navajeras - Trailer" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+          </div>   
+        </div>
+        
+        <div class="flex flex-col lg:flex-row max-md:px-4" >
+          <div class="relative w-full lg:w-2/3 max-w-3xl mx-auto overflow-hidden rounded-lg shadow-xl">
+            <div id="carousel-container" class="relative h-96 w-full transition-all duration-500 ease-in-out">
+              {images.map((image, index) => (
+                <div 
+                  id={`slide-${index}`}
+                  class={`absolute inset-0 w-full h-full transition-opacity duration-500 ${index === 0 ? 'opacity-100' : 'opacity-0'}`}
+                  data-index={index}
+                >
+                  <img 
+                    src={image} 
+                    alt={`Slide ${index + 1}`} 
+                    class="object-cover w-full h-full"
+                  />
+                </div>
+              ))}
+              <button
+                id="prev-btn"
+                class="absolute left-4 top-1/2 -translate-y-1/2 bg-black/50 hover:bg-black/70 text-white rounded-full w-10 h-10 flex items-center justify-center transition-all"
+                aria-label="Anterior"
+              >
+                &lt;
+              </button>
+              <button
+                id="next-btn"
+                class="absolute right-4 top-1/2 -translate-y-1/2 bg-black/50 hover:bg-black/70 text-white rounded-full w-10 h-10 flex items-center justify-center transition-all"
+                aria-label="Siguiente"
+              >
+                &gt;
+              </button>
+            </div>
+          </div>              
+          <div class="lg:w-1/3 mb-6 lg:mb-0">
+            <img src="/proyectos/perros/cartel.webp" alt="Imagen de la obra" class="w-auto h-72 lg:h-96 drop-shadow-lg rounded-md" />
+          </div>
+        </div>        
+</Layout>
+
+<script>
+  document.addEventListener('DOMContentLoaded', () => {
+    const slides = document.querySelectorAll('[id^="slide-"]');
+    const indicators = document.querySelectorAll('[data-index]');
+    const prevBtn = document.getElementById('prev-btn');
+    const nextBtn = document.getElementById('next-btn');
+    let currentIndex = 0;
+    let intervalId;
+
+    // Función para mostrar slide
+    const showSlide = (index) => {
+      slides.forEach((slide, i) => {
+        slide.classList.toggle('opacity-100', i === index);
+        slide.classList.toggle('opacity-0', i !== index);
+      });
+
+      indicators.forEach((indicator, i) => {
+        indicator.classList.toggle('bg-gray-800', i === index);
+        indicator.classList.toggle('bg-gray-300', i !== index);
+      });
+
+      currentIndex = index;
+    };
+
+    // Función para siguiente slide
+    const nextSlide = () => {
+      const newIndex = (currentIndex + 1) % slides.length;
+      showSlide(newIndex);
+    };
+
+    // Función para slide anterior
+    const prevSlide = () => {
+      const newIndex = (currentIndex - 1 + slides.length) % slides.length;
+      showSlide(newIndex);
+    };
+
+    // Iniciar autoplay
+    const startAutoplay = () => {
+      intervalId = setInterval(nextSlide, 5000);
+    };
+
+    // Detener autoplay temporalmente al interactuar
+    const pauseAutoplay = () => {
+      clearInterval(intervalId);
+      setTimeout(startAutoplay, 10000); // Reanudar después de 10 segundos
+    };
+
+    // Event listeners
+    nextBtn.addEventListener('click', () => {
+      nextSlide();
+      pauseAutoplay();
+    });
+
+    prevBtn.addEventListener('click', () => {
+      prevSlide();
+      pauseAutoplay();
+    });
+
+    indicators.forEach(indicator => {
+      indicator.addEventListener('click', () => {
+        const index = parseInt((indicator as HTMLElement).dataset.index!); 
+        showSlide(index);
+        pauseAutoplay();
+      });
+    });
+
+    // Iniciar el carrusel
+    startAutoplay();
+  });
+</script>
+
+<style>
+  /* Transición suave para las imágenes */
+  [id^="slide-"] {
+    transition: opacity 0.5s ease-in-out;
+  }
+</style>
