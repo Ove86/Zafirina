@@ -31,33 +31,31 @@ const phoneNumber = '655809853'
         <Logo class="fill-white/90 w-28" />
       </a>
     </picture>
-
     <ul class="lg:flex lg:items-center lg:static absolute w-full lg:w-auto transition-all duration-300 ease-in 
-      max-lg:bg-black max-lg:h-[80vh] max-lg:flex max-lg:flex-col max-lg:justify-center max-lg:pb-12
-      lg:pl-0 pl-9 top-[-100vh] max-lg:z-[-1]" 
+      max-lg:fixed max-lg:inset-x-0 max-lg:bg-black max-lg:h-[80vh] max-lg:flex max-lg:flex-col max-lg:justify-center max-lg:pb-12 lg:pl-0 pl-0 top-[-100vh] max-lg:z-50" 
       id="menu" 
       role="menubar">
       {menuItems.map(({ href, text }) => (
-        <li class="lg:ml-8 lg:my-0 my-4" role="none">
-          <a href={href} class="text-white/90 hover:text-[--azul] duration-300" role="menuitem">{text}</a>
+        <li class="ml-0 lg:ml-8 lg:my-0 my-4" role="none">
+          <a href={href} class="block px-6 text-white/90 hover:text-[--azul] duration-300" role="menuitem">{text}</a>
         </li>
       ))}
     </ul>
 
-    <ul class="lg:static absolute flex items-center gap-x-8 transition-all duration-300 ease-in
-      max-lg:bg-black max-lg:w-full max-lg:h-[20vh] max-lg:justify-center max-lg:pb-12 
-      max-lg:left-0 max-lg:px-8 top-[-100vh]" 
+    <ul class="lg:static absolute flex items-center gap-x-4 lg:gap-x-8 transition-all duration-300 ease-in
+      max-lg:fixed max-lg:inset-x-0 max-lg:bg-black max-lg:w-full max-lg:h-[20vh] max-lg:justify-center max-lg:pb-12 
+      max-lg:left-0 max-lg:px-0 top-[-100vh] max-lg:z-50" 
       id="menu2"
       role="menubar">
       {socialLinks.map(({ href, Icon, label }) => (
-        <li role="none">
+        <li role="none" class="px-4">
           <a href={href} target="_blank" rel="noopener noreferrer" aria-label={label}>
             <Icon class="fill-white/50 hover:fill-white/90 size-4 duration-300" />
           </a>
         </li>
       ))}
-      <li role="none">
-        <a href={`tel:${phoneNumber}`} class="group">
+      <li role="none" class="px-4">
+        <a href={`tel:${phoneNumber}`} class="group flex items-center gap-x-2">
           <Phone class="fill-white/50 group-hover:fill-white/90 size-4 duration-300 lg:hidden" />
           <p class="hidden lg:block text-white/50 group-hover:text-white/90 m-0">{phoneNumber}</p>
         </a>
