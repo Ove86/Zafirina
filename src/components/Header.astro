@@ -6,91 +6,102 @@ import YoutubeIcon from "@icons/Youtube.astro"
 import Logo from "@icons/Logo.astro"
 import Bars from "@icons/Bars.astro"
 import Phone from "@icons/Phone.astro"
+
+const menuItems = [
+  { href: '/espectaculos', text: 'Espectáculos' },
+  { href: '/proyectos', text: 'Proyectos' },
+  { href: '/compania', text: 'Compañía' },
+  { href: '/calendario', text: 'Calendario' }
+]
+
+const socialLinks = [
+  { href: 'https://linktr.ee/lazafirina', Icon: LinktreeIcon, label: 'Linktree' },
+  { href: 'https://www.youtube.com/@lazafirina3623', Icon: YoutubeIcon, label: 'Youtube' },
+  { href: 'https://www.instagram.com/la_zafirina', Icon: InstagramIcon, label: 'Instagram' },
+  { href: 'https://www.facebook.com/lazafirina', Icon: FbIcon, label: 'Facebook' }
+]
+
+const phoneNumber = '655809853'
 ---
 
-<nav class="w-full fixed top-0 left-0 z-40 backdrop-blur-md">	
-	<div class="lg:flex items-center justify-between lg:bg-black/20 py-2 lg:px-10 px-7" id="navbar">
-		<picture class="flex items-center cursor-pointer">
-			<a href="/" class="mr-1 pt-2">
-				<Logo class="fill-white/90 w-28" />
-			</a>
-		</picture>
-		<ul class="lg:flex lg:items-center lg:pb-0 pb-12 absolute lg:static max-lg:bg-black lg:z-auto z-[-1] left-0 w-full lg:w-auto lg:pl-0 pl-9 transition-all duration-300 ease-in top-[-490px]" id="menu">
-				<li class="lg:ml-8 lg:my-0 my-7">
-					<a href="/espectaculos" class="text-white/90 hover:text-[--azul] duration-300">Espectáculos</a>
-				</li>
-				<li class="lg:ml-8 lg:my-0 my-7">
-					<a href="/proyectos" class="text-white/90 hover:text-[--azul] duration-300">Proyectos</a>
-				</li>
-				<li class="lg:ml-8 lg:my-0 my-7">
-					<a href="/compania" class="text-white/90 hover:text-[--azul] duration-300">Compañía</a>
-				</li>
-				<li class="lg:ml-8 lg:my-0 my-7">
-					<a href="/calendario" class="text-white/90 hover:text-[--azul] duration-300">Calendario</a>
-				</li>
-		</ul>
-		<ul class="absolute lg:static flex items-center gap-x-8 transition-all duration-300 ease-in top-[-490px] max-lg:pb-12 max-lg:bg-black max-lg:w-full max-lg:left-0 max-lg:px-8" id="menu2">
-				<li>
-					<a href="https://linktr.ee/lazafirina" target="_blank">
-						<LinktreeIcon class="fill-white/50 hover:fill-white/90 size-4 duration-300" />
-					</a>
-				</li>
-				<li>
-					<a href="https://www.youtube.com/@lazafirina3623" target="_blank">
-						<YoutubeIcon class="fill-white/50 hover:fill-white/90 size-4 duration-300" />
-					</a>
-				</li>
-				<li>
-					<a href="https://www.instagram.com/la_zafirina" target="_blank">
-						<InstagramIcon class="fill-white/50 hover:fill-white/90 size-4 duration-300" />
-					</a>
-				</li>
-				<li>
-					<a href="https://www.facebook.com/lazafirina" target="_blank">
-						<FbIcon class="fill-white/50 hover:fill-white/90 size-4 duration-300" />
-					</a>
-				</li>
-				<li>
-					<a href="tel:655809853" target="_blank">
-						<Phone class="fill-white/50 hover:fill-white/90 size-4 duration-300 lg:hidden" />
-						<p class="hidden lg:block text-white/50 hover:text-white/90 m-0">655809853</p>
-					</a>
-				</li>				
-		</ul>
-		<button class="absolute right-8 top-4 cursor-pointer lg:hidden z-50" id="toggle">
-			<Bars class="hover:stroke-white/90 stroke-[--azul]" />
-		</button>
-		</div>				
-	</div>
-	
+<nav class="w-full fixed top-0 left-0 z-40 backdrop-blur-md" aria-label="Navegación principal">	
+  <div class="lg:flex items-center justify-between lg:bg-black/20 py-2 lg:px-10 px-7 transition-colors duration-300" id="navbar">
+    <picture class="flex items-center">
+      <a href="/" class="mr-1 pt-2" aria-label="Inicio">
+        <Logo class="fill-white/90 w-28" />
+      </a>
+    </picture>
+
+    <ul class="lg:flex lg:items-center lg:static absolute w-full lg:w-auto transition-all duration-300 ease-in 
+      max-lg:bg-black max-lg:h-[80vh] max-lg:flex max-lg:flex-col max-lg:justify-center max-lg:pb-12
+      lg:pl-0 pl-9 top-[-100vh] max-lg:z-[-1]" 
+      id="menu" 
+      role="menubar">
+      {menuItems.map(({ href, text }) => (
+        <li class="lg:ml-8 lg:my-0 my-4" role="none">
+          <a href={href} class="text-white/90 hover:text-[--azul] duration-300" role="menuitem">{text}</a>
+        </li>
+      ))}
+    </ul>
+
+    <ul class="lg:static absolute flex items-center gap-x-8 transition-all duration-300 ease-in
+      max-lg:bg-black max-lg:w-full max-lg:h-[20vh] max-lg:justify-center max-lg:pb-12 
+      max-lg:left-0 max-lg:px-8 top-[-100vh]" 
+      id="menu2"
+      role="menubar">
+      {socialLinks.map(({ href, Icon, label }) => (
+        <li role="none">
+          <a href={href} target="_blank" rel="noopener noreferrer" aria-label={label}>
+            <Icon class="fill-white/50 hover:fill-white/90 size-4 duration-300" />
+          </a>
+        </li>
+      ))}
+      <li role="none">
+        <a href={`tel:${phoneNumber}`} class="group">
+          <Phone class="fill-white/50 group-hover:fill-white/90 size-4 duration-300 lg:hidden" />
+          <p class="hidden lg:block text-white/50 group-hover:text-white/90 m-0">{phoneNumber}</p>
+        </a>
+      </li>				
+    </ul>
+
+    <button 
+      class="absolute right-8 top-4 cursor-pointer lg:hidden z-50" 
+      id="toggle"
+      aria-label="Abrir menú"
+      aria-expanded="false"
+      aria-controls="menu menu2">
+      <Bars class="hover:stroke-white/90 stroke-[--azul]" />
+    </button>
+  </div>
 </nav>
 
-
 <script>
-	const navbar = document.getElementById('navbar')
-	const menuList = document.getElementById('menu')
-	const menuList2 = document.getElementById('menu2')
-	const toggleBtn = document.querySelector('#toggle')
+  const navbar = document.getElementById('navbar')
+  const menuList = document.getElementById('menu')
+  const menuList2 = document.getElementById('menu2')
+  const toggleBtn = document.querySelector('#toggle')
 
-	toggleBtn.addEventListener('click', () => {
-		if (menuList.classList.contains('top-[-490px]')){
-			menuList.classList.remove('top-[-490px]')
-			menuList.classList.add('top-[46px]')
-			navbar.classList.remove('bg-black/10')
-			navbar.classList.add('bg-black','transition-colors','duration-300')
-		}else{
-			menuList.classList.remove('top-[46px]')
-			menuList.classList.add('top-[-490px]')
-			navbar.classList.remove('bg-black','transition-colors','duration-300')
-			navbar.classList.add('bg-black/10')
-		}
-		if (menuList2.classList.contains('top-[-490px]')){
-			menuList2.classList.remove('top-[-490px]')
-			menuList2.classList.add('top-[250px]')
-		}else{
-			menuList2.classList.remove('top-[250px]')
-			menuList2.classList.add('top-[-490px]')
-		}
-	})
+  const toggleMenu = () => {
+    const isMenuOpen = !menuList.classList.contains('top-[-100vh]')
+    const toggleClass = (element, addClass, removeClass) => {
+      element.classList.remove(removeClass)
+      element.classList.add(addClass)
+    }
 
+    if (!isMenuOpen) {
+      toggleClass(menuList, 'top-[46px]', 'top-[-100vh]')
+      toggleClass(menuList2, 'top-[80vh]', 'top-[-100vh]')
+      toggleClass(navbar, 'bg-black', 'bg-black/10')
+      navbar.classList.add('transition-colors', 'duration-300')
+    } else {
+      toggleClass(menuList, 'top-[-100vh]', 'top-[46px]')
+      toggleClass(menuList2, 'top-[-100vh]', 'top-[80vh]')
+      toggleClass(navbar, 'bg-black/10', 'bg-black')
+      navbar.classList.remove('transition-colors', 'duration-300')
+    }
+
+    toggleBtn?.setAttribute('aria-expanded', String(!isMenuOpen))
+  }
+
+  toggleBtn?.addEventListener('click', toggleMenu)
 </script>
