@@ -10,14 +10,33 @@ const {link, title, description, image} = Astro.props
 ---
 
 
-<article class={`h-[100vh] bg-no-repeat ${image} bg-cover bg-center`}>
-    <div class="flex flex-col justify-between items-center h-full p-5">
-        <div class="text-center drop-shadow-sm">
-            <h1 class="text-white font-garamond text-5xl font-semibold mb-5 mt-12 [text-shadow:_1px_1px_2px_rgb(0_0_0_/_80%)]">{title}</h1>
-            <p class="text-white text-base text-pretty [text-shadow:_1px_1px_2px_rgb(0_0_0_/_80%)]">{description}</p>
+<article class={`h-[100vh] bg-no-repeat ${image} bg-cover bg-center relative group overflow-hidden`}>
+    {/* Gradient overlay mejorado */}
+    <div class="absolute inset-0 bg-gradient-to-b from-black/40 via-black/20 to-black/60"></div>
+    
+    <div class="relative flex flex-col justify-between items-center h-full p-6 sm:p-8">
+        <div class="text-center drop-shadow-lg mt-8 sm:mt-16 animate-in fade-in slide-in-from-top-8 duration-1000">
+            <h1 class="text-4xl sm:text-5xl lg:text-6xl text-white font-garamond font-bold mb-4 sm:mb-6 [text-shadow:_2px_2px_8px_rgb(0_0_0_/_80%)]">
+                {title}
+            </h1>
+            <p class="text-sm sm:text-base lg:text-lg text-white/90 text-pretty [text-shadow:_1px_1px_4px_rgb(0_0_0_/_80%)] max-w-2xl mx-auto">
+                {description}
+            </p>
         </div>
-        <a href={`/espectaculos/${link}`} class="">
-            <button class="backdrop-filter backdrop-blur-sm shadow-md shadow-black/90 hover:bg-white/90 border-2 border-white rounded text-white hover:text-black/90 text-base px-3 py-2 mb-8 transition-all duration-300">Ver espectáculo
+        
+        <a href={`/espectaculos/${link}`} class="group/btn">
+            <button class="relative px-6 sm:px-8 py-2.5 sm:py-3 text-sm sm:text-base font-semibold
+                bg-white/10 hover:bg-white/20 
+                border-2 border-white/60 hover:border-white
+                text-white 
+                rounded-lg
+                backdrop-blur-sm
+                transition-all duration-300
+                hover:shadow-[0_0_20px_rgba(255,255,255,0.3)]
+                hover:-translate-y-1
+                mb-8 sm:mb-16
+                group-hover/btn:shadow-lg">
+                Ver espectáculo
             </button>
         </a>
     </div>			

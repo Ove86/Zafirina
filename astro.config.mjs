@@ -10,5 +10,19 @@ export default defineConfig({
      preview: {
        allowedHosts: ["www.lazafirina.com","lazafirina.com"],
      },
+     build: {
+       rollupOptions: {
+         onwarn(warning, warn) {
+           // Ignorar advertencias de assets sin resolver en CSS de Tailwind
+           if (warning.code === 'ASSET_NOT_FOUND') {
+             return;
+           }
+           warn(warning);
+         }
+       }
+     },
+     optimizeDeps: {
+       exclude: ['@astrojs/tailwind']
+     }
    }
 });

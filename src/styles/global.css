@@ -1,3 +1,196 @@
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+
+@layer base {
+  /* Animaciones personalizadas */
+  @keyframes slideInFromTop {
+    from {
+      opacity: 0;
+      transform: translateY(-30px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  @keyframes slideInFromBottom {
+    from {
+      opacity: 0;
+      transform: translateY(30px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  @keyframes fadeInScale {
+    from {
+      opacity: 0;
+      transform: scale(0.95);
+    }
+    to {
+      opacity: 1;
+      transform: scale(1);
+    }
+  }
+
+  @keyframes glow {
+    0%, 100% {
+      box-shadow: 0 0 5px rgba(0, 170, 255, 0.3);
+    }
+    50% {
+      box-shadow: 0 0 20px rgba(0, 170, 255, 0.5);
+    }
+  }
+
+  @keyframes shimmer {
+    0% {
+      background-position: -1000px 0;
+    }
+    100% {
+      background-position: 1000px 0;
+    }
+  }
+
+  /* Smooth scroll behavior */
+  html {
+    scroll-behavior: smooth;
+  }
+
+  /* Mejora de inputs y elementos interactivos */
+  input,
+  textarea,
+  select {
+    @apply transition-all duration-300;
+  }
+
+  /* Links con transición suave */
+  a {
+    @apply transition-colors duration-300;
+  }
+
+  /* Scroll bar styling */
+  ::-webkit-scrollbar {
+    @apply w-2;
+  }
+
+  ::-webkit-scrollbar-track {
+    @apply bg-black/10;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    @apply bg-white/20 rounded hover:bg-white/30;
+  }
+}
+
+@layer components {
+  /* Buttons con efecto */
+  .btn-hover {
+    @apply px-4 py-2 bg-white/10 hover:bg-white/20 border border-white/50 hover:border-white text-white rounded transition-all duration-300 hover:shadow-lg;
+  }
+
+  /* Cards mejoradas */
+  .card-hover {
+    @apply transition-all duration-300 hover:shadow-xl hover:shadow-black/50;
+  }
+
+  /* Gradient text */
+  .gradient-text {
+    @apply bg-gradient-to-r from-red-500 via-blue-500 to-transparent bg-clip-text text-transparent;
+  }
+
+  /* Glass effect */
+  .glass-effect {
+    @apply backdrop-blur-md bg-white/10 border border-white/20 rounded-xl;
+  }
+}
+
+@layer utilities {
+  /* Animación de entrada general */
+  .animate-in {
+    animation: fadeInScale 0.6s ease-out;
+  }
+
+  .slide-in-from-top-8 {
+    animation: slideInFromTop 0.8s ease-out;
+  }
+
+  .slide-in-from-bottom-8 {
+    animation: slideInFromBottom 0.8s ease-out;
+  }
+
+  /* Glow effect */
+  .glow {
+    animation: glow 2s ease-in-out infinite;
+  }
+
+  /* Shimmer effect */
+  .shimmer {
+    background-size: 1000px 100%;
+    animation: shimmer 2s infinite;
+  }
+
+  /* Texto con sombra mejorada */
+  .text-shadow-lg {
+    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.8);
+  }
+
+  .text-shadow-xl {
+    text-shadow: 3px 3px 12px rgba(0, 0, 0, 0.9);
+  }
+
+  /* Hover elevate */
+  .hover-lift {
+    @apply transition-transform duration-300 hover:-translate-y-2 hover:shadow-2xl;
+  }
+
+  /* Focus estados accesibles */
+  .focus-ring {
+    @apply focus:outline-none focus:ring-2 focus:ring-blue-500 focus:ring-offset-2 focus:ring-offset-black;
+  }
+}
+
+/* Mejoras de responsive */
+@media (max-width: 640px) {
+  main {
+    @apply px-4;
+  }
+
+  h1 {
+    @apply text-2xl;
+  }
+
+  h2 {
+    @apply text-xl;
+  }
+}
+
+/* Smooth transitions para page navigation */
+::view-transition-old(root) {
+  animation: fadeOut 0.3s ease-in-out forwards;
+}
+
+::view-transition-new(root) {
+  animation: fadeIn 0.3s ease-in-out forwards;
+}
+
+@keyframes fadeOut {
+  from {
+    opacity: 1;
+  }
+  to {
+    opacity: 0;
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}

@@ -24,51 +24,51 @@ const socialLinks = [
 const phoneNumber = '655809853'
 ---
 
-<nav class="w-full fixed top-0 left-0 z-40 backdrop-blur-md" aria-label="Navegación principal">	
-  <div class="lg:flex items-center justify-between lg:bg-black/20 py-2 lg:px-10 px-7 transition-colors duration-300" id="navbar">
+<nav class="w-full fixed top-0 left-0 z-40 backdrop-blur-md bg-gradient-to-b from-black/80 to-black/40" aria-label="Navegación principal">	
+  <div class="lg:flex items-center justify-between py-3 lg:px-12 px-6 transition-all duration-300 border-b border-white/5" id="navbar">
     <picture class="flex items-center">
-      <a href="/" class="mr-1 pt-2" aria-label="Inicio">
-        <Logo class="fill-white/90 w-28" />
+      <a href="/" class="hover:opacity-80 transition-opacity duration-300" aria-label="Inicio">
+        <Logo class="fill-white/90 w-28 hover:fill-white duration-300" />
       </a>
     </picture>
     <ul class="lg:flex lg:items-center lg:static absolute w-full lg:w-auto transition-all duration-300 ease-in 
-      max-lg:fixed max-lg:inset-x-0 max-lg:bg-black max-lg:h-[80vh] max-lg:flex max-lg:flex-col max-lg:justify-center max-lg:pb-12 lg:pl-0 pl-0 top-[-100vh] max-lg:z-50" 
+      max-lg:fixed max-lg:inset-x-0 max-lg:bg-gradient-to-b max-lg:from-black max-lg:to-black/90 max-lg:h-[80vh] max-lg:flex max-lg:flex-col max-lg:justify-center max-lg:pb-12 lg:pl-0 pl-0 top-[-100vh] max-lg:z-50" 
       id="menu" 
       role="menubar">
       {menuItems.map(({ href, text }) => (
-        <li class="ml-0 lg:ml-8 lg:my-0 my-4" role="none">
-          <a href={href} class="block px-6 text-white/90 hover:text-[--azul] duration-300" role="menuitem">{text}</a>
+        <li class="ml-0 lg:ml-6 lg:my-0 my-5" role="none">
+          <a href={href} class="block px-6 py-2 text-white/80 hover:text-white hover:bg-white/5 duration-300 rounded-lg lg:rounded-md lg:bg-transparent lg:px-0 lg:py-0" role="menuitem">{text}</a>
         </li>
       ))}
     </ul>
 
-    <ul class="lg:static absolute flex items-center gap-x-4 lg:gap-x-8 transition-all duration-300 ease-in
-      max-lg:fixed max-lg:inset-x-0 max-lg:bg-black max-lg:w-full max-lg:h-[20vh] max-lg:justify-center max-lg:pb-12 
+    <ul class="lg:static absolute flex items-center gap-x-4 lg:gap-x-6 transition-all duration-300 ease-in
+      max-lg:fixed max-lg:inset-x-0 max-lg:bg-black/90 max-lg:w-full max-lg:h-[20vh] max-lg:justify-center max-lg:pb-12 
       max-lg:left-0 max-lg:px-0 top-[-100vh] max-lg:z-50" 
       id="menu2"
       role="menubar">
       {socialLinks.map(({ href, Icon, label }) => (
-        <li role="none" class="px-4">
-          <a href={href} target="_blank" rel="noopener noreferrer" aria-label={label}>
-            <Icon class="fill-white/50 hover:fill-white/90 size-4 duration-300" />
+        <li role="none" class="px-2">
+          <a href={href} target="_blank" rel="noopener noreferrer" aria-label={label} class="hover:scale-110 transition-transform duration-300">
+            <Icon class="fill-white/50 hover:fill-white size-5 duration-300" />
           </a>
         </li>
       ))}
-      <li role="none" class="px-4">
-        <a href={`tel:${phoneNumber}`} class="group flex items-center gap-x-2">
-          <Phone class="fill-white/50 group-hover:fill-white/90 size-4 duration-300 lg:hidden" />
-          <p class="hidden lg:block text-white/50 group-hover:text-white/90 m-0">{phoneNumber}</p>
+      <li role="none" class="px-2 hidden lg:block">
+        <a href={`tel:${phoneNumber}`} class="group flex items-center gap-x-2 px-4 py-2 rounded-lg hover:bg-white/5 transition-all duration-300">
+          <Phone class="fill-white/50 group-hover:fill-white size-4 duration-300" />
+          <p class="text-white/50 group-hover:text-white text-sm m-0">{phoneNumber}</p>
         </a>
       </li>				
     </ul>
 
     <button 
-      class="absolute right-8 top-4 cursor-pointer lg:hidden z-50" 
+      class="absolute right-6 top-4 cursor-pointer lg:hidden z-50 p-2 hover:bg-white/5 rounded-lg transition-all duration-300" 
       id="toggle"
       aria-label="Abrir menú"
       aria-expanded="false"
       aria-controls="menu menu2">
-      <Bars class="hover:stroke-white/90 stroke-[--azul]" />
+      <Bars class="hover:stroke-white/90 stroke-white/70 w-6 h-6" />
     </button>
   </div>
 </nav>

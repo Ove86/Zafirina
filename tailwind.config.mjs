@@ -32,7 +32,15 @@ export default {
 				'fadrines': "url('/proyectos/fadrines/2.webp')",
 				'perros': "url('/proyectos/perros/4.webp')",
 				'sombra': "url('/proyectos/sombra/2.webp')",						
-			  }
+			  },
+			backgroundSize: {
+				'cover': 'cover',
+				'contain': 'contain',
+			},
+			backgroundPosition: {
+				'center': 'center',
+				'cover': 'cover center',
+			}
 		},
 	},
 	plugins: [],

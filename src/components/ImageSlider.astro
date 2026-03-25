@@ -5,29 +5,49 @@ interface Props {
 const { espectaculo } = Astro.props;
 ---
 
-<section class="img-slider relative w-full md:w-[600px] lg:w-[950px] h-[375px] lg:h-[500px] flex items-center justify-center transition-all duration-200">
-    {
-      Array.from({length:8}).map((_,i)=>(   
-        //{`slide ${i === 0 ? 'active' : ''}`}     
-        <div class={`slide ${i === 0 ? 'active' : ''} "slide z-[1] absolute w-full "`}> 
-          <img 
-            class="z-[1] w-full md:rounded-md h-[350px] lg:h-[500px] object-scale-down "
-            src={`/espectaculos/${espectaculo}/${espectaculo}${i+1}.webp`} 
-            alt={espectaculo+(i+1)} />
+<section class="img-slider w-full mt-8 lg:mt-12 mb-8 lg:mb-16">
+    <div class="relative w-full max-w-4xl mx-auto px-4 sm:px-6">
+        {/* Container con altura definida para las imágenes */}
+        <div class="relative w-full h-[300px] sm:h-[400px] lg:h-[500px] rounded-xl overflow-hidden shadow-2xl shadow-black/50">
+          {
+            Array.from({length:8}).map((_,i)=>(   
+              <div class={`slide ${i === 0 ? 'active' : ''} absolute inset-0 transition-all duration-500 ease-out`}> 
+                <img 
+                  class="w-full h-full object-cover"
+                  src={`/espectaculos/${espectaculo}/${espectaculo}${i+1}.webp`} 
+                  alt={espectaculo+(i+1)} 
+                  loading={i === 0 ? 'eager' : 'lazy'}
+                />
+              </div>
+            ))
+          }
         </div>
-        ))
-    }
-    <div class="navigation z-[1] absolute flex bottom-20 md:bottom-6 lg:bottom-8 gap-x-3">
-      <div class="btn bg-white/50 hover:bg-[--azul] size-3 rounded-full cursor-pointer active" />
-      <div class="btn bg-white/50 hover:bg-[--azul] size-3 rounded-full cursor-pointer"/>
-      <div class="btn bg-white/50 hover:bg-[--azul] size-3 rounded-full cursor-pointer"/>
-      <div class="btn bg-white/50 hover:bg-[--azul] size-3 rounded-full cursor-pointer"/>
-      <div class="btn bg-white/50 hover:bg-[--azul] size-3 rounded-full cursor-pointer"/>
-      <div class="btn bg-white/50 hover:bg-[--azul] size-3 rounded-full cursor-pointer"/>
-      <div class="btn bg-white/50 hover:bg-[--azul] size-3 rounded-full cursor-pointer"/>
-      <div class="btn bg-white/50 hover:bg-[--azul] size-3 rounded-full cursor-pointer"/>
+        
+        {/* Navigation dots - posicionados debajo */}
+        <div class="navigation flex justify-center gap-x-2 mt-6">
+          <div class="btn bg-white/40 hover:bg-white/80 size-3 rounded-full cursor-pointer active transition-all duration-300 hover:scale-110" />
+          <div class="btn bg-white/40 hover:bg-white/80 size-3 rounded-full cursor-pointer transition-all duration-300 hover:scale-110"/>
+          <div class="btn bg-white/40 hover:bg-white/80 size-3 rounded-full cursor-pointer transition-all duration-300 hover:scale-110"/>
+          <div class="btn bg-white/40 hover:bg-white/80 size-3 rounded-full cursor-pointer transition-all duration-300 hover:scale-110"/>
+          <div class="btn bg-white/40 hover:bg-white/80 size-3 rounded-full cursor-pointer transition-all duration-300 hover:scale-110"/>
+          <div class="btn bg-white/40 hover:bg-white/80 size-3 rounded-full cursor-pointer transition-all duration-300 hover:scale-110"/>
+          <div class="btn bg-white/40 hover:bg-white/80 size-3 rounded-full cursor-pointer transition-all duration-300 hover:scale-110"/>
+          <div class="btn bg-white/40 hover:bg-white/80 size-3 rounded-full cursor-pointer transition-all duration-300 hover:scale-110"/>
+        </div>
     </div>
-    </div>
+  </section>
+
+<style>
+  .slide {
+    opacity: 0;
+    pointer-events: none;
+  }
+
+  .slide.active {
+    opacity: 1;
+    pointer-events: auto;
+  }
+</style>
   </section>
 
 <script>
