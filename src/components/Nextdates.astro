@@ -11,17 +11,37 @@ import Calendar from "@icons/Calendar.astro"
 import Locate from "@icons/Locate.astro"
 ---
 
-<li class="flex px-8 pb-8 items-center">
-    <img src=`/espectaculos/${imagen}.webp` alt="Imagen de la obra" class="rounded-full w-12 h-12 mr-6">
-    <div class="flex flex-col">
-        <h3 class="text-semibold text-white/90 text-md">{titulo}</h3>
-        <div class="flex mb-1">
-            <Calendar class="stroke-[--azul] size-4 mr-2" />
-            <p class="text-white/60 text-xs">{fecha}</p>
+<li class="relative px-6 py-5 hover:bg-gray-700/50 transition-all duration-300 ease-out group">
+    <div class="flex items-start gap-4">
+        <div class="relative flex-shrink-0">
+            <div class="absolute -inset-1 bg-gradient-to-r from-red-600 to-blue-600 rounded-full opacity-0 group-hover:opacity-75 transition-opacity duration-300 blur-sm"></div>
+            <img 
+                src=`/espectaculos/${imagen}.webp` 
+                alt="Imagen de la obra" 
+                class="relative rounded-full w-14 h-14 object-cover ring-2 ring-gray-600 group-hover:ring-gray-500 transition-all duration-300"
+            >
         </div>
-        <div class="flex w-full">
-            <Locate class="stroke-[--azul] min-w-4 max-w-4 mr-2" />
-            <p class="text-white/60 text-xs text-balance">{lugar}</p>
+        
+        <div class="flex-1 min-w-0">
+            <h3 class="text-white/95 font-poppins font-semibold text-sm leading-snug group-hover:text-white transition-colors duration-300">
+                {titulo}
+            </h3>
+            
+            <div class="flex items-center gap-2 mt-2 text-white/60 text-xs">
+                <Calendar class="stroke-red-500 size-3.5 flex-shrink-0" />
+                <span class="group-hover:text-white/80 transition-colors duration-300">{fecha}</span>
+            </div>
+            
+            <div class="flex items-start gap-2 mt-1 text-white/60 text-xs">
+                <Locate class="stroke-blue-500 size-3.5 flex-shrink-0 mt-0.5" />
+                <span class="text-balance group-hover:text-white/80 transition-colors duration-300">
+                    {lugar}
+                </span>
+            </div>
         </div>
-    </div> 
+    </div>
+    
+    <div class="absolute inset-0 pointer-events-none">
+        <div class="absolute inset-0 rounded-lg bg-gradient-to-r from-red-600/0 via-transparent to-blue-600/0 opacity-0 group-hover:opacity-10 transition-opacity duration-300"></div>
+    </div>
 </li>

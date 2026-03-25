@@ -2,46 +2,71 @@
 import Layout from "@layouts/Layout.astro";
 import Calendar from "@components/calendar/Calendario.astro";
 import NextDates from "@components/Nextdates.astro"
+import "src/styles/calendario.css"
 ---
 
 
 <Layout title="Calendario" description="Calendario de obras de teatro de La Zafirina" mainImage="inicio/main1.webp">
     
-    <main class="max-w-[980px] m-auto mt-20 ">
-        <div class="flex flex-col-reverse lg:grid lg:grid-cols-3 gap-4">
-            <div class="bg-gray-800 rounded-md shadow-md shadow-slate-950">
-                <h1 class="text-white font-semibold text-lg text-center underline p-8">Próximas fechas</h1>
-                <ul>
-                    <NextDates
-                        titulo="Los que comen tierra"
-                        imagen="3LQCT"
-                        fecha="11/01/2025"
-                        lugar="Alboraia (Valencia)"
-                    />
-                    <NextDates
-                        titulo="Niña de nadie"
-                        imagen="1NDN"
-                        fecha="21/02/2025"
-                        lugar="Segorbe (Castellón)"
-                    />
-                    <NextDates
-                        titulo="Cuando el tiempo no tenga ya memoria"
-                        imagen="2CETNTYM"
-                        fecha="10/10/2025"
-                        lugar="Segorbe (Castellón)"
-                    />
-                    <NextDates
-                        titulo="Los que comen tierra"
-                        imagen="3LQCT"
-                        fecha="27/12/2025"
-                        lugar="Burjassot (Valencia)"
-                    />
-                </ul>
+    <main class="max-w-7xl m-auto mt-16 mb-20 px-4 sm:px-6 lg:px-8">
+        <div class="mb-12">
+            <h1 class="text-4xl sm:text-5xl font-garamond font-bold text-white mb-3">Calendario</h1>
+            <div class="h-1 w-20 bg-gradient-to-r from-red-500 via-blue-500 to-transparent rounded-full"></div>
+            <p class="text-gray-300 mt-4 text-lg">Próximos eventos de La Zafirina</p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+            <div class="lg:col-span-2 order-2 lg:order-1">
+                <div class="bg-gradient-to-br from-gray-900 via-gray-800 to-gray-900 rounded-xl shadow-2xl shadow-black/50 overflow-hidden border border-gray-700">
+                    <div class="p-8 h-[500px] flex items-center justify-center">
+                        <Calendar />
+                    </div>
+                </div>
             </div>
-            <div class="bg-gray-800 lg:col-span-2 rounded-md shadow-md shadow-slate-950 h-[420px]">
-              <Calendar />
+
+            {/* Próximas fechas */}
+            <div class="order-1 lg:order-2">
+                <div class="bg-gradient-to-br from-gray-900 via-gray-800 to-gray-900 rounded-xl shadow-2xl shadow-black/50 overflow-hidden sticky top-20 border border-gray-700">
+                    <div class="bg-gradient-to-r from-red-600 to-blue-600 px-8 py-6">
+                        <h2 class="font-poppins text-white font-bold text-xl">Próximas fechas</h2>
+                    </div>
+                    <ul class="divide-y divide-gray-700">
+                        <NextDates
+                            titulo="Los que comen tierra"
+                            imagen="3LQCT"
+                            fecha="11/01/2025"
+                            lugar="Alboraia (Valencia)"
+                        />
+                        <NextDates
+                            titulo="Niña de nadie"
+                            imagen="1NDN"
+                            fecha="21/02/2025"
+                            lugar="Segorbe (Castellón)"
+                        />
+                        <NextDates
+                            titulo="Cuando el tiempo no tenga ya memoria"
+                            imagen="2CETNTYM"
+                            fecha="10/10/2025"
+                            lugar="Segorbe (Castellón)"
+                        />
+                        <NextDates
+                            titulo="Los que comen tierra"
+                            imagen="3LQCT"
+                            fecha="27/12/2025"
+                            lugar="Burjassot (Valencia)"
+                        />
+                    </ul>
+                </div>
             </div>
         </div>
     </main>
+
+    <style>
+        @media (max-width: 1024px) {
+            .sticky {
+                position: static;
+            }
+        }
+    </style>
 
 </Layout>

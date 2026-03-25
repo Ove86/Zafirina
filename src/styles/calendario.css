@@ -1,0 +1,89 @@
+/* Animaciones y transiciones para la página de calendario */
+
+@keyframes slideInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: -1000px 0;
+  }
+  100% {
+    background-position: 1000px 0;
+  }
+}
+
+/* Aplicar animación a la página principal */
+main {
+  animation: slideInUp 0.6s ease-out;
+}
+
+/* Mejorar las tarjetas del calendario */
+#caleandar {
+  animation: fadeIn 0.8s ease-out 0.2s both;
+}
+
+/* Efectos suaves en transiciones */
+* {
+  transition: box-shadow 0.3s ease, border-color 0.3s ease;
+}
+
+/* Efecto hover mejorado en las cards */
+.calendar-card {
+  position: relative;
+  overflow: hidden;
+}
+
+.calendar-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255, 255, 255, 0.1),
+    transparent
+  );
+  transition: left 0.5s ease;
+}
+
+.calendar-card:hover::before {
+  left: 100%;
+}
+
+/* Mejora de legibilidad en títulos */
+h1, h2 {
+  letter-spacing: -0.5px;
+}
+
+/* Responsive adjustments */
+@media (max-width: 640px) {
+  main {
+    animation: slideInUp 0.5s ease-out;
+    margin-top: 2rem;
+    margin-bottom: 2rem;
+  }
+
+  h1 {
+    font-size: 2rem;
+  }
+}
