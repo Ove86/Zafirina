@@ -31,7 +31,7 @@ export default {
 				'lectura': "url('/proyectos/lectura/9.webp')",
 				'fadrines': "url('/proyectos/fadrines/2.webp')",
 				'perros': "url('/proyectos/perros/4.webp')",
-				'sombra': "url('/proyectos/sombra/2.webp')",						
+				'sombra': "url('/espectaculos/vpamqppcus/vpamqppcus1.webp')",						
 			  },
 			backgroundSize: {
 				'cover': 'cover',

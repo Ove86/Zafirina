@@ -62,6 +62,7 @@ const images = [
             <img src="/proyectos/lectura/cartel.webp" alt="Imagen de la obra" class="w-auto h-72 lg:h-96 drop-shadow-lg rounded-md" />
           </div>
         </div>
+      </div>
 </Layout>
 
 <script>
@@ -124,9 +125,12 @@ const images = [
 
     indicators.forEach(indicator => {
       indicator.addEventListener('click', () => {
-        const index = parseInt((indicator as HTMLElement).dataset.index!); 
-        showSlide(index);
-        pauseAutoplay();
+        const idx = indicator.getAttribute('data-index');
+        const index = parseInt(idx, 10);
+        if (!isNaN(index)) {
+          showSlide(index);
+          pauseAutoplay();
+        }
       });
     });
 

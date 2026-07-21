@@ -1,117 +1,97 @@
 ---
-interface Props {
-	espectaculo: string;
-}
+import fs from 'fs';
+import path from 'path';
 const { espectaculo } = Astro.props;
+
+// Leer imágenes desde la carpeta public/espectaculos/<espectaculo>
+const dir = path.resolve('./public/espectaculos', espectaculo || '');
+let files = [];
+try {
+  files = fs.readdirSync(dir).filter(f => /\.(png|jpe?g|webp|gif)$/i.test(f)).sort();
+} catch (e) {
+  files = [];
+}
+const images = files.map(f => `/espectaculos/${espectaculo}/${f}`);
 ---
 
 <section class="img-slider w-full mt-8 lg:mt-12 mb-8 lg:mb-16">
-    <div class="relative w-full max-w-4xl mx-auto px-4 sm:px-6">
-        {/* Container con altura definida para las imágenes */}
-        <div class="relative w-full h-[300px] sm:h-[400px] lg:h-[500px] rounded-xl overflow-hidden shadow-2xl shadow-black/50">
-          {
-            Array.from({length:8}).map((_,i)=>(   
-              <div class={`slide ${i === 0 ? 'active' : ''} absolute inset-0 transition-all duration-500 ease-out`}> 
-                <img 
-                  class="w-full h-full object-cover"
-                  src={`/espectaculos/${espectaculo}/${espectaculo}${i+1}.webp`} 
-                  alt={espectaculo+(i+1)} 
-                  loading={i === 0 ? 'eager' : 'lazy'}
-                />
-              </div>
-            ))
-          }
-        </div>
-        
-        {/* Navigation dots - posicionados debajo */}
-        <div class="navigation flex justify-center gap-x-2 mt-6">
-          <div class="btn bg-white/40 hover:bg-white/80 size-3 rounded-full cursor-pointer active transition-all duration-300 hover:scale-110" />
-          <div class="btn bg-white/40 hover:bg-white/80 size-3 rounded-full cursor-pointer transition-all duration-300 hover:scale-110"/>
-          <div class="btn bg-white/40 hover:bg-white/80 size-3 rounded-full cursor-pointer transition-all duration-300 hover:scale-110"/>
-          <div class="btn bg-white/40 hover:bg-white/80 size-3 rounded-full cursor-pointer transition-all duration-300 hover:scale-110"/>
-          <div class="btn bg-white/40 hover:bg-white/80 size-3 rounded-full cursor-pointer transition-all duration-300 hover:scale-110"/>
-          <div class="btn bg-white/40 hover:bg-white/80 size-3 rounded-full cursor-pointer transition-all duration-300 hover:scale-110"/>
-          <div class="btn bg-white/40 hover:bg-white/80 size-3 rounded-full cursor-pointer transition-all duration-300 hover:scale-110"/>
-          <div class="btn bg-white/40 hover:bg-white/80 size-3 rounded-full cursor-pointer transition-all duration-300 hover:scale-110"/>
-        </div>
+  <div class="relative w-full max-w-4xl mx-auto px-4 sm:px-6">
+    <!-- Container con altura definida para las imágenes -->
+    <div class="relative w-full h-[300px] sm:h-[400px] lg:h-[500px] rounded-xl overflow-hidden shadow-2xl shadow-black/50">
+      {images.length === 0 ? (
+        <div class="flex items-center justify-center w-full h-full bg-gray-100 text-gray-600">No hay imágenes</div>
+      ) : (
+        images.map((src, i) => (
+          <div class={`slide ${i === 0 ? 'active' : ''} absolute inset-0 transition-all duration-500 ease-out`}>
+            <img class="w-full h-full object-cover" src={src} alt={`${espectaculo}-${i+1}`} loading={i === 0 ? 'eager' : 'lazy'} />
+          </div>
+        ))
+      )}
     </div>
-  </section>
+
+    <!-- Navigation dots -->
+    <div class="navigation flex justify-center gap-x-2 mt-6">
+      {images.map((_, i) => (
+        <div class={`btn bg-white/40 hover:bg-white/80 size-3 rounded-full cursor-pointer transition-all duration-300 hover:scale-110 ${i === 0 ? 'active' : ''}`} data-index={i} />
+      ))}
+    </div>
+  </div>
+</section>
 
 <style>
-  .slide {
-    opacity: 0;
-    pointer-events: none;
-  }
-
-  .slide.active {
-    opacity: 1;
-    pointer-events: auto;
-  }
+  .slide { opacity: 0; pointer-events: none; }
+  .slide.active { opacity: 1; pointer-events: auto; }
+  .slide { clip-path: circle(0% at 0 100%); }
+  .active { clip-path: circle(150% at 0 50%); transition: 1s; transition-property: clip-path; }
 </style>
-  </section>
 
-<script>
-  var slides = document.querySelectorAll('.slide')
-  var btns = document.querySelectorAll('.btn')
-  let currentSlider = 1;
+<script type="module">
+  document.addEventListener('DOMContentLoaded', () => {
+    const slider = document.querySelector('.img-slider');
+    if (!slider) return;
+    const slides = slider.querySelectorAll('.slide');
+    const btns = slider.querySelectorAll('.btn');
+    if (slides.length === 0) return;
 
-  const manualNav = function(manual){
-    slides.forEach((slide)=>{
-      slide.classList.remove('active')
-      btns.forEach((btn)=>{
-        btn.classList.remove('active')
-      })
-    })
+    let current = 0;
+    let timer = null;
 
-
-    slides[manual].classList.add('active')
-    btns[manual].classList.add('active')
-  }
-
-  btns.forEach((btn, i) => {
-    btn.addEventListener("click", ()=>{
-      manualNav(i);
-      currentSlider = i
-    })
-  })
-
-  const repeat = function(){
-    let active = document.getElementsByClassName('active');
-    let i = 1
-
-    const repeater = () => {
-      setTimeout(function(){
-        [...active].forEach((activeSlide) => {
-          activeSlide.classList.remove('active')
-        })
-
-        slides[i].classList.add('active');
-        btns[i].classList.add('active');
-        i++;
-
-        if(slides.length == i){
-          i=0
-        }
-        if(i >= slides.length){
-          return
-        }
-        repeater()
-      },6000);
+    function goTo(i) {
+      slides.forEach(s => s.classList.remove('active'));
+      btns.forEach(b => b.classList.remove('active'));
+      slides[i].classList.add('active');
+      btns[i].classList.add('active');
+      current = i;
     }
-    repeater()
-  }
-  
-  repeat()
-  
-</script>
 
-<style>
-  .slide{
-    clip-path: circle(0% at 0 100%);
-  }
-  .active{
-    clip-path: circle(150% at 0 50%); 
-    transition: 1s;
-    transition-property: clip-path; 
-  }
-</style>
+    btns.forEach((btn, i) => {
+      btn.addEventListener('click', () => {
+        goTo(i);
+        resetAutoplay();
+      });
+    });
+
+    function startAutoplay() {
+      stopAutoplay();
+      timer = setInterval(() => {
+        const next = (current + 1) % slides.length;
+        goTo(next);
+      }, 5000);
+    }
+
+    function stopAutoplay() {
+      if (timer) clearInterval(timer);
+      timer = null;
+    }
+
+    function resetAutoplay() {
+      stopAutoplay();
+      // resume after short delay so user can view
+      setTimeout(startAutoplay, 4000);
+    }
+
+    // initialize
+    goTo(0);
+    startAutoplay();
+  });
+</script>

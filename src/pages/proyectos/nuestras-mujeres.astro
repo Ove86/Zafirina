@@ -72,6 +72,7 @@ const images = [
             </div>
           </div>              
         </div>
+      </div>
         <!--
         <div class="w-1/3">
           <img src="/proyectos/mujeres/cartel.webp" alt="Imagen de la obra" class="max-w-52 h-auto" />
@@ -139,9 +140,12 @@ const images = [
 
     indicators.forEach(indicator => {
       indicator.addEventListener('click', () => {
-        const index = parseInt((indicator as HTMLElement).dataset.index!); 
-        showSlide(index);
-        pauseAutoplay();
+        const idx = indicator.getAttribute('data-index');
+        const index = parseInt(idx, 10);
+        if (!isNaN(index)) {
+          showSlide(index);
+          pauseAutoplay();
+        }
       });
     });
 
