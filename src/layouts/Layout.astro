@@ -31,7 +31,9 @@ import '../styles/global.css';
 	</head>
 	<body>
 		<Header />
+		<div class="page-content">
 			<slot />
+		</div>
 		<Footer />
 	</body>
 </html>
@@ -52,7 +54,15 @@ import '../styles/global.css';
 	}
 
 	body{
+		display: flex;
+		min-height: 100vh;
+		min-height: 100dvh;
+		flex-direction: column;
 		font-family: 'Poppins', sans-serif;
+	}
+
+	.page-content {
+		flex: 1 0 auto;
 	}
 
 	a{
