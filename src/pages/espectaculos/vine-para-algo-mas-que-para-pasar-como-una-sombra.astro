@@ -1,0 +1,144 @@
+---
+import Layout from "@layouts/Layout.astro";
+import ImageSlider from "@components/ImageSlider.astro";
+---
+
+<Layout
+  title="Vine para algo más que para pasar como una sombra"
+  description="Obra de teatro: Vine para algo más que para pasar como una sombra. La Zafirina"
+  mainImage="inicio/main3.webp"
+>
+  <div class="bg-white lg:pb-20 grid">
+    <div class="flex justify-center items-center w-full h-[70vh] bg-sombra bg-no-repeat bg-cover bg-center text-center">
+      <h1 class="text-5xl lg:text-6xl text-white font-garamond font-bold [text-shadow:_1px_1px_2px_rgb(0_0_0_/_80%)]">
+        Vine para algo más que pasar como sombra
+      </h1>
+    </div>
+    <div class="p-4 lg:p-16 flex flex-col lg:grid lg:grid-cols-3 gap-x-8">
+      <div class="lg:col-span-2">
+        <article class="mb-8">
+          <h2 class="text-white text-xl font-semibold p-4 bg-[--azul] mb-4">
+            Sobre la obra
+          </h2>
+          <p class="text-pretty text-black">
+            Vine para algo más que pasar como sombra no es un recital poético, o
+            no solo.
+          </p>
+          <p class="text-pretty text-black">
+            Es un espectáculo en el que la poesía, el teatro y la música se
+            entremezclan para darnos a conocer la historia y la obra de las
+            poetas de la Generación del 27.
+          </p>
+          <a
+            href="https://drive.google.com/file/d/1d5TSxns6pIANvGo4IimggM8FlsitqY1I/view?usp=drive_link"
+            target="_blank"
+            class="text-[--azul] hover:text-white hover:bg-[--azul] transition-all duration-300 hover:px-4 py-2 rounded-lg mt-4 inline-block"
+          >
+            Ver dossier completo
+          </a>
+        </article>
+        <!-- 
+            <section>
+              <h2 class="text-white text-xl font-semibold p-4 bg-[--azul] mb-4">Críticas</h2>
+              <div class="flex flex-col lg:flex-row gap-x-6">
+                <article class="mb-6">
+                  <p class="italic text-black/90 text-sm text-pretty">Lleno de ternura y hondura (...) Un texto magnífico (...) Imprescindible.</p>
+                  <p class="font-semibold text-black/90 mt-2">José Vicente Peiró</p>
+                  <p class="text-xs text-gray-500">Las provincias</p>
+                </article>
+                <article class="mb-2 lg:mb-0">
+                  <p class="italic text-black/90 text-sm text-pretty">Capaz de aunar la poesía y el drama, lo satírico y lo íntimo, la tragedia y la comedia (...) La interpetración de Mandli una de sus mejores.</p>
+                  <p class="font-semibold text-black/90 mt-2">Inma Garin</p>
+                  <p class="text-xs text-gray-500">Cartelera Turia</p>
+                </article>
+              </div>
+            </section>
+            -->
+      </div>
+
+      <aside class="lg:col-start-3 text-center">
+        {/*
+              <h3 class="text-white text-xl font-semibold p-4 bg-[--azul] mb-4">Fechas de la obra</h3>
+              <div class=" my-6">
+                <h3 class="font-semibold">Chucho</h3>
+                <p> Agost (Alicante)</p>
+                <p class="text-[--azul]"> 21 de Octubre 2024</p>
+              </div>
+              */}
+        <div class="lg:pt-10">
+          <iframe
+            class="w-full h-[200px] md:h-[400px] lg:w-auto lg:h-[200px] m-auto mt-10 lg:mt-0"
+            src="https://www.youtube.com/embed/N50bxjtgXVk"
+            title="Vine para algo más que para pasar como sombra | Trailer"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            allowfullscreen
+          ></iframe>
+        </div>
+      </aside>
+    </div>
+
+    <div class="flex justify-center items-center bg-white w-full py-12">
+      <ImageSlider espectaculo="vpamqppcus" />
+    </div>
+
+    <section class="flex justify-center lg:justify-evenly pt-8 lg:py-8 flex-col lg:flex-row">
+      <img
+        class="w-full md:w-[300px] lg:w-[500px] lg:h-[725px] mx-auto lg:mx-0 shadow-lg shadow-gray-500 mb-8 lg:mb-0"
+        src="/espectaculos/sombra-cartel.webp"
+        alt="Obra de teatro: Los que comen tierra"
+      />
+      <div class="bg-[--azul] text-white p-10 lg:rounded-lg lg:shadow-lg lg:shadow-gray-500">
+        <h3 class="text-[--azul] p-3 bg-white text-xl font-semibold mb-6 max-w-[165px]">
+          Ficha artística
+        </h3>
+        <div>
+          <p class="font-semibold text-black/90 text-xs">Dramaturgia:</p>
+          <p>Mafalda Bellido Monterde</p>
+          <hr class="my-2 w-[80%]" />
+          <p class="font-semibold text-black/90 text-xs">Dirección:</p>
+          <p>Mafalda Bellido Monterde</p>
+          <hr class="my-2 w-[80%]" />
+          <p class="font-semibold text-black/90 text-xs">Interpretación:</p>
+          <p>Pepa Chamorro y Mafalda Bellido Monterde</p>
+          <hr class="my-2 w-[80%]" />
+          <p class="font-semibold text-black/90 text-xs">Voces poetas:</p>
+          <p>Arianne Algarra, Blanca Martínez y Begoña Tena</p>
+          <hr class="my-2 w-[80%]" />
+          <p class="font-semibold text-black/90 text-xs">Creación Musical:</p>
+          <p>José Vicente Torrejón</p>
+          <hr class="my-2 w-[80%]" />
+          <p class="font-semibold text-black/90 text-xs">Iluminación:</p>
+          <p>Mingo Albir</p>
+          <hr class="my-2 w-[80%]" />
+          <p class="font-semibold text-black/90 text-xs">Espacio Sonoro:</p>
+          <p>Jorge Valle</p>
+          <hr class="my-2 w-[80%]" />
+          <p class="font-semibold text-black/90 text-xs">Espacio escénico:</p>
+          <p>La Zafirina</p>
+          <hr class="my-2 w-[80%]" />
+          <p class="font-semibold text-black/90 text-xs">Vestuario:</p>
+          <p>Adame</p>
+          <hr class="my-2 w-[80%]" />
+          <p class="font-semibold text-black/90 text-xs">Caracterización:</p>
+          <p>Inma Fuentes</p>
+          <hr class="my-2 w-[80%]" />
+          <p class="font-semibold text-black/90 text-xs">Fotografía:</p>
+          <p>Patricia Vargas</p>
+          <hr class="my-2 w-[80%]" />
+          <p class="font-semibold text-black/90 text-xs">
+            Cartel y diseño gráfico:
+          </p>
+          <p>Marta Pina</p>
+          <hr class="my-2 w-[80%]" />
+          <p class="font-semibold text-black/90 text-xs">RRSS y vídeo:</p>
+          <p>Sergio Serrano</p>
+          <hr class="my-2 w-[80%]" />
+          <p class="font-semibold text-black/90 text-xs">
+            Producción ejecutiva:
+          </p>
+          <p>María Cortés</p>
+        </div>
+      </div>
+    </section>
+  </div>
+</Layout>
